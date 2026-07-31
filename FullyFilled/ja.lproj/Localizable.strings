@@ -1,0 +1,497 @@
+"tab.overview" = "概要";
+"tab.reminders" = "リマインダー";
+"tab.service" = "整備";
+"tab.stats" = "統計";
+
+"dash.consumption.current" = "現在の燃費";
+"dash.consumption.unit" = "L / 100 km";
+"dash.monthly.cost" = "今月 · 燃料費";
+"dash.avg.consumption" = "平均燃費 / 100 km";
+"dash.recent" = "最近の給油";
+"dash.all" = "すべて";
+"dash.empty" = "この車両の給油記録はまだありません。\n+ をタップして最初の記録を追加してください。";
+"dash.urgent.overdue" = "%d 日超過";
+"dash.urgent.upcoming" = "%d 日後 · %@";
+
+"fuel.new" = "新しい給油";
+"fuel.edit" = "給油記録を編集";
+"fuel.odometer" = "走行距離";
+"fuel.quantity" = "給油量";
+"fuel.unit.price" = "単価";
+"fuel.date" = "日付";
+"fuel.station" = "ガソリンスタンド（任意）";
+"fuel.total" = "合計";
+"fuel.full.tank" = "満タン";
+"fuel.full.tank.sub" = "より正確な燃費計算のため";
+"fuel.save" = "給油記録を保存";
+"fuel.success" = "%@ · 燃費を更新中";
+"fuel.unknown" = "不明";
+
+"rem.new" = "新しいリマインダー";
+"rem.edit" = "リマインダーを編集";
+"rem.type" = "種類";
+"rem.name" = "名前";
+"rem.due" = "期日";
+"rem.note" = "メモ（任意）";
+"rem.days.info" = "%d 日後 · 14 日前と 3 日前に通知";
+"rem.save" = "リマインダーを保存";
+"rem.success" = "「%@」を追加しました";
+"rem.type.inspection" = "車検";
+"rem.type.service" = "整備";
+"rem.type.insurance" = "保険";
+
+"svc.new" = "新しい整備記録";
+"svc.edit" = "整備記録を編集";
+"svc.desc" = "作業内容";
+"svc.cost" = "費用";
+"svc.parts" = "部品 / 詳細";
+"svc.shop" = "整備工場";
+"svc.save" = "整備記録を保存";
+"svc.success" = "%@ を記録しました";
+
+"veh.new" = "新しい車両";
+"veh.edit" = "車両を編集";
+"veh.name" = "名前";
+"veh.trim" = "グレード（任意）";
+"veh.fuel" = "燃料の種類";
+"veh.plate" = "ナンバープレート";
+"veh.km" = "走行距離";
+"veh.tank" = "タンク容量（任意）";
+"veh.tank.hint" = "入力すると航続距離と残量の精度が上がります。";
+"veh.battery" = "バッテリー容量（任意）";
+"veh.battery.hint" = "入力すると航続距離と充電残量の精度が上がります。";
+"veh.color" = "色";
+"veh.add" = "車両を追加";
+"veh.save" = "変更を保存";
+"veh.delete" = "車両を削除";
+"veh.delete.confirm" = "この車両を削除しますか？";
+"veh.delete.action" = "すべての記録とともに削除";
+"veh.delete.body" = "給油記録、リマインダー、整備記録も削除されます。";
+"veh.delete.msg" = "%@ のすべての給油記録、リマインダー、整備記録も削除されます。";
+"veh.success" = "%@ を保存しました";
+
+"fk.petrol" = "ガソリン";
+"fk.diesel" = "ディーゼル";
+"fk.electric" = "電気";
+"fk.hybrid" = "ハイブリッド";
+
+"log.title" = "給油記録";
+"log.empty" = "+ をタップして最初の記録を追加してください。";
+
+"rs.title" = "リマインダー";
+"rs.empty" = "車検・整備・保険 – + をタップして追加。";
+"rs.overdue" = "%d 日遅延";
+"rs.days" = "%d 日";
+"rs.notif.title" = "通知がオフです";
+"rs.notif.body" = "設定で有効にすると、期日前に通知を受け取れます。";
+
+"ss.title" = "整備履歴";
+"ss.total" = "整備費用合計";
+
+"st.title" = "統計";
+"st.consumption" = "燃費（L/100 km）";
+"st.cost" = "月間費用（€）";
+"st.empty" = "グラフを表示するにはデータが不足しています。";
+
+"nv.title" = "車両なし";
+"nv.body" = "記録を開始するには車両を追加してください。";
+"nv.button" = "車両を追加";
+"nv.inline" = "まず概要タブで車両を追加してください。";
+
+"sw.title" = "車両";
+"sw.add" = "新しい車両を追加";
+
+"action.edit" = "編集";
+"action.delete" = "削除";
+
+"saved" = "保存しました";
+"cancel" = "キャンセル";
+
+"notif.14" = "14 日後に期限 – %@";
+"notif.3" = "残り 3 日！期限：%@";
+
+/* 設定 */
+"settings.title" = "設定";
+"settings.units" = "単位";
+"settings.distance" = "距離";
+"settings.consumption" = "燃費";
+"settings.volume" = "容量";
+"settings.currency" = "通貨記号";
+"settings.about" = "このアプリについて";
+"settings.version" = "バージョン";
+"unit.km" = "キロメートル (km)";
+"unit.mi" = "マイル (mi)";
+"unit.l100km" = "L / 100 km（EU 標準）";
+"unit.mpgus" = "mpg US（米国）";
+"unit.mpguk" = "mpg UK（英国）";
+"unit.kml" = "km / L（日本標準）";
+"unit.liter" = "リットル (L)";
+"unit.galus" = "米ガロン";
+"unit.galuk" = "英ガロン";
+"st.consumption.label" = "燃費";
+"st.cost.label" = "月間費用";
+
+/* レシート写真 */
+"receipt.title" = "レシート / 写真";
+"receipt.add" = "写真を追加";
+"receipt.source.title" = "写真のソース";
+"receipt.camera" = "カメラ";
+"receipt.library" = "フォトライブラリ";
+"receipt.share" = "共有";
+"receipt.tap.hint" = "タップして表示 · ピンチしてズーム";
+
+/* PDF エクスポート */
+"export.title" = "PDF エクスポート";
+"export.period" = "期間";
+"export.weekly" = "週間";
+"export.monthly" = "月間";
+"export.yearly" = "年間";
+"export.custom" = "カスタム";
+"export.custom.from" = "開始日";
+"export.custom.to" = "終了日";
+"export.type" = "内容";
+"export.type.fuel" = "給油記録";
+"export.type.service" = "整備記録";
+"export.type.combined" = "両方";
+"export.options" = "オプション";
+"export.receipts" = "レシート写真を含める";
+"export.receipts.sub" = "JPEG 画像を PDF に埋め込む";
+"export.generate" = "PDF を作成";
+"export.generating" = "作成中…";
+"export.share" = "共有 / 保存";
+"export.regenerate" = "再生成";
+"export.empty" = "選択した期間にデータがありません。";
+"export.error" = "PDF の生成に失敗しました。もう一度お試しください。";
+"export.total" = "合計";
+"export.sum.count" = "給油回数";
+"export.sum.volume" = "合計給油量";
+"export.sum.cost" = "合計費用";
+"export.sum.avg" = "平均燃費";
+"export.sum.svc.count" = "整備記録数";
+"export.sum.svc.cost" = "整備費用合計";
+"export.pdf.generated" = "作成日時：%@";
+"export.language" = "言語";
+"export.preview" = "プレビュー";
+
+/* 整備 – 整備工場の連絡先 */
+"svc.phone" = "電話番号";
+"svc.address" = "住所";
+"svc.call" = "電話";
+"svc.map" = "マップ";
+"svc.detail.title" = "整備の詳細";
+
+/* 走行距離リマインダー */
+"rem.type.oil" = "オイル交換";
+"rem.type.tire" = "タイヤ交換";
+"rem.type.airfilter" = "エアフィルター";
+"rem.type.brakes" = "ブレーキパッド";
+"rem.type.timing" = "タイミングベルト";
+"rem.trigger" = "リマインダーの種類";
+"rem.trigger.date" = "日付";
+"rem.trigger.km" = "走行距離";
+"rem.trigger.both" = "両方";
+"rem.km.last" = "前回の整備距離";
+"rem.km.interval" = "インターバル";
+"rem.km.warning" = "事前警告";
+"rem.km.preview" = "次回: %d km · 残り %d %@";
+"rs.km.remaining" = "あと %d km";
+"rs.km.overdue" = "%d km 超過";
+"dash.urgent.km.overdue" = "%d km 超過";
+"dash.urgent.km.upcoming" = "%d km 以内に整備が必要";
+"notif.km.warning" = "次の整備まで %d km";
+"notif.km.overdue" = "整備インターバルを %d km 超過";
+
+/* Widget */
+"widget.desc" = "燃費・月間費用・リマインダー。";
+"widget.updated" = "更新済み";
+"widget.allclear" = "問題なし";
+
+/* 旅行コスト計算機 */
+"trip.title" = "旅行コスト計算機";
+"trip.section.route" = "ルート";
+"trip.section.fuel" = "燃料";
+"trip.section.extras" = "追加費用";
+"trip.distance" = "距離";
+"trip.consumption" = "燃費";
+"trip.fuel.price" = "燃料価格";
+"trip.use.avg" = "平均燃費を使用";
+"trip.toll" = "高速道路 / 料金";
+"trip.parking" = "駐車料金";
+"trip.other" = "その他";
+"trip.hint" = "距離を入力すると結果が表示されます。";
+"trip.result.title" = "ルート";
+"trip.result.total" = "合計費用";
+"trip.result.fuel.detail" = "%@ × %@";
+"trip.result.per.km" = "km あたりのコスト";
+"trip.reset" = "リセット";
+
+/* 走行距離記録 */
+"mileage.title" = "走行距離記録";
+"mileage.new" = "新しい出張";
+"mileage.edit" = "出張を編集";
+"mileage.add" = "出張を追加";
+"mileage.save" = "出張を保存";
+"mileage.update" = "変更を保存";
+"mileage.saved" = "保存しました · %@";
+"mileage.purpose" = "目的";
+"mileage.from" = "出発地";
+"mileage.to" = "目的地";
+"mileage.from.hint" = "例：オフィス、東京";
+"mileage.to.hint" = "例：取引先、大阪";
+"mileage.distance" = "距離（片道）";
+"mileage.return" = "往復";
+"mileage.return.label" = "往復";
+"mileage.rate" = "1kmあたりの経費";
+"mileage.total.km" = "合計 km";
+"mileage.total.amount" = "経費計";
+"mileage.this.month" = "今月";
+"mileage.preview.km" = "請求可能 km";
+"mileage.preview.amount" = "金額";
+"mileage.billable" = "請求可能";
+"mileage.amount" = "金額";
+"mileage.route" = "経路";
+"mileage.rate.label" = "1kmあたりの経費";
+"mileage.empty.title" = "出張記録なし";
+"mileage.empty.body" = "出張を記録して税務上の控除を計算しましょう。";
+"mileage.export.title" = "走行距離記録エクスポート";
+"mileage.export.count" = "選択期間内に %d 件の出張";
+"mileage.export.count.label" = "出張件数";
+"mileage.preset.client" = "顧客訪問";
+"mileage.preset.office" = "オフィス";
+"mileage.preset.meeting" = "会議";
+"mileage.preset.training" = "研修";
+"mileage.preset.delivery" = "配達";
+"settings.mileage" = "走行距離経費";
+"settings.mileage.rate" = "1kmあたりの経費";
+"settings.mileage.presets" = "国別";
+"settings.mileage.custom" = "カスタムレート";
+"settings.mileage.custom.header" = "手動で入力";
+
+/* 費用記録 */
+"exp.title" = "費用";
+"exp.new" = "新しい費用";
+"exp.edit" = "費用を編集";
+"exp.add" = "費用を追加";
+"exp.save" = "費用を保存";
+"exp.update" = "変更を保存";
+"exp.saved" = "保存しました · %@";
+"exp.category" = "カテゴリ";
+"exp.title.label" = "タイトル";
+"exp.amount" = "金額";
+"exp.empty.title" = "費用記録なし";
+"exp.empty.body" = "駐車料金・保険・高速料金 – すべての車両費用を一元管理。";
+"exp.filter.all" = "すべて";
+"exp.filter.empty" = "このカテゴリに費用はありません。";
+"exp.sum.year" = "今年";
+"exp.sum.month" = "今月";
+"exp.export.title" = "費用エクスポート";
+"exp.export.count" = "選択期間内に %d 件の費用";
+"exp.cat.parking" = "駐車料金";
+"exp.cat.insurance" = "保険";
+"exp.cat.vignette" = "高速料金";
+"exp.cat.carwash" = "洗車";
+"exp.cat.tire" = "タイヤ";
+"exp.cat.tax" = "税金・手数料";
+"exp.cat.repair" = "修理";
+"exp.cat.other" = "その他";
+
+/* CO₂排出量 */
+"dash.monthly.co2" = "月間CO₂";
+"st.co2.avg" = "平均CO₂/km";
+"st.co2.above" = "EU平均より %d g/km 上";
+"st.co2.below" = "EU平均より %d g/km 下";
+"st.co2.total.year" = "今年のCO₂合計";
+"st.co2.monthly" = "月間CO₂排出量（kg）";
+
+/* Stats breakdown */
+"st.gran" = "区分";
+"st.gran.weekly" = "週";
+"st.gran.monthly" = "月";
+"st.gran.yearly" = "年";
+
+/* 季節タイヤ交換リマインダー */
+"settings.tire" = "タイヤ交換";
+"settings.tire.title" = "季節リマインダー";
+"settings.tire.dates" = "通知日";
+"settings.tire.winter" = "冬タイヤへ交換";
+"settings.tire.summer" = "夏タイヤへ戻す";
+"settings.tire.footer" = "毎年9:00に通知を送信します。";
+"notif.tire.winter.title" = "🔵 冬タイヤに交換する時期です";
+"notif.tire.winter.body" = "冬タイヤシーズンが始まりました – お忘れなく！";
+"notif.tire.summer.title" = "🌞 夏タイヤに戻す時期です";
+"notif.tire.summer.body" = "夏が近づいています – タイヤを交換しましょう！";
+
+/* 給油予測 */
+"dash.range.title" = "予想航続距離";
+"dash.range.days" = "給油まで";
+"dash.range.days.val" = "%d 日";
+"dash.range.today" = "今日";
+"dash.range.level" = "予想燃料残量";
+"dash.range.low" = "まもなく給油が必要！";
+"notif.refuel.title" = "⛽ まもなく給油が必要です";
+"notif.refuel.body" = "予想航続距離：~%d km – %@ の燃料が少なくなりそうです。";
+
+/* 売却資料パッケージ */
+"sale.title" = "売却資料";
+"sale.context" = "売却資料を作成";
+"sale.optional" = "（任意）";
+"sale.seller.section" = "売主情報";
+"sale.seller.name" = "氏名";
+"sale.seller.phone" = "電話番号";
+"sale.seller.email" = "メールアドレス";
+"sale.generate" = "PDF を作成";
+"sale.share" = "共有 / 送信";
+"sale.preview.section" = "文書の内容";
+"sale.preview.refuels" = "給油記録";
+"sale.preview.service" = "整備記録";
+"sale.preview.records" = "件";
+"sale.preview.fuel.cost" = "燃料費合計";
+"sale.preview.svc.cost" = "整備費合計";
+"sale.preview.expenses" = "その他費用";
+"sale.preview.grand.total" = "総合計";
+"sale.sum.refuels" = "総給油回数";
+"sale.sum.fuel.cost" = "燃料費";
+"sale.last.12" = "直近 12 件";
+"sale.more.entries" = "+ %d 件";
+
+/* StoreKit / Paywall */
+"store.title" = "FullyFilled Pro";
+"store.subtitle" = "買い切り · 永続利用 · 広告なし";
+"store.buy" = "FullyFilled Pro を購入";
+"store.onetime" = "買い切り · 永続アクセス";
+"store.restore" = "購入を復元";
+"store.locked" = "購入が必要です";
+"store.unavailable" = "現在この製品は利用できません。";
+"store.legal" = "購入は Apple ID に紐付けられます。以前の購入を復元するには「購入を復元」をタップしてください。";
+"store.error.unverified" = "購入の確認に失敗しました。もう一度お試しください。";
+"store.feature.fuel" = "無制限の給油記録";
+"store.feature.service" = "整備記録（ナビ付き）";
+"store.feature.reminders" = "走行距離リマインダー";
+"store.feature.export" = "PDF エクスポート";
+"store.feature.mileage" = "出張走行距離記録";
+"store.feature.expenses" = "その他費用（8カテゴリ）";
+"store.feature.icloud" = "iCloud 同期";
+"store.feature.widget" = "ホーム画面ウィジェット";
+
+/* 収益化 – ティア、ペイウォール、ナッジ */
+"tier.free" = "無料";
+"tier.pro" = "Pro";
+"tier.business" = "Business";
+"tier.peryear" = "/ 年";
+"tier.free.price" = "無料";
+"tier.free.tag" = "基本機能、ずっと無料";
+"tier.free.f1" = "無制限の車両と給油記録";
+"tier.free.f2" = "日付ベースのリマインダー";
+"tier.free.f3" = "統計と CO₂";
+"tier.pro.tag" = "本格的なドライバーへ";
+"tier.business.tag" = "社用車・税務向け";
+"tier.business.inc" = "Pro のすべてを含む";
+"tier.unlock" = "ロック解除";
+"tier.subscribe" = "登録";
+"tier.owned" = "有効";
+"tier.current.free" = "現在のプラン";
+"settings.plan.upgrade" = "タップしてプランを見る";
+"settings.plan.active" = "サブスク有効 · ありがとうございます！";
+"feat.service" = "整備記録";
+"feat.kmrem" = "走行距離リマインダー";
+"feat.trip" = "旅行コスト計算機";
+"feat.tire" = "季節タイヤ交換リマインダー";
+"feat.mileage" = "出張走行距離記録";
+"feat.expenses" = "その他費用";
+"feat.pdf" = "PDFエクスポート（すべて）";
+"nudge.pro" = "Pro 機能です。買い切りでロック解除 — ずっとお使いいただけます。";
+"nudge.business" = "Business 機能です。年間プランですべてのビジネス・税務ツールが使えます。";
+"nudge.buy.pro" = "Pro をロック解除 – %@";
+"nudge.buy.business" = "Business – %@ / 年";
+"nudge.seeall" = "すべてのプランを見る";
+
+/* サブスクリプションの開示（Apple 3.1.2） */
+"sub.terms.title" = "%@ – %@ / 年、自動更新";
+"sub.terms.renewal" = "サブスクリプションは、期間終了の24時間前までに解約しない限り自動的に更新されます。更新料金は期間終了前の24時間以内に請求されます。購入後、App Storeのアカウント設定でサブスクリプションの管理および解約ができます。";
+"sub.terms.link" = "利用規約";
+"sub.privacy.link" = "プライバシーポリシー";
+
+/* 保有コスト (TCO) */
+"st.tco.title" = "保有コスト";
+"st.tco.perkm" = "距離あたりコスト";
+"st.tco.total" = "合計";
+"st.tco.permonth" = "月平均";
+"st.tco.fuel" = "燃料";
+"st.tco.service" = "整備";
+"st.tco.other" = "その他";
+
+/* CSV import/export */
+"done" = "完了";
+"feat.csv" = "CSVエクスポート";
+"csv.menu.pdf" = "PDFで書き出す";
+"csv.menu.export" = "CSVで書き出す";
+"csv.menu.import" = "CSVから読み込む";
+"csv.export.title" = "CSVエクスポート";
+"csv.export.desc" = "給油記録全体をCSVファイルとしてダウンロード。表計算ソフトで開いたり、他のアプリに取り込めます。";
+"csv.export.rows" = "%d 件の給油";
+"csv.import.title" = "CSVインポート";
+"csv.import.desc" = "CSVファイルを選択（他アプリの書き出しなど）。日付・走行距離・給油量の列が必要です。";
+"csv.import.into" = "取り込み先: %@";
+"csv.import.choose" = "ファイルを選択";
+"csv.import.parsed" = "%d 行を読み込み";
+"csv.import.skipped" = "%d 行をスキップ（不完全）";
+"csv.import.range" = "期間: %@ – %@";
+"csv.import.confirm" = "%d 件を取り込む";
+"csv.import.done" = "%d 件を取り込みました";
+"csv.import.empty" = "有効な行がありません。必要な列: 日付・走行距離・給油量。";
+"csv.import.error.read" = "ファイルを読み込めませんでした。";
+"csv.import.error.columns" = "必須の列がありません。少なくとも日付・走行距離・給油量が必要です。";
+
+/* Siri Shortcut + km-javaslat */
+"intent.logRefuel.title" = "給油を記録";
+"intent.logRefuel.desc" = "FullyFilledで新しい給油を記録します。";
+"intent.logRefuel.short" = "給油";
+"fuel.odometer.suggest" = "推定: %@";
+
+/* Törlés-megerősítés + visszavonás */
+"veh.delete.body.count" = "「%@」とそのすべてのデータ（給油・整備・リマインダー・走行・費用、合計%d件）が完全に削除されます。この操作は取り消せません。";
+"undo.deleted" = "削除しました";
+"undo.action" = "取り消す";
+
+/* Vignette emlékeztető-típus */
+"rem.type.vignette" = "高速道路ステッカー";
+
+/* アプリ内言語切替 */
+"settings.language" = "言語";
+"settings.lang.system" = "システム";
+
+"store.retry" = "再試行";
+
+/* 通貨換算 (給油フォーム) */
+"fuel.converter.title" = "通貨換算";
+"fuel.converter.amount" = "金額";
+"fuel.converter.result" = "換算後";
+"fuel.converter.use" = "単価として使用";
+"fuel.converter.disclaimer" = "オフライン概算レート — 参考用です。";
+
+/* 通貨換算 v2 */
+"fuel.converter.total" = "支払い額";
+"fuel.converter.unit.price" = "算出された単価";
+"fuel.converter.need.volume" = "単価を算出するには、先に数量を入力してください。";
+"fuel.converter.rate.date" = "レート日付: %@";
+"fuel.converter.offline" = "オフライン概算レート。";
+"fuel.converter.source" = "出典: frankfurter.app (ECB)";
+
+/* リマインダーを完了にする */
+"rs.done.confirm" = "「%@」を完了にしますか？";
+"rs.done.confirm.action" = "はい、完了";
+
+/* Dual Energy hero */
+"hero.consumption" = "平均燃費";
+"hero.status.ok" = "準備完了";
+"hero.range" = "航続 ≈ %@";
+
+/* EV用ラベル */
+"dash.monthly.charging" = "今月 · 充電";
+"fuel.new.ev" = "新規充電";
+"fuel.edit.ev" = "充電を編集";
+
+/* 添付ドキュメント (整備) */
+"attach.title" = "ドキュメント";
+"attach.add" = "ドキュメントを追加";
+"attach.error.large" = "ファイルが大きすぎます (最大 10 MB)。";

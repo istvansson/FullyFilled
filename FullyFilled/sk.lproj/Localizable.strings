@@ -1,0 +1,514 @@
+/* Tabs */
+"tab.overview" = "Prehľad";
+"tab.reminders" = "Pripomienky";
+"tab.service" = "Servis";
+"tab.stats" = "Štatistiky";
+
+/* Dashboard */
+"dash.consumption.current" = "Aktuálna spotreba";
+"dash.consumption.unit" = "l / 100 km";
+"dash.monthly.cost" = "Tento mesiac · palivo";
+"dash.avg.consumption" = "Prie. spotreba / 100 km";
+"dash.recent" = "Posledné tankovania";
+"dash.all" = "Všetky";
+"dash.empty" = "Žiadne tankovania pre toto vozidlo.\nKlepnutím na + pridáte prvé.";
+"dash.urgent.overdue" = "Po termíne o %d dní";
+"dash.urgent.upcoming" = "O %d dní · %@";
+
+/* Fuel form */
+"fuel.new" = "Nové tankovanie";
+"fuel.edit" = "Upraviť tankovanie";
+"fuel.odometer" = "Tachometer";
+"fuel.quantity" = "Množstvo";
+"fuel.unit.price" = "Jednotková cena";
+"fuel.date" = "Dátum";
+"fuel.station" = "Stanica (voliteľné)";
+"fuel.total" = "Spolu";
+"fuel.full.tank" = "Plná nádrž";
+"fuel.full.tank.sub" = "pre presnejšiu spotrebu";
+"fuel.save" = "Uložiť tankovanie";
+"fuel.success" = "%@ · aktualizácia spotreby";
+"fuel.unknown" = "Neznáme";
+
+/* Reminder form */
+"rem.new" = "Nová pripomienka";
+"rem.edit" = "Upraviť pripomienku";
+"rem.type" = "Typ";
+"rem.name" = "Názov";
+"rem.due" = "Termín";
+"rem.note" = "Poznámka (voliteľné)";
+"rem.days.info" = "O %d dní · upozornenie 14 a 3 dni vopred";
+"rem.save" = "Uložiť pripomienku";
+"rem.success" = "\"%@\" pridané";
+"rem.type.inspection" = "Technická kontrola";
+"rem.type.service" = "Servis";
+"rem.type.insurance" = "Poistenie";
+
+/* Service form */
+"svc.new" = "Nový servisný záznam";
+"svc.edit" = "Upraviť servis";
+"svc.desc" = "Popis práce";
+"svc.cost" = "Cena";
+"svc.parts" = "Diely / detaily";
+"svc.shop" = "Servis";
+"svc.save" = "Uložiť servis";
+"svc.success" = "%@ zaznamenané";
+
+/* Vehicle form */
+"veh.new" = "Nové vozidlo";
+"veh.edit" = "Upraviť vozidlo";
+"veh.name" = "Názov";
+"veh.trim" = "Výbava (voliteľné)";
+"veh.fuel" = "Typ paliva";
+"veh.plate" = "ŠPZ";
+"veh.km" = "Tachometer";
+"veh.tank" = "Objem nádrže (voliteľné)";
+"veh.tank.hint" = "Zadaním spresníte dojazd a stav paliva.";
+"veh.battery" = "Kapacita batérie (voliteľné)";
+"veh.battery.hint" = "Zadaním spresníte dojazd a stav nabitia.";
+"veh.color" = "Farba";
+"veh.add" = "Pridať vozidlo";
+"veh.save" = "Uložiť zmeny";
+"veh.delete" = "Vymazať vozidlo";
+"veh.delete.confirm" = "Vymazať toto vozidlo?";
+"veh.delete.action" = "Vymazať so všetkými záznamami";
+"veh.delete.body" = "Tankovania, pripomienky a servisné záznamy budú tiež vymazané.";
+"veh.delete.msg" = "Všetky tankovania, pripomienky a servisné záznamy %@ budú tiež vymazané.";
+"veh.success" = "%@ uložené";
+
+/* Fuel kinds */
+"fk.petrol" = "Benzín";
+"fk.diesel" = "Nafta";
+"fk.electric" = "Elektrické";
+"fk.hybrid" = "Hybridné";
+
+/* Log screen */
+"log.title" = "Tankovania";
+"log.empty" = "Klepnutím na + pridáte prvé.";
+
+/* Reminders screen */
+"rs.title" = "Pripomienky";
+"rs.empty" = "Kontrola, servis alebo poistenie – klepnite na +.";
+"rs.overdue" = "%d dní po termíne";
+"rs.days" = "%d dní";
+"rs.notif.title" = "Upozornenia zakázané";
+"rs.notif.body" = "Povoľte v Nastaveniach pre upozornenia pred termínmi.";
+
+/* Service screen */
+"ss.title" = "Servisný denník";
+"ss.total" = "Celkové náklady na servis";
+
+/* Stats */
+"st.title" = "Štatistiky";
+"st.consumption" = "Spotreba (l/100 km)";
+"st.cost" = "Mesačné náklady (€)";
+"st.empty" = "Zatiaľ nedostatok dát pre graf.";
+
+/* No vehicle */
+"nv.title" = "Žiadne vozidlo";
+"nv.body" = "Pridajte vozidlo a začnite zaznamenávať.";
+"nv.button" = "Pridať vozidlo";
+"nv.inline" = "Najprv pridajte vozidlo na karte Prehľad.";
+
+/* Vehicle switcher */
+"sw.title" = "Vozidlá";
+"sw.add" = "Pridať nové vozidlo";
+
+/* Context menu */
+"action.edit" = "Upraviť";
+"action.delete" = "Vymazať";
+
+/* Shared */
+"saved" = "Uložené";
+"cancel" = "Zrušiť";
+
+/* Notifications */
+"notif.14" = "O 14 dní – %@";
+"notif.3" = "Zostávajú len 3 dni! Termín: %@";
+
+/* Settings */
+"settings.title" = "Nastavenia";
+"settings.units" = "Jednotky";
+"settings.distance" = "Vzdialenosť";
+"settings.consumption" = "Spotreba";
+"settings.volume" = "Objem";
+"settings.currency" = "Symbol meny";
+"settings.about" = "O aplikácii";
+"settings.version" = "Verzia";
+"unit.km" = "Kilometer (km)";
+"unit.mi" = "Míľa (mi)";
+"unit.l100km" = "l / 100 km  (štandard EÚ)";
+"unit.mpgus" = "mpg US  (USA)";
+"unit.mpguk" = "mpg UK  (Imperial)";
+"unit.kml" = "km / l  (Japonsko / časť EÚ)";
+"unit.liter" = "Liter (l)";
+"unit.galus" = "Galón US";
+"unit.galuk" = "Galón UK";
+"st.consumption.label" = "Spotreba";
+"st.cost.label" = "Mesačné náklady";
+
+/* Receipt photo */
+"receipt.title" = "Účtenka / foto";
+"receipt.add" = "Pridať foto";
+"receipt.source.title" = "Zdroj fotografie";
+"receipt.camera" = "Fotoaparát";
+"receipt.library" = "Knižnica fotografií";
+"receipt.share" = "Zdieľať";
+"receipt.tap.hint" = "Klepnite pre zobrazenie · stiahnite pre zoom";
+
+/* PDF Export */
+"export.title" = "Export PDF";
+"export.period" = "Obdobie";
+"export.weekly" = "Týždenný";
+"export.monthly" = "Mesačný";
+"export.yearly" = "Ročný";
+"export.custom" = "Vlastný";
+"export.custom.from" = "Dátum od";
+"export.custom.to" = "Dátum do";
+"export.type" = "Obsah";
+"export.type.fuel" = "Tankovania";
+"export.type.service" = "Servis";
+"export.type.combined" = "Oba";
+"export.options" = "Možnosti";
+"export.receipts" = "Zahrnúť fotografie účteniek";
+"export.receipts.sub" = "JPEG obrázky vložené do PDF";
+"export.generate" = "Vytvoriť PDF";
+"export.generating" = "Vytváranie…";
+"export.share" = "Zdieľať / Uložiť";
+"export.regenerate" = "Vygenerovať znova";
+"export.empty" = "Žiadne dáta pre vybrané obdobie.";
+"export.error" = "Generovanie PDF zlyhalo. Skúste znova.";
+"export.total" = "Spolu";
+"export.sum.count" = "Tankovania";
+"export.sum.volume" = "Celkový objem";
+"export.sum.cost" = "Celkové náklady";
+"export.sum.avg" = "Prie. spotreba";
+"export.sum.svc.count" = "Servisné záznamy";
+"export.sum.svc.cost" = "Celkové náklady na servis";
+"export.pdf.generated" = "Vygenerované: %@";
+"export.language" = "Jazyk";
+"export.preview" = "Náhľad";
+
+/* Service – workshop contact */
+"svc.phone" = "Telefónne číslo";
+"svc.address" = "Adresa";
+"svc.call" = "Zavolať";
+"svc.map" = "Mapa";
+"svc.detail.title" = "Detaily servisu";
+
+/* Odometer-based reminders */
+"rem.type.oil" = "Výmena oleja";
+"rem.type.tire" = "Výmena pneumatík";
+"rem.type.airfilter" = "Vzduchový filter";
+"rem.type.brakes" = "Brzdové platničky";
+"rem.type.timing" = "Rozvodový remeň";
+"rem.trigger" = "Spúšťač pripomienky";
+"rem.trigger.date" = "Dátum";
+"rem.trigger.km" = "Tachometer";
+"rem.trigger.both" = "Oba";
+"rem.km.last" = "Posledný servis pri";
+"rem.km.interval" = "Opakovať každých";
+"rem.km.warning" = "Varovať pred";
+"rem.km.preview" = "Ďalší termín %d · zostáva %d %@";
+"rs.km.remaining" = "O %d km";
+"rs.km.overdue" = "%d km po termíne";
+"dash.urgent.km.overdue" = "%d km po termíne";
+"dash.urgent.km.upcoming" = "Do %d km";
+"notif.km.warning" = "Zostáva %d km – čoskoro servis!";
+"notif.km.overdue" = "%d km po termíne servisu";
+
+/* Widget */
+"widget.desc" = "Spotreba, mesačné náklady a pripomienky.";
+"widget.updated" = "Aktualizované";
+"widget.allclear" = "Všetko v poriadku";
+
+/* Trip Cost Calculator */
+"trip.title" = "Kalkulačka nákladov na cestu";
+"trip.section.route" = "Trasa";
+"trip.section.fuel" = "Palivo";
+"trip.section.extras" = "Ďalšie náklady";
+"trip.distance" = "Vzdialenosť";
+"trip.consumption" = "Spotreba";
+"trip.fuel.price" = "Cena paliva";
+"trip.use.avg" = "Použiť priemernú spotrebu";
+"trip.toll" = "Diaľnica / mýto";
+"trip.parking" = "Parkovanie";
+"trip.other" = "Ostatné";
+"trip.hint" = "Zadajte vzdialenosť pre zobrazenie výsledku.";
+"trip.result.title" = "Trasa";
+"trip.result.total" = "Celkové náklady";
+"trip.result.fuel.detail" = "%@ × %@";
+"trip.result.per.km" = "Náklady na km";
+"trip.reset" = "Vynulovať";
+
+/* Business Mileage Log */
+"mileage.title" = "Kniha jázd";
+"mileage.new" = "Nová pracovná cesta";
+"mileage.edit" = "Upraviť cestu";
+"mileage.add" = "Pridať cestu";
+"mileage.save" = "Uložiť cestu";
+"mileage.update" = "Uložiť zmeny";
+"mileage.saved" = "Uložené · %@";
+"mileage.purpose" = "Účel";
+"mileage.from" = "Odkiaľ";
+"mileage.to" = "Kam";
+"mileage.from.hint" = "napr. Kancelária, Bratislava";
+"mileage.to.hint" = "napr. Klient, Košice";
+"mileage.distance" = "Vzdialenosť (jednosmerná)";
+"mileage.return" = "Spiatočná";
+"mileage.return.label" = "Spiatočná";
+"mileage.rate" = "Sadzba za km";
+"mileage.total.km" = "Spolu km";
+"mileage.total.amount" = "Odpočítateľné";
+"mileage.this.month" = "Tento mesiac";
+"mileage.preview.km" = "Účtovateľné km";
+"mileage.preview.amount" = "Suma";
+"mileage.billable" = "Účtovateľné";
+"mileage.amount" = "Suma";
+"mileage.route" = "Trasa";
+"mileage.rate.label" = "Sadzba za km";
+"mileage.empty.title" = "Žiadne zaznamenané cesty";
+"mileage.empty.body" = "Zaznamenávajte pracovné cesty pre výpočet daňových odpočtov.";
+"mileage.export.title" = "Export knihy jázd";
+"mileage.export.count" = "%d ciest vo vybranom období";
+"mileage.export.count.label" = "Cesty";
+"mileage.preset.client" = "Návšteva klienta";
+"mileage.preset.office" = "Kancelária";
+"mileage.preset.meeting" = "Stretnutie";
+"mileage.preset.training" = "Školenie";
+"mileage.preset.delivery" = "Dodávka";
+"settings.mileage" = "Jazdy";
+"settings.mileage.rate" = "Sadzba za km";
+"settings.mileage.presets" = "Podľa krajiny";
+"settings.mileage.custom" = "Vlastná sadzba";
+"settings.mileage.custom.header" = "Zadať ručne";
+
+/* Expense log */
+"exp.title" = "Výdavky";
+"exp.new" = "Nový výdavok";
+"exp.edit" = "Upraviť výdavok";
+"exp.add" = "Pridať výdavok";
+"exp.save" = "Uložiť výdavok";
+"exp.update" = "Uložiť zmeny";
+"exp.saved" = "Uložené · %@";
+"exp.category" = "Kategória";
+"exp.title.label" = "Názov";
+"exp.amount" = "Suma";
+"exp.empty.title" = "Žiadne zaznamenané výdavky";
+"exp.empty.body" = "Parkovanie, poistenie, diaľničné nálepky – všetky náklady vozidla na jednom mieste.";
+"exp.filter.all" = "Všetko";
+"exp.filter.empty" = "V tejto kategórii žiadne výdavky.";
+"exp.sum.year" = "Tento rok";
+"exp.sum.month" = "Tento mesiac";
+"exp.export.title" = "Export výdavkov";
+"exp.export.count" = "%d výdavkov vo vybranom období";
+"exp.cat.parking" = "Parkovanie";
+"exp.cat.insurance" = "Poistenie";
+"exp.cat.vignette" = "Diaľničná nálepka";
+"exp.cat.carwash" = "Umývanie auta";
+"exp.cat.tire" = "Pneumatiky";
+"exp.cat.tax" = "Daň / poplatok";
+"exp.cat.repair" = "Oprava";
+"exp.cat.other" = "Ostatné";
+
+/* CO₂ */
+"dash.monthly.co2" = "Mesačné CO₂";
+"st.co2.avg" = "Prie. CO₂/km";
+"st.co2.above" = "%d g/km nad prie. EÚ";
+"st.co2.below" = "%d g/km pod prie. EÚ";
+"st.co2.total.year" = "Celkové CO₂ za rok";
+"st.co2.monthly" = "Mesačné emisie CO₂ (kg)";
+
+/* Stats breakdown */
+"st.gran" = "Rozdelenie";
+"st.gran.weekly" = "Týždenne";
+"st.gran.monthly" = "Mesačne";
+"st.gran.yearly" = "Ročne";
+
+/* Seasonal tire reminder */
+"settings.tire" = "Výmena pneumatík";
+"settings.tire.title" = "Sezónna pripomienka";
+"settings.tire.dates" = "Dátumy upozornení";
+"settings.tire.winter" = "Prezutie na zimné pneumatiky";
+"settings.tire.summer" = "Prezutie na letné pneumatiky";
+"settings.tire.footer" = "Posiela upozornenie raz ročne o 9:00.";
+"notif.tire.winter.title" = "🔵 Čas prezuť na zimné pneumatiky";
+"notif.tire.winter.body" = "Sezóna zimných pneumatík sa začala – nezmeškajte!";
+"notif.tire.summer.title" = "🌞 Čas prezuť na letné pneumatiky";
+"notif.tire.summer.body" = "Blíži sa letná sezóna – prezujte pneumatiky!";
+
+/* Refuel prediction */
+"dash.range.title" = "Odh. dojazd";
+"dash.range.days" = "Tankovanie o";
+"dash.range.days.val" = "%d dní";
+"dash.range.today" = "Dnes";
+"dash.range.level" = "Odh. stav nádrže";
+"dash.range.low" = "Čoskoro tankujte!";
+"notif.refuel.title" = "⛽ Čoskoro bude potrebné tankovať";
+"notif.refuel.body" = "Odh. dojazd: ~%d km – %@ môže byť takmer prázdny.";
+
+/* Sale package */
+"sale.title" = "Predajný balík";
+"sale.context" = "Predajný balík";
+"sale.optional" = "(voliteľné)";
+"sale.seller.section" = "Údaje predávajúceho";
+"sale.seller.name" = "Meno";
+"sale.seller.phone" = "Telefón";
+"sale.seller.email" = "E-mail";
+"sale.generate" = "Vygenerovať PDF";
+"sale.share" = "Zdieľať / Odoslať";
+"sale.preview.section" = "Obsah dokumentu";
+"sale.preview.refuels" = "Tankovania";
+"sale.preview.service" = "Servisný denník";
+"sale.preview.records" = "záznamov";
+"sale.preview.fuel.cost" = "Celkové náklady na palivo";
+"sale.preview.svc.cost" = "Celkové náklady na servis";
+"sale.preview.expenses" = "Ďalšie výdavky";
+"sale.preview.grand.total" = "Celkový súčet";
+"sale.sum.refuels" = "Spolu tankovaní";
+"sale.sum.fuel.cost" = "Náklady na palivo";
+"sale.last.12" = "posledných 12";
+"sale.more.entries" = "+ %d ďalších záznamov";
+
+/* StoreKit / Paywall */
+"store.title" = "FullyFilled Pro";
+"store.subtitle" = "Jednorazový nákup · Navždy vaše · Bez reklám";
+"store.buy" = "Získať FullyFilled Pro";
+"store.onetime" = "jednorazovo · doživotný prístup";
+"store.restore" = "Obnoviť nákup";
+"store.locked" = "Vyžaduje nákup";
+"store.unavailable" = "Produkt momentálne nie je k dispozícii.";
+"store.legal" = "Nákup je prepojený s vaším Apple ID. Klepnutím na Obnoviť nákup získate predchádzajúci nákup.";
+"store.error.unverified" = "Overenie nákupu zlyhalo. Skúste znova.";
+"store.feature.fuel" = "Neobmedzené sledovanie tankovaní";
+"store.feature.service" = "Servisný denník s navigáciou do servisu";
+"store.feature.reminders" = "Pripomienky podľa tachometra";
+"store.feature.export" = "Export PDF (palivo, servis, výdavky)";
+"store.feature.mileage" = "Kniha pracovných jázd";
+"store.feature.expenses" = "Ďalšie výdavky (8 kategórií)";
+"store.feature.icloud" = "Synchronizácia iCloud na všetkých zariadeniach";
+"store.feature.widget" = "Widget na plochu";
+
+/* Monetization */
+"tier.free" = "Zdarma";
+"tier.pro" = "Pro";
+"tier.business" = "Business";
+"tier.peryear" = "/ rok";
+"tier.free.price" = "Zdarma";
+"tier.free.tag" = "Základy, navždy";
+"tier.free.f1" = "Neobmedzené vozidlá a tankovania";
+"tier.free.f2" = "Pripomienky podľa dátumu";
+"tier.free.f3" = "Štatistiky a CO₂";
+"tier.pro.tag" = "Pre vážnych vodičov";
+"tier.business.tag" = "Pre firemné autá a dane";
+"tier.business.inc" = "Všetko z Pro";
+"tier.unlock" = "Odomknúť";
+"tier.subscribe" = "Predplatiť";
+"tier.owned" = "Aktívny";
+"tier.current.free" = "Aktuálny plán";
+"settings.plan.upgrade" = "Klepnutím zobrazíte plány";
+"settings.plan.active" = "Aktívne predplatné · ďakujeme!";
+"feat.service" = "Servisný denník";
+"feat.kmrem" = "Pripomienky podľa tachometra";
+"feat.trip" = "Kalkulačka nákladov na cestu";
+"feat.tire" = "Sezónna pripomienka pneumatík";
+"feat.mileage" = "Kniha pracovných jázd";
+"feat.expenses" = "Ďalšie výdavky";
+"feat.pdf" = "Export PDF (všetko)";
+"nudge.pro" = "Toto je funkcia Pro. Odomknite ju jednorazovým nákupom — navždy vaša.";
+"nudge.business" = "Toto je funkcia Business. Ročný plán odomkne všetky obchodné a daňové nástroje.";
+"nudge.buy.pro" = "Odomknúť Pro – %@";
+"nudge.buy.business" = "Business – %@ / rok";
+"nudge.seeall" = "Zobraziť všetky plány";
+
+/* Subscription disclosure */
+"sub.terms.title" = "%@ – %@ / rok, automatická obnova";
+"sub.terms.renewal" = "Vaše predplatné sa automaticky obnoví 24 hodín pred koncom obdobia, pokiaľ nebude zrušené vopred. Účet je zaťažený za obnovenie do 24 hodín pred koncom obdobia. Predplatné môžete spravovať a zrušiť v nastaveniach účtu App Store po nákupe.";
+"sub.terms.link" = "Podmienky používania";
+"sub.privacy.link" = "Zásady ochrany osobných údajov";
+
+/* Cost of ownership */
+"st.tco.title" = "Náklady na vlastníctvo";
+"st.tco.perkm" = "Náklady na vzdialenosť";
+"st.tco.total" = "Spolu";
+"st.tco.permonth" = "Prie. mesačne";
+"st.tco.fuel" = "Palivo";
+"st.tco.service" = "Servis";
+"st.tco.other" = "Ostatné";
+
+/* CSV */
+"done" = "Hotovo";
+"feat.csv" = "Export CSV";
+"csv.menu.pdf" = "Exportovať ako PDF";
+"csv.menu.export" = "Exportovať ako CSV";
+"csv.menu.import" = "Importovať z CSV";
+"csv.export.title" = "Export do CSV";
+"csv.export.desc" = "Stiahnite si kompletný denník tankovaní ako CSV súbor – otvorte v tabuľkovom procesore alebo importujte do inej aplikácie.";
+"csv.export.rows" = "%d tankovaní";
+"csv.import.title" = "Import z CSV";
+"csv.import.desc" = "Vyberte CSV súbor (napr. export z inej aplikácie). Vyžadujú sa stĺpce dátum, tachometer a objem.";
+"csv.import.into" = "Do: %@";
+"csv.import.choose" = "Vybrať súbor";
+"csv.import.parsed" = "Načítaných %d riadkov";
+"csv.import.skipped" = "Preskočených %d riadkov (neúplných)";
+"csv.import.range" = "Rozsah: %@ – %@";
+"csv.import.confirm" = "Importovať %d záznamov";
+"csv.import.done" = "Importovaných %d záznamov";
+"csv.import.empty" = "Žiadne platné riadky. Očakávané stĺpce: dátum, tachometer, objem.";
+"csv.import.error.read" = "Súbor sa nedá prečítať.";
+"csv.import.error.columns" = "Chýba povinný stĺpec. Vyžadujú sa aspoň dátum, tachometer a objem.";
+
+/* Siri Shortcut */
+"intent.logRefuel.title" = "Zaznamenať tankovanie";
+"intent.logRefuel.desc" = "Pridať nové tankovanie do FullyFilled.";
+"intent.logRefuel.short" = "Tankovanie";
+"fuel.odometer.suggest" = "Odhadované: %@";
+
+/* Delete */
+"veh.delete.body.count" = "\"%@\" a všetky jeho údaje budú trvalo vymazané — celkom %d záznamov (tankovania, servisy, pripomienky, jazdy, výdavky). Toto nie je možné vrátiť.";
+"undo.deleted" = "Vymazané";
+"undo.action" = "Vrátiť späť";
+
+/* Vignette */
+"rem.type.vignette" = "Diaľničná známka";
+
+/* Language */
+"settings.language" = "Jazyk";
+"settings.lang.system" = "Systémový";
+
+"store.retry" = "Skúsiť znova";
+
+/* Currency converter */
+"fuel.converter.title" = "Menič mien";
+"fuel.converter.amount" = "Suma";
+"fuel.converter.result" = "Prevedené";
+"fuel.converter.use" = "Použiť ako jednotkovú cenu";
+"fuel.converter.disclaimer" = "Približný offline kurz — len orientačne.";
+"fuel.converter.total" = "Spolu zaplatené";
+"fuel.converter.unit.price" = "Vypočítaná jednotková cena";
+"fuel.converter.need.volume" = "Najprv zadajte množstvo pre výpočet jednotkovej ceny.";
+"fuel.converter.rate.date" = "Dátum kurzu: %@";
+"fuel.converter.offline" = "Približný offline kurz.";
+"fuel.converter.source" = "Zdroj: frankfurter.app (ECB)";
+
+/* Mark reminder as done */
+"rs.done.confirm" = "Označiť \"%@\" ako hotové?";
+"rs.done.confirm.action" = "Áno, hotovo";
+
+/* Dual Energy hero */
+"hero.consumption" = "Priemerná spotreba";
+"hero.status.ok" = "Pripravené";
+"hero.range" = "≈ dojazd %@";
+
+/* EV-specific */
+"dash.monthly.charging" = "Tento mesiac · nabíjanie";
+"fuel.new.ev" = "Nové nabíjanie";
+"fuel.edit.ev" = "Upraviť nabíjanie";
+
+/* Document attachment */
+"attach.title" = "Dokument";
+"attach.add" = "Pridať dokument";
+"attach.error.large" = "Súbor je príliš veľký (max. 10 MB).";
+
+/* Delete reminder confirmation */
+"rem.delete.confirm" = "Vymazať túto pripomienku?";

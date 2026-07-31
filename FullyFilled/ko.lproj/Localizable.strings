@@ -1,0 +1,513 @@
+/* Tabs */
+"tab.overview" = "개요";
+"tab.reminders" = "알림";
+"tab.service" = "정비";
+"tab.stats" = "통계";
+
+/* Dashboard */
+"dash.consumption.current" = "현재 연비";
+"dash.consumption.unit" = "L / 100km";
+"dash.monthly.cost" = "이번 달 · 연료";
+"dash.avg.consumption" = "평균 연비 / 100km";
+"dash.recent" = "최근 주유";
+"dash.all" = "전체";
+"dash.empty" = "이 차량에 대한 주유 기록이 아직 없습니다.\n+를 눌러 첫 기록을 추가하세요.";
+"dash.urgent.overdue" = "%d일 지남";
+"dash.urgent.upcoming" = "%d일 후 · %@";
+
+/* Fuel form */
+"fuel.new" = "새 주유";
+"fuel.edit" = "주유 편집";
+"fuel.odometer" = "주행거리계";
+"fuel.quantity" = "수량";
+"fuel.unit.price" = "단가";
+"fuel.date" = "날짜";
+"fuel.station" = "주유소 (선택)";
+"fuel.total" = "합계";
+"fuel.full.tank" = "완충";
+"fuel.full.tank.sub" = "더 정확한 연비 계산을 위해";
+"fuel.save" = "주유 저장";
+"fuel.success" = "%@ · 연비 업데이트 중";
+"fuel.unknown" = "알 수 없음";
+
+/* Reminder form */
+"rem.new" = "새 알림";
+"rem.edit" = "알림 편집";
+"rem.type" = "유형";
+"rem.name" = "이름";
+"rem.due" = "기한";
+"rem.note" = "메모 (선택)";
+"rem.days.info" = "%d일 후 · 14일·3일 전 알림";
+"rem.save" = "알림 저장";
+"rem.success" = "\"%@\" 추가됨";
+"rem.type.inspection" = "검사";
+"rem.type.service" = "정비";
+"rem.type.insurance" = "보험";
+
+/* Service form */
+"svc.new" = "새 정비 기록";
+"svc.edit" = "정비 편집";
+"svc.desc" = "작업 설명";
+"svc.cost" = "비용";
+"svc.parts" = "부품 / 상세";
+"svc.shop" = "정비소";
+"svc.save" = "저장";
+"svc.success" = "%@ 기록됨";
+
+/* Vehicle form */
+"veh.new" = "새 차량";
+"veh.edit" = "차량 편집";
+"veh.name" = "이름";
+"veh.trim" = "트림 (선택)";
+"veh.fuel" = "연료 종류";
+"veh.plate" = "번호판";
+"veh.km" = "주행거리계";
+"veh.tank" = "연료 탱크 용량 (선택)";
+"veh.tank.hint" = "입력하면 주행 거리와 연료량이 더 정확해집니다.";
+"veh.battery" = "배터리 용량 (선택)";
+"veh.battery.hint" = "입력하면 주행 거리와 배터리 잔량이 더 정확해집니다.";
+"veh.color" = "색상";
+"veh.add" = "차량 추가";
+"veh.save" = "변경사항 저장";
+"veh.delete" = "차량 삭제";
+"veh.delete.confirm" = "이 차량을 삭제할까요?";
+"veh.delete.action" = "모든 기록과 함께 삭제";
+"veh.delete.body" = "주유, 알림, 정비 기록도 함께 삭제됩니다.";
+"veh.delete.msg" = "%@의 모든 주유, 알림, 정비 기록이 함께 삭제됩니다.";
+"veh.success" = "%@ 저장됨";
+
+/* Fuel kinds */
+"fk.petrol" = "휘발유";
+"fk.diesel" = "디젤";
+"fk.electric" = "전기";
+"fk.hybrid" = "하이브리드";
+
+/* Log screen */
+"log.title" = "주유 기록";
+"log.empty" = "+를 눌러 첫 기록을 추가하세요.";
+
+/* Reminders screen */
+"rs.title" = "알림";
+"rs.empty" = "검사, 정비, 보험 — +를 누르세요.";
+"rs.overdue" = "%d일 지남";
+"rs.days" = "%d일";
+"rs.notif.title" = "알림이 꺼져 있습니다";
+"rs.notif.body" = "설정에서 알림을 켜면 기한 전에 받을 수 있습니다.";
+
+/* Service screen */
+"ss.title" = "정비 기록";
+"ss.total" = "총 정비 비용";
+
+/* Stats */
+"st.title" = "통계";
+"st.consumption" = "연비 (L/100km)";
+"st.cost" = "월별 비용 (€)";
+"st.empty" = "차트를 표시할 데이터가 부족합니다.";
+
+/* No vehicle */
+"nv.title" = "차량 없음";
+"nv.body" = "기록을 시작하려면 차량을 추가하세요.";
+"nv.button" = "차량 추가";
+"nv.inline" = "먼저 개요 탭에서 차량을 추가하세요.";
+
+/* Vehicle switcher */
+"sw.title" = "차량";
+"sw.add" = "차량 추가";
+
+/* Context menu */
+"action.edit" = "편집";
+"action.delete" = "삭제";
+
+/* Shared */
+"saved" = "저장됨";
+"cancel" = "취소";
+
+/* Notifications */
+"notif.14" = "14일 후 — %@";
+"notif.3" = "3일밖에 안 남았습니다! 기한: %@";
+
+/* Settings */
+"settings.title" = "설정";
+"settings.units" = "단위";
+"settings.distance" = "거리";
+"settings.consumption" = "연비";
+"settings.volume" = "부피";
+"settings.currency" = "통화 기호";
+"settings.about" = "정보";
+"settings.version" = "버전";
+"unit.km" = "킬로미터 (km)";
+"unit.mi" = "마일 (mi)";
+"unit.l100km" = "L / 100km  (EU 표준)";
+"unit.mpgus" = "mpg US  (미국)";
+"unit.mpguk" = "mpg UK  (영국)";
+"unit.kml" = "km / L  (일본 / 일부 EU)";
+"unit.liter" = "리터 (L)";
+"unit.galus" = "US 갤런";
+"unit.galuk" = "UK 갤런";
+"st.consumption.label" = "연비";
+"st.cost.label" = "월별 비용";
+
+/* Receipt photo */
+"receipt.title" = "영수증 / 사진";
+"receipt.add" = "사진 추가";
+"receipt.source.title" = "사진 소스";
+"receipt.camera" = "카메라";
+"receipt.library" = "사진 보관함";
+"receipt.share" = "공유";
+"receipt.tap.hint" = "탭하여 보기 · 두 손가락으로 확대";
+
+/* PDF Export */
+"export.title" = "PDF 내보내기";
+"export.period" = "기간";
+"export.weekly" = "주간";
+"export.monthly" = "월간";
+"export.yearly" = "연간";
+"export.custom" = "사용자 지정";
+"export.custom.from" = "시작 날짜";
+"export.custom.to" = "종료 날짜";
+"export.type" = "내용";
+"export.type.fuel" = "주유";
+"export.type.service" = "정비";
+"export.type.combined" = "둘 다";
+"export.options" = "옵션";
+"export.receipts" = "영수증 사진 포함";
+"export.receipts.sub" = "PDF에 JPEG 이미지 내장";
+"export.generate" = "PDF 생성";
+"export.generating" = "생성 중…";
+"export.share" = "공유 / 저장";
+"export.regenerate" = "다시 생성";
+"export.empty" = "선택한 기간의 데이터가 없습니다.";
+"export.error" = "PDF 생성에 실패했습니다. 다시 시도하세요.";
+"export.total" = "합계";
+"export.sum.count" = "주유 횟수";
+"export.sum.volume" = "총 주유량";
+"export.sum.cost" = "총 비용";
+"export.sum.avg" = "평균 연비";
+"export.sum.svc.count" = "정비 건수";
+"export.sum.svc.cost" = "총 정비 비용";
+"export.pdf.generated" = "생성됨: %@";
+"export.language" = "언어";
+"export.preview" = "미리보기";
+
+/* Service – workshop contact */
+"svc.phone" = "전화번호";
+"svc.address" = "주소";
+"svc.call" = "전화";
+"svc.map" = "지도";
+"svc.detail.title" = "정비 상세";
+
+/* Odometer-based reminders */
+"rem.type.oil" = "엔진오일 교환";
+"rem.type.tire" = "타이어 교체";
+"rem.type.airfilter" = "에어 필터";
+"rem.type.brakes" = "브레이크 패드";
+"rem.type.timing" = "타이밍 벨트";
+"rem.trigger" = "알림 조건";
+"rem.trigger.date" = "날짜";
+"rem.trigger.km" = "주행거리계";
+"rem.trigger.both" = "둘 다";
+"rem.km.last" = "마지막 정비 시점";
+"rem.km.interval" = "반복 주기";
+"rem.km.warning" = "사전 경고";
+"rem.km.preview" = "다음 기한 %d · 남은 %d %@";
+"rs.km.remaining" = "%d km 남음";
+"rs.km.overdue" = "%d km 초과";
+"dash.urgent.km.overdue" = "%d km 초과";
+"dash.urgent.km.upcoming" = "%d km 이내 기한";
+"notif.km.warning" = "%d km 남음 — 곧 정비 시기!";
+"notif.km.overdue" = "정비 주기 %d km 초과";
+
+/* Widget */
+"widget.desc" = "연비, 월별 비용, 알림.";
+"widget.updated" = "업데이트됨";
+"widget.allclear" = "이상 없음";
+
+/* Trip Cost Calculator */
+"trip.title" = "여행 비용 계산기";
+"trip.section.route" = "경로";
+"trip.section.fuel" = "연료";
+"trip.section.extras" = "추가 비용";
+"trip.distance" = "거리";
+"trip.consumption" = "연비";
+"trip.fuel.price" = "연료 가격";
+"trip.use.avg" = "평균 연비 사용";
+"trip.toll" = "고속도로 / 통행료";
+"trip.parking" = "주차";
+"trip.other" = "기타";
+"trip.hint" = "거리를 입력하면 결과가 표시됩니다.";
+"trip.result.title" = "경로";
+"trip.result.total" = "총 비용";
+"trip.result.fuel.detail" = "%@ × %@";
+"trip.result.per.km" = "km당 비용";
+"trip.reset" = "초기화";
+
+/* Business Mileage Log */
+"mileage.title" = "주행 거리 기록";
+"mileage.new" = "새 출장";
+"mileage.edit" = "출장 편집";
+"mileage.add" = "출장 추가";
+"mileage.save" = "출장 저장";
+"mileage.update" = "변경사항 저장";
+"mileage.saved" = "저장됨 · %@";
+"mileage.purpose" = "목적";
+"mileage.from" = "출발";
+"mileage.to" = "도착";
+"mileage.from.hint" = "예: 사무실, 빈";
+"mileage.to.hint" = "예: 고객사, 그라츠";
+"mileage.distance" = "거리 (편도)";
+"mileage.return" = "왕복";
+"mileage.return.label" = "왕복";
+"mileage.rate" = "km당 단가";
+"mileage.total.km" = "총 km";
+"mileage.total.amount" = "공제액";
+"mileage.this.month" = "이번 달";
+"mileage.preview.km" = "청구 km";
+"mileage.preview.amount" = "금액";
+"mileage.billable" = "청구 가능";
+"mileage.amount" = "금액";
+"mileage.route" = "경로";
+"mileage.rate.label" = "km당 단가";
+"mileage.empty.title" = "기록된 출장 없음";
+"mileage.empty.body" = "출장을 기록하여 세금 공제를 계산하세요.";
+"mileage.export.title" = "주행 기록 내보내기";
+"mileage.export.count" = "선택한 기간 동안 %d건";
+"mileage.export.count.label" = "출장";
+"mileage.preset.client" = "고객 방문";
+"mileage.preset.office" = "사무실";
+"mileage.preset.meeting" = "회의";
+"mileage.preset.training" = "교육";
+"mileage.preset.delivery" = "배송";
+"settings.mileage" = "주행 거리";
+"settings.mileage.rate" = "km당 단가";
+"settings.mileage.presets" = "국가별";
+"settings.mileage.custom" = "사용자 단가";
+"settings.mileage.custom.header" = "직접 입력";
+
+/* Expense log */
+"exp.title" = "지출";
+"exp.new" = "새 지출";
+"exp.edit" = "지출 편집";
+"exp.add" = "지출 추가";
+"exp.save" = "지출 저장";
+"exp.update" = "변경사항 저장";
+"exp.saved" = "저장됨 · %@";
+"exp.category" = "카테고리";
+"exp.title.label" = "제목";
+"exp.amount" = "금액";
+"exp.empty.title" = "기록된 지출 없음";
+"exp.empty.body" = "주차, 보험, 통행권 — 모든 차량 비용을 한 곳에.";
+"exp.filter.all" = "전체";
+"exp.filter.empty" = "이 카테고리에는 지출이 없습니다.";
+"exp.sum.year" = "올해";
+"exp.sum.month" = "이번 달";
+"exp.export.title" = "지출 내보내기";
+"exp.export.count" = "선택한 기간 동안 %d건";
+"exp.cat.parking" = "주차";
+"exp.cat.insurance" = "보험";
+"exp.cat.vignette" = "통행권";
+"exp.cat.carwash" = "세차";
+"exp.cat.tire" = "타이어";
+"exp.cat.tax" = "세금 / 부과금";
+"exp.cat.repair" = "수리";
+"exp.cat.other" = "기타";
+
+/* CO₂ emissions */
+"dash.monthly.co2" = "이번 달 CO₂";
+"st.co2.avg" = "평균 CO₂/km";
+"st.co2.above" = "EU 평균보다 %d g/km 높음";
+"st.co2.below" = "EU 평균보다 %d g/km 낮음";
+"st.co2.total.year" = "올해 총 CO₂";
+"st.co2.monthly" = "월별 CO₂ 배출 (kg)";
+
+/* Stats breakdown */
+"st.gran" = "구분";
+"st.gran.weekly" = "주간";
+"st.gran.monthly" = "월간";
+"st.gran.yearly" = "연간";
+
+/* Seasonal tire reminder */
+"settings.tire" = "타이어 교체";
+"settings.tire.title" = "계절 알림";
+"settings.tire.dates" = "알림 날짜";
+"settings.tire.winter" = "겨울 타이어 교체";
+"settings.tire.summer" = "여름 타이어 교체";
+"settings.tire.footer" = "연 1회 오전 9시에 알림을 보냅니다.";
+"notif.tire.winter.title" = "🔵 겨울 타이어로 교체할 시기";
+"notif.tire.winter.body" = "겨울 타이어 시즌이 시작되었습니다 — 놓치지 마세요!";
+"notif.tire.summer.title" = "🌞 여름 타이어로 교체할 시기";
+"notif.tire.summer.body" = "여름 시즌이 다가옵니다 — 타이어를 교체하세요!";
+
+/* Refuel prediction */
+"dash.range.title" = "예상 주행 가능";
+"dash.range.days" = "주유 예상";
+"dash.range.days.val" = "%d일 후";
+"dash.range.today" = "오늘";
+"dash.range.level" = "예상 잔량";
+"dash.range.low" = "곧 주유 필요!";
+"notif.refuel.title" = "⛽ 곧 주유가 필요합니다";
+"notif.refuel.body" = "예상 주행 가능: 약 %d km — %@의 연료가 부족합니다.";
+
+/* Sale package */
+"sale.title" = "판매 패키지";
+"sale.context" = "판매 패키지";
+"sale.optional" = "(선택)";
+"sale.seller.section" = "판매자 정보";
+"sale.seller.name" = "이름";
+"sale.seller.phone" = "전화";
+"sale.seller.email" = "이메일";
+"sale.generate" = "PDF 생성";
+"sale.share" = "공유 / 보내기";
+"sale.preview.section" = "문서 내용";
+"sale.preview.refuels" = "주유";
+"sale.preview.service" = "정비 기록";
+"sale.preview.records" = "건";
+"sale.preview.fuel.cost" = "총 연료 비용";
+"sale.preview.svc.cost" = "총 정비 비용";
+"sale.preview.expenses" = "기타 지출";
+"sale.preview.grand.total" = "총 합계";
+"sale.sum.refuels" = "총 주유 횟수";
+"sale.sum.fuel.cost" = "연료 비용";
+"sale.last.12" = "최근 12개";
+"sale.more.entries" = "+ %d건 더";
+
+/* StoreKit / Paywall */
+"store.title" = "FullyFilled Pro";
+"store.subtitle" = "1회 결제 · 평생 소유 · 광고 없음";
+"store.buy" = "FullyFilled Pro 받기";
+"store.onetime" = "1회 결제 · 평생 사용";
+"store.restore" = "구매 복원";
+"store.locked" = "구매가 필요합니다";
+"store.unavailable" = "현재 제품을 사용할 수 없습니다.";
+"store.legal" = "구매는 Apple ID에 연결됩니다. 이전 구매를 가져오려면 \"구매 복원\"을 누르세요.";
+"store.error.unverified" = "구매 검증에 실패했습니다. 다시 시도하세요.";
+"store.feature.fuel" = "무제한 주유 기록";
+"store.feature.service" = "정비소 길찾기 포함 정비 기록";
+"store.feature.reminders" = "주행거리 기반 알림";
+"store.feature.export" = "PDF 내보내기 (연료, 정비, 지출)";
+"store.feature.mileage" = "출장 주행 기록";
+"store.feature.expenses" = "기타 지출 (8개 카테고리)";
+"store.feature.icloud" = "모든 기기에서 iCloud 동기화";
+"store.feature.widget" = "홈 화면 위젯";
+
+/* Monetization – tiers, paywall, nudge */
+"tier.free" = "무료";
+"tier.pro" = "Pro";
+"tier.business" = "Business";
+"tier.peryear" = "/ 년";
+"tier.free.price" = "무료";
+"tier.free.tag" = "기본 기능, 평생";
+"tier.free.f1" = "무제한 차량 & 주유";
+"tier.free.f2" = "날짜 기반 알림";
+"tier.free.f3" = "통계 & CO₂";
+"tier.pro.tag" = "진지한 운전자를 위해";
+"tier.business.tag" = "법인 차량 & 세무용";
+"tier.business.inc" = "Pro의 모든 기능 포함";
+"tier.unlock" = "잠금 해제";
+"tier.subscribe" = "구독";
+"tier.owned" = "활성";
+"tier.current.free" = "현재 플랜";
+"settings.plan.upgrade" = "탭하여 플랜 보기";
+"settings.plan.active" = "구독 활성 · 감사합니다!";
+"feat.service" = "정비 기록";
+"feat.kmrem" = "주행거리 기반 알림";
+"feat.trip" = "여행 비용 계산기";
+"feat.tire" = "계절 타이어 알림";
+"feat.mileage" = "출장 주행 기록";
+"feat.expenses" = "기타 지출";
+"feat.pdf" = "PDF 내보내기 (전체)";
+"nudge.pro" = "Pro 기능입니다. 1회 결제로 평생 사용하세요.";
+"nudge.business" = "Business 기능입니다. 연간 플랜으로 모든 비즈니스/세무 도구를 이용하세요.";
+"nudge.buy.pro" = "Pro 잠금 해제 — %@";
+"nudge.buy.business" = "Business — %@ / 년";
+"nudge.seeall" = "모든 플랜 보기";
+
+/* Subscription disclosure (Apple 3.1.2) */
+"sub.terms.title" = "%@ — %@ / 년, 자동 갱신";
+"sub.terms.renewal" = "구독은 기간 종료 24시간 전에 미리 취소하지 않으면 자동으로 갱신됩니다. 결제는 기간 종료 24시간 이내에 청구됩니다. 구매 후 App Store 계정 설정에서 구독을 관리하고 취소할 수 있습니다.";
+"sub.terms.link" = "이용약관";
+"sub.privacy.link" = "개인정보 처리방침";
+
+/* Cost of ownership (TCO) */
+"st.tco.title" = "보유 비용";
+"st.tco.perkm" = "거리당 비용";
+"st.tco.total" = "합계";
+"st.tco.permonth" = "월 평균";
+"st.tco.fuel" = "연료";
+"st.tco.service" = "정비";
+"st.tco.other" = "기타";
+
+/* CSV import/export */
+"done" = "완료";
+"feat.csv" = "CSV 내보내기";
+"csv.menu.pdf" = "PDF로 내보내기";
+"csv.menu.export" = "CSV로 내보내기";
+"csv.menu.import" = "CSV에서 가져오기";
+"csv.export.title" = "CSV 내보내기";
+"csv.export.desc" = "전체 주유 기록을 CSV 파일로 다운로드하세요 — 스프레드시트에서 열거나 다른 앱으로 가져올 수 있습니다.";
+"csv.export.rows" = "%d건의 주유";
+"csv.import.title" = "CSV 가져오기";
+"csv.import.desc" = "CSV 파일을 선택하세요 (예: 다른 앱에서 내보낸 파일). 날짜, 주행거리계, 수량 열이 필요합니다.";
+"csv.import.into" = "대상: %@";
+"csv.import.choose" = "파일 선택";
+"csv.import.parsed" = "%d행 읽음";
+"csv.import.skipped" = "%d행 건너뜀 (불완전)";
+"csv.import.range" = "범위: %@ — %@";
+"csv.import.confirm" = "%d건 가져오기";
+"csv.import.done" = "%d건 가져옴";
+"csv.import.empty" = "유효한 행이 없습니다. 필요한 열: 날짜, 주행거리계, 수량.";
+"csv.import.error.read" = "파일을 읽을 수 없습니다.";
+"csv.import.error.columns" = "필수 열이 없습니다. 최소한 날짜, 주행거리계, 수량이 필요합니다.";
+
+/* Siri Shortcut + km-javaslat */
+"intent.logRefuel.title" = "주유 기록";
+"intent.logRefuel.desc" = "FullyFilled에 새 주유 기록을 추가합니다.";
+"intent.logRefuel.short" = "주유";
+"fuel.odometer.suggest" = "예상: %@";
+
+/* Törlés-megerősítés + visszavonás */
+"veh.delete.body.count" = "\"%@\"와 모든 데이터가 영구 삭제됩니다 — 총 %d건 (주유, 정비, 알림, 출장, 지출). 되돌릴 수 없습니다.";
+"undo.deleted" = "삭제됨";
+"undo.action" = "실행 취소";
+
+/* Vignette emlékeztető-típus */
+"rem.type.vignette" = "고속도로 통행권";
+
+/* In-app language selector */
+"settings.language" = "언어";
+"settings.lang.system" = "시스템";
+
+"store.retry" = "다시 시도";
+
+/* 통화 변환기 (주유 양식) */
+"fuel.converter.title" = "통화 변환기";
+"fuel.converter.amount" = "금액";
+"fuel.converter.result" = "변환됨";
+"fuel.converter.use" = "단가로 사용";
+"fuel.converter.disclaimer" = "오프라인 근사 환율 — 참고용입니다.";
+
+/* 통화 변환기 v2 */
+"fuel.converter.total" = "지불 총액";
+"fuel.converter.unit.price" = "계산된 단가";
+"fuel.converter.need.volume" = "단가를 계산하려면 먼저 수량을 입력하세요.";
+"fuel.converter.rate.date" = "환율 날짜: %@";
+"fuel.converter.offline" = "오프라인 근사 환율.";
+"fuel.converter.source" = "출처: frankfurter.app (ECB)";
+
+/* 알림을 완료로 표시 */
+"rs.done.confirm" = "\"%@\"을(를) 완료로 표시하시겠습니까?";
+"rs.done.confirm.action" = "예, 완료";
+
+/* Dual Energy hero */
+"hero.consumption" = "평균 연비";
+"hero.status.ok" = "준비됨";
+"hero.range" = "주행가능 ≈ %@";
+
+/* EV 전용 라벨 */
+"dash.monthly.charging" = "이번 달 · 충전";
+"fuel.new.ev" = "새 충전";
+"fuel.edit.ev" = "충전 편집";
+
+/* 첨부 문서 (정비) */
+"attach.title" = "문서";
+"attach.add" = "문서 추가";
+"attach.error.large" = "파일이 너무 큽니다 (최대 10 MB).";

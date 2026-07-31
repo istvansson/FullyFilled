@@ -1,0 +1,497 @@
+"tab.overview" = "概览";
+"tab.reminders" = "提醒";
+"tab.service" = "维修";
+"tab.stats" = "统计";
+
+"dash.consumption.current" = "当前油耗";
+"dash.consumption.unit" = "升 / 100 公里";
+"dash.monthly.cost" = "本月 · 燃油费";
+"dash.avg.consumption" = "平均油耗 / 100 公里";
+"dash.recent" = "最近加油记录";
+"dash.all" = "全部";
+"dash.empty" = "此车辆暂无加油记录。\n点击 + 添加第一条记录。";
+"dash.urgent.overdue" = "已逾期 %d 天";
+"dash.urgent.upcoming" = "%d 天后 · %@";
+
+"fuel.new" = "新增加油";
+"fuel.edit" = "编辑加油记录";
+"fuel.odometer" = "里程表";
+"fuel.quantity" = "加油量";
+"fuel.unit.price" = "单价";
+"fuel.date" = "日期";
+"fuel.station" = "加油站（可选）";
+"fuel.total" = "总金额";
+"fuel.full.tank" = "加满油箱";
+"fuel.full.tank.sub" = "以获得更准确的油耗计算";
+"fuel.save" = "保存加油记录";
+"fuel.success" = "%@ · 正在更新油耗";
+"fuel.unknown" = "未知";
+
+"rem.new" = "新增提醒";
+"rem.edit" = "编辑提醒";
+"rem.type" = "类型";
+"rem.name" = "名称";
+"rem.due" = "到期日期";
+"rem.note" = "备注（可选）";
+"rem.days.info" = "%d 天后 · 将在 14 天和 3 天前发送通知";
+"rem.save" = "保存提醒";
+"rem.success" = "已添加「%@」";
+"rem.type.inspection" = "年检";
+"rem.type.service" = "保养";
+"rem.type.insurance" = "保险";
+
+"svc.new" = "新增维修记录";
+"svc.edit" = "编辑维修记录";
+"svc.desc" = "维修项目";
+"svc.cost" = "费用";
+"svc.parts" = "零件 / 详情";
+"svc.shop" = "维修店";
+"svc.save" = "保存维修记录";
+"svc.success" = "已记录 %@";
+
+"veh.new" = "新增车辆";
+"veh.edit" = "编辑车辆";
+"veh.name" = "名称";
+"veh.trim" = "配置（可选）";
+"veh.fuel" = "燃料类型";
+"veh.plate" = "车牌号";
+"veh.km" = "里程表";
+"veh.tank" = "油箱容量（可选）";
+"veh.tank.hint" = "填写后续航和油量更准确。";
+"veh.battery" = "电池容量（可选）";
+"veh.battery.hint" = "填写后续航和电量更准确。";
+"veh.color" = "颜色";
+"veh.add" = "添加车辆";
+"veh.save" = "保存更改";
+"veh.delete" = "删除车辆";
+"veh.delete.confirm" = "确定删除此车辆？";
+"veh.delete.action" = "删除并清空所有记录";
+"veh.delete.body" = "加油记录、提醒和维修记录也将被删除。";
+"veh.delete.msg" = "%@ 的所有加油记录、提醒和维修记录也将被删除。";
+"veh.success" = "已保存 %@";
+
+"fk.petrol" = "汽油";
+"fk.diesel" = "柴油";
+"fk.electric" = "电动";
+"fk.hybrid" = "混动";
+
+"log.title" = "加油记录";
+"log.empty" = "点击 + 添加第一条记录。";
+
+"rs.title" = "提醒";
+"rs.empty" = "年检、保养或保险 – 点击 + 添加。";
+"rs.overdue" = "逾期 %d 天";
+"rs.days" = "%d 天";
+"rs.notif.title" = "通知已关闭";
+"rs.notif.body" = "在设置中开启，以在截止日期前收到提醒。";
+
+"ss.title" = "维修记录";
+"ss.total" = "总维修费用";
+
+"st.title" = "统计";
+"st.consumption" = "油耗（升/100 公里）";
+"st.cost" = "月度费用（€）";
+"st.empty" = "数据不足，暂无法显示图表。";
+
+"nv.title" = "无车辆";
+"nv.body" = "添加车辆以开始记录。";
+"nv.button" = "添加车辆";
+"nv.inline" = "请先在概览选项卡中添加车辆。";
+
+"sw.title" = "车辆";
+"sw.add" = "添加新车辆";
+
+"action.edit" = "编辑";
+"action.delete" = "删除";
+
+"saved" = "已保存";
+"cancel" = "取消";
+
+"notif.14" = "14 天后到期 – %@";
+"notif.3" = "仅剩 3 天！到期日：%@";
+
+/* 设置 */
+"settings.title" = "设置";
+"settings.units" = "计量单位";
+"settings.distance" = "距离";
+"settings.consumption" = "油耗";
+"settings.volume" = "容积";
+"settings.currency" = "货币符号";
+"settings.about" = "关于";
+"settings.version" = "版本";
+"unit.km" = "公里 (km)";
+"unit.mi" = "英里 (mi)";
+"unit.l100km" = "升 / 100 公里（欧盟标准）";
+"unit.mpgus" = "mpg US（美国）";
+"unit.mpguk" = "mpg UK（英制）";
+"unit.kml" = "公里 / 升";
+"unit.liter" = "升 (l)";
+"unit.galus" = "美制加仑";
+"unit.galuk" = "英制加仑";
+"st.consumption.label" = "油耗";
+"st.cost.label" = "月度费用";
+
+/* 收据照片 */
+"receipt.title" = "收据 / 照片";
+"receipt.add" = "添加照片";
+"receipt.source.title" = "照片来源";
+"receipt.camera" = "相机";
+"receipt.library" = "相册";
+"receipt.share" = "分享";
+"receipt.tap.hint" = "点击查看 · 捏合缩放";
+
+/* PDF 导出 */
+"export.title" = "PDF 导出";
+"export.period" = "时间段";
+"export.weekly" = "本周";
+"export.monthly" = "本月";
+"export.yearly" = "本年";
+"export.custom" = "自定义";
+"export.custom.from" = "开始日期";
+"export.custom.to" = "结束日期";
+"export.type" = "内容";
+"export.type.fuel" = "加油记录";
+"export.type.service" = "维修记录";
+"export.type.combined" = "全部";
+"export.options" = "选项";
+"export.receipts" = "包含收据照片";
+"export.receipts.sub" = "将 JPEG 图片嵌入 PDF";
+"export.generate" = "生成 PDF";
+"export.generating" = "生成中…";
+"export.share" = "分享 / 保存";
+"export.regenerate" = "重新生成";
+"export.empty" = "所选时间段内无数据。";
+"export.error" = "PDF 生成失败，请重试。";
+"export.total" = "合计";
+"export.sum.count" = "加油次数";
+"export.sum.volume" = "总加油量";
+"export.sum.cost" = "总费用";
+"export.sum.avg" = "平均油耗";
+"export.sum.svc.count" = "维修记录数";
+"export.sum.svc.cost" = "维修总费用";
+"export.pdf.generated" = "生成时间：%@";
+"export.language" = "语言";
+"export.preview" = "预览";
+
+/* 维修 – 维修店联系方式 */
+"svc.phone" = "电话号码";
+"svc.address" = "地址";
+"svc.call" = "拨打";
+"svc.map" = "地图";
+"svc.detail.title" = "维修详情";
+
+/* 里程提醒 */
+"rem.type.oil" = "换机油";
+"rem.type.tire" = "换轮胎";
+"rem.type.airfilter" = "空气滤清器";
+"rem.type.brakes" = "刹车片";
+"rem.type.timing" = "正时皮带";
+"rem.trigger" = "提醒方式";
+"rem.trigger.date" = "日期";
+"rem.trigger.km" = "里程";
+"rem.trigger.both" = "两者";
+"rem.km.last" = "上次保养里程";
+"rem.km.interval" = "每隔";
+"rem.km.warning" = "提前提醒";
+"rem.km.preview" = "下次保养：%d km · 还差 %d %@";
+"rs.km.remaining" = "还差 %d km";
+"rs.km.overdue" = "已超 %d km";
+"dash.urgent.km.overdue" = "已超 %d km";
+"dash.urgent.km.upcoming" = "%d km 内到期";
+"notif.km.warning" = "还有 %d km 即将需要保养";
+"notif.km.overdue" = "已超过保养里程 %d km";
+
+/* Widget */
+"widget.desc" = "油耗、月度费用和提醒。";
+"widget.updated" = "已更新";
+"widget.allclear" = "一切正常";
+
+/* 行程费用计算器 */
+"trip.title" = "行程费用计算器";
+"trip.section.route" = "路线";
+"trip.section.fuel" = "燃油";
+"trip.section.extras" = "其他费用";
+"trip.distance" = "距离";
+"trip.consumption" = "油耗";
+"trip.fuel.price" = "燃油价格";
+"trip.use.avg" = "使用平均油耗";
+"trip.toll" = "高速 / 过路费";
+"trip.parking" = "停车费";
+"trip.other" = "其他";
+"trip.hint" = "输入距离以查看结果。";
+"trip.result.title" = "路线";
+"trip.result.total" = "总费用";
+"trip.result.fuel.detail" = "%@ × %@";
+"trip.result.per.km" = "每公里费用";
+"trip.reset" = "重置";
+
+/* 行驶里程日志 */
+"mileage.title" = "里程日志";
+"mileage.new" = "新增商务行程";
+"mileage.edit" = "编辑行程";
+"mileage.add" = "添加行程";
+"mileage.save" = "保存行程";
+"mileage.update" = "保存更改";
+"mileage.saved" = "已保存 · %@";
+"mileage.purpose" = "事由";
+"mileage.from" = "出发地";
+"mileage.to" = "目的地";
+"mileage.from.hint" = "如：公司，北京";
+"mileage.to.hint" = "如：客户，上海";
+"mileage.distance" = "距离（单程）";
+"mileage.return" = "往返";
+"mileage.return.label" = "往返行程";
+"mileage.rate" = "里程补贴标准";
+"mileage.total.km" = "总里程";
+"mileage.total.amount" = "可报销";
+"mileage.this.month" = "本月";
+"mileage.preview.km" = "可报销里程";
+"mileage.preview.amount" = "金额";
+"mileage.billable" = "可报销";
+"mileage.amount" = "金额";
+"mileage.route" = "路线";
+"mileage.rate.label" = "里程补贴标准";
+"mileage.empty.title" = "暂无行程记录";
+"mileage.empty.body" = "记录商务行程以计算税务抵扣。";
+"mileage.export.title" = "导出里程日志";
+"mileage.export.count" = "所选时间段内 %d 条行程";
+"mileage.export.count.label" = "行程数";
+"mileage.preset.client" = "客户拜访";
+"mileage.preset.office" = "办公室";
+"mileage.preset.meeting" = "会议";
+"mileage.preset.training" = "培训";
+"mileage.preset.delivery" = "送货";
+"settings.mileage" = "里程补贴";
+"settings.mileage.rate" = "里程补贴标准";
+"settings.mileage.presets" = "按国家";
+"settings.mileage.custom" = "自定义标准";
+"settings.mileage.custom.header" = "手动输入";
+
+/* 费用记录 */
+"exp.title" = "费用";
+"exp.new" = "新增费用";
+"exp.edit" = "编辑费用";
+"exp.add" = "添加费用";
+"exp.save" = "保存费用";
+"exp.update" = "保存更改";
+"exp.saved" = "已保存 · %@";
+"exp.category" = "类别";
+"exp.title.label" = "标题";
+"exp.amount" = "金额";
+"exp.empty.title" = "暂无费用记录";
+"exp.empty.body" = "停车费、保险、过路费——所有车辆费用集中管理。";
+"exp.filter.all" = "全部";
+"exp.filter.empty" = "此类别暂无费用。";
+"exp.sum.year" = "今年";
+"exp.sum.month" = "本月";
+"exp.export.title" = "导出费用";
+"exp.export.count" = "所选时间段内 %d 条费用";
+"exp.cat.parking" = "停车费";
+"exp.cat.insurance" = "保险";
+"exp.cat.vignette" = "过路费";
+"exp.cat.carwash" = "洗车";
+"exp.cat.tire" = "轮胎";
+"exp.cat.tax" = "税费";
+"exp.cat.repair" = "维修";
+"exp.cat.other" = "其他";
+
+/* CO₂排放 */
+"dash.monthly.co2" = "月度CO₂";
+"st.co2.avg" = "平均CO₂/km";
+"st.co2.above" = "超欧盟均值 %d g/km";
+"st.co2.below" = "低于欧盟均值 %d g/km";
+"st.co2.total.year" = "今年CO₂总计";
+"st.co2.monthly" = "月度CO₂排放量（kg）";
+
+/* Stats breakdown */
+"st.gran" = "时间范围";
+"st.gran.weekly" = "每周";
+"st.gran.monthly" = "每月";
+"st.gran.yearly" = "每年";
+
+/* 季节性轮胎提醒 */
+"settings.tire" = "换胎";
+"settings.tire.title" = "季节提醒";
+"settings.tire.dates" = "通知日期";
+"settings.tire.winter" = "换冬季轮胎";
+"settings.tire.summer" = "换夏季轮胎";
+"settings.tire.footer" = "每年早上9点发送一次通知。";
+"notif.tire.winter.title" = "🔵 该换冬季轮胎了";
+"notif.tire.winter.body" = "冬季轮胎季节已开始——别忘了换！";
+"notif.tire.summer.title" = "🌞 该换回夏季轮胎了";
+"notif.tire.summer.body" = "夏季即将到来——请换回夏季轮胎！";
+
+/* 加油预测 */
+"dash.range.title" = "预计续航";
+"dash.range.days" = "预计加油";
+"dash.range.days.val" = "%d 天后";
+"dash.range.today" = "今天";
+"dash.range.level" = "预计油量";
+"dash.range.low" = "即将需要加油！";
+"notif.refuel.title" = "⛽ 即将需要加油";
+"notif.refuel.body" = "预计续航：~%d km – %@ 油量可能不足。";
+
+/* 出售资料包 */
+"sale.title" = "出售资料包";
+"sale.context" = "出售资料包";
+"sale.optional" = "（可选）";
+"sale.seller.section" = "卖方信息";
+"sale.seller.name" = "姓名";
+"sale.seller.phone" = "电话";
+"sale.seller.email" = "电子邮件";
+"sale.generate" = "生成 PDF";
+"sale.share" = "分享 / 发送";
+"sale.preview.section" = "文档内容";
+"sale.preview.refuels" = "加油记录";
+"sale.preview.service" = "维修记录";
+"sale.preview.records" = "条";
+"sale.preview.fuel.cost" = "燃油总费用";
+"sale.preview.svc.cost" = "维修总费用";
+"sale.preview.expenses" = "其他费用";
+"sale.preview.grand.total" = "总计";
+"sale.sum.refuels" = "总加油次数";
+"sale.sum.fuel.cost" = "燃油费用";
+"sale.last.12" = "最近 12 条";
+"sale.more.entries" = "+ %d 条更多记录";
+
+/* StoreKit / Paywall */
+"store.title" = "FullyFilled Pro";
+"store.subtitle" = "一次购买 · 永久使用 · 无广告";
+"store.buy" = "购买 FullyFilled Pro";
+"store.onetime" = "一次性付款 · 终身使用";
+"store.restore" = "恢复购买";
+"store.locked" = "需要购买";
+"store.unavailable" = "该产品暂时不可用。";
+"store.legal" = "购买与您的 Apple ID 关联。点击「恢复购买」以恢复之前的购买。";
+"store.error.unverified" = "购买验证失败，请重试。";
+"store.feature.fuel" = "无限加油记录";
+"store.feature.service" = "维修记录（含导航）";
+"store.feature.reminders" = "里程提醒";
+"store.feature.export" = "PDF 导出";
+"store.feature.mileage" = "商务里程日志";
+"store.feature.expenses" = "其他费用（8类）";
+"store.feature.icloud" = "iCloud 同步";
+"store.feature.widget" = "主屏幕小组件";
+
+/* 变现 – 等级、付费墙、提示 */
+"tier.free" = "免费";
+"tier.pro" = "Pro";
+"tier.business" = "Business";
+"tier.peryear" = "/ 年";
+"tier.free.price" = "免费";
+"tier.free.tag" = "基础功能，永久免费";
+"tier.free.f1" = "无限车辆和加油记录";
+"tier.free.f2" = "按日期提醒";
+"tier.free.f3" = "统计和 CO₂";
+"tier.pro.tag" = "为认真的车主";
+"tier.business.tag" = "为公务车和报税";
+"tier.business.inc" = "包含 Pro 的全部功能";
+"tier.unlock" = "解锁";
+"tier.subscribe" = "订阅";
+"tier.owned" = "已激活";
+"tier.current.free" = "当前方案";
+"settings.plan.upgrade" = "点击查看方案";
+"settings.plan.active" = "订阅已激活 · 谢谢！";
+"feat.service" = "维修记录";
+"feat.kmrem" = "里程提醒";
+"feat.trip" = "行程费用计算器";
+"feat.tire" = "季节性换胎提醒";
+"feat.mileage" = "商务里程日志";
+"feat.expenses" = "其他费用";
+"feat.pdf" = "PDF 导出（全部）";
+"nudge.pro" = "这是 Pro 功能。一次性购买即可永久解锁。";
+"nudge.business" = "这是 Business 功能。年度订阅解锁所有商务和报税工具。";
+"nudge.buy.pro" = "解锁 Pro – %@";
+"nudge.buy.business" = "Business – %@ / 年";
+"nudge.seeall" = "查看所有方案";
+
+/* 订阅披露（Apple 3.1.2） */
+"sub.terms.title" = "%@ – %@ / 年，自动续订";
+"sub.terms.renewal" = "除非在此之前取消，否则订阅将在期满前 24 小时自动续订。续订费用将在期满前 24 小时内收取。购买后，您可以在 App Store 账户设置中管理和取消订阅。";
+"sub.terms.link" = "使用条款";
+"sub.privacy.link" = "隐私政策";
+
+/* 拥车成本 (TCO) */
+"st.tco.title" = "拥车成本";
+"st.tco.perkm" = "单位里程成本";
+"st.tco.total" = "总计";
+"st.tco.permonth" = "月均";
+"st.tco.fuel" = "燃料";
+"st.tco.service" = "保养";
+"st.tco.other" = "其他";
+
+/* CSV import/export */
+"done" = "完成";
+"feat.csv" = "CSV 导出";
+"csv.menu.pdf" = "导出为 PDF";
+"csv.menu.export" = "导出为 CSV";
+"csv.menu.import" = "从 CSV 导入";
+"csv.export.title" = "导出 CSV";
+"csv.export.desc" = "将完整的加油记录下载为 CSV 文件——可在电子表格中打开或导入其他应用。";
+"csv.export.rows" = "%d 次加油";
+"csv.import.title" = "导入 CSV";
+"csv.import.desc" = "选择一个 CSV 文件（例如其他应用的导出）。日期、里程和油量列为必填。";
+"csv.import.into" = "导入到：%@";
+"csv.import.choose" = "选择文件";
+"csv.import.parsed" = "已读取 %d 行";
+"csv.import.skipped" = "已跳过 %d 行（数据不完整）";
+"csv.import.range" = "范围：%@ – %@";
+"csv.import.confirm" = "导入 %d 条记录";
+"csv.import.done" = "已导入 %d 条记录";
+"csv.import.empty" = "未找到有效行。需要的列：日期、里程、油量。";
+"csv.import.error.read" = "无法读取文件。";
+"csv.import.error.columns" = "缺少必填列。至少需要日期、里程和油量。";
+
+/* Siri Shortcut + km-javaslat */
+"intent.logRefuel.title" = "记录加油";
+"intent.logRefuel.desc" = "在 FullyFilled 中记录一次新的加油。";
+"intent.logRefuel.short" = "加油";
+"fuel.odometer.suggest" = "估算：%@";
+
+/* Törlés-megerősítés + visszavonás */
+"veh.delete.body.count" = "“%@”及其所有数据将被永久删除——共 %d 条记录（加油、保养、提醒、行程、支出）。此操作无法撤销。";
+"undo.deleted" = "已删除";
+"undo.action" = "撤销";
+
+/* Vignette emlékeztető-típus */
+"rem.type.vignette" = "高速公路通行证";
+
+/* 应用内语言切换 */
+"settings.language" = "语言";
+"settings.lang.system" = "系统";
+
+"store.retry" = "重试";
+
+/* 货币转换器 (加油表单) */
+"fuel.converter.title" = "货币转换器";
+"fuel.converter.amount" = "金额";
+"fuel.converter.result" = "已换算";
+"fuel.converter.use" = "用作单价";
+"fuel.converter.disclaimer" = "离线近似汇率 — 仅供参考。";
+
+/* 货币转换器 v2 */
+"fuel.converter.total" = "已支付总额";
+"fuel.converter.unit.price" = "计算出的单价";
+"fuel.converter.need.volume" = "请先填写数量以计算单价。";
+"fuel.converter.rate.date" = "汇率日期: %@";
+"fuel.converter.offline" = "离线近似汇率。";
+"fuel.converter.source" = "来源: frankfurter.app (欧洲央行)";
+
+/* 将提醒标记为已完成 */
+"rs.done.confirm" = "将\"%@\"标记为已完成？";
+"rs.done.confirm.action" = "是的，已完成";
+
+/* Dual Energy hero */
+"hero.consumption" = "平均油耗";
+"hero.status.ok" = "就绪";
+"hero.range" = "续航 ≈ %@";
+
+/* 电动车专用标签 */
+"dash.monthly.charging" = "本月 · 充电";
+"fuel.new.ev" = "新建充电";
+"fuel.edit.ev" = "编辑充电";
+
+/* 附件文档 (维修) */
+"attach.title" = "文档";
+"attach.add" = "添加文档";
+"attach.error.large" = "文件过大 (最大 10 MB)。";

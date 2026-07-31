@@ -1,0 +1,513 @@
+/* Tabs */
+"tab.overview" = "Overview";
+"tab.reminders" = "Reminders";
+"tab.service" = "Service";
+"tab.stats" = "Statistics";
+
+/* Dashboard */
+"dash.consumption.current" = "Current consumption";
+"dash.consumption.unit" = "l / 100 km";
+"dash.monthly.cost" = "This month · fuel";
+"dash.avg.consumption" = "Avg. consumption / 100 km";
+"dash.recent" = "Recent refuels";
+"dash.all" = "All";
+"dash.empty" = "No refuels for this vehicle yet.\nTap + to add the first one.";
+"dash.urgent.overdue" = "%d days overdue";
+"dash.urgent.upcoming" = "In %d days · %@";
+
+/* Fuel form */
+"fuel.new" = "New refuel";
+"fuel.edit" = "Edit refuel";
+"fuel.odometer" = "Odometer";
+"fuel.quantity" = "Quantity";
+"fuel.unit.price" = "Unit price";
+"fuel.date" = "Date";
+"fuel.station" = "Station (optional)";
+"fuel.total" = "Total";
+"fuel.full.tank" = "Full tank";
+"fuel.full.tank.sub" = "for more accurate consumption";
+"fuel.save" = "Save refuel";
+"fuel.success" = "%@ · updating consumption";
+"fuel.unknown" = "Unknown";
+
+/* Reminder form */
+"rem.new" = "New reminder";
+"rem.edit" = "Edit reminder";
+"rem.type" = "Type";
+"rem.name" = "Name";
+"rem.due" = "Due date";
+"rem.note" = "Note (optional)";
+"rem.days.info" = "In %d days · notification 14 and 3 days before";
+"rem.save" = "Save reminder";
+"rem.success" = "\"%@\" added";
+"rem.type.inspection" = "Inspection";
+"rem.type.service" = "Service";
+"rem.type.insurance" = "Insurance";
+
+/* Service form */
+"svc.new" = "New service entry";
+"svc.edit" = "Edit service";
+"svc.desc" = "Work description";
+"svc.cost" = "Cost";
+"svc.parts" = "Parts / details";
+"svc.shop" = "Workshop";
+"svc.save" = "Save service";
+"svc.success" = "%@ recorded";
+
+/* Vehicle form */
+"veh.new" = "New vehicle";
+"veh.edit" = "Edit vehicle";
+"veh.name" = "Name";
+"veh.trim" = "Trim (optional)";
+"veh.fuel" = "Fuel type";
+"veh.plate" = "Plate";
+"veh.km" = "Odometer";
+"veh.tank" = "Tank capacity (optional)";
+"veh.tank.hint" = "Setting this improves range and fuel-level accuracy.";
+"veh.battery" = "Battery capacity (optional)";
+"veh.battery.hint" = "Setting this improves range and battery-level accuracy.";
+"veh.color" = "Color";
+"veh.add" = "Add vehicle";
+"veh.save" = "Save changes";
+"veh.delete" = "Delete vehicle";
+"veh.delete.confirm" = "Delete this vehicle?";
+"veh.delete.action" = "Delete with all entries";
+"veh.delete.body" = "Refuels, reminders and service records will also be deleted.";
+"veh.delete.msg" = "All refuels, reminders and service records for %@ will also be deleted.";
+"veh.success" = "%@ saved";
+
+/* Fuel kinds */
+"fk.petrol" = "Petrol";
+"fk.diesel" = "Diesel";
+"fk.electric" = "Electric";
+"fk.hybrid" = "Hybrid";
+
+/* Log screen */
+"log.title" = "Refuels";
+"log.empty" = "Tap + to add the first one.";
+
+/* Reminders screen */
+"rs.title" = "Reminders";
+"rs.empty" = "Inspection, service or insurance – tap +.";
+"rs.overdue" = "%dd late";
+"rs.days" = "%d days";
+"rs.notif.title" = "Notifications disabled";
+"rs.notif.body" = "Enable in Settings to get notified before deadlines.";
+
+/* Service screen */
+"ss.title" = "Service log";
+"ss.total" = "Total service cost";
+
+/* Stats */
+"st.title" = "Statistics";
+"st.consumption" = "Consumption (l/100 km)";
+"st.cost" = "Monthly cost (€)";
+"st.empty" = "Not enough data for the chart yet.";
+
+/* No vehicle */
+"nv.title" = "No vehicle";
+"nv.body" = "Add a vehicle to start recording.";
+"nv.button" = "Add vehicle";
+"nv.inline" = "First add a vehicle on the Overview tab.";
+
+/* Vehicle switcher */
+"sw.title" = "Vehicles";
+"sw.add" = "Add new vehicle";
+
+/* Context menu */
+"action.edit" = "Edit";
+"action.delete" = "Delete";
+
+/* Shared */
+"saved" = "Saved";
+"cancel" = "Cancel";
+
+/* Notifications */
+"notif.14" = "Due in 14 days – %@";
+"notif.3" = "Only 3 days left! Due: %@";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.units" = "Units";
+"settings.distance" = "Distance";
+"settings.consumption" = "Consumption";
+"settings.volume" = "Volume";
+"settings.currency" = "Currency symbol";
+"settings.about" = "About";
+"settings.version" = "Version";
+"unit.km" = "Kilometre (km)";
+"unit.mi" = "Mile (mi)";
+"unit.l100km" = "l / 100 km  (EU standard)";
+"unit.mpgus" = "mpg US  (United States)";
+"unit.mpguk" = "mpg UK  (Imperial)";
+"unit.kml" = "km / l  (Japan / some EU)";
+"unit.liter" = "Litre (l)";
+"unit.galus" = "US Gallon";
+"unit.galuk" = "UK Gallon";
+"st.consumption.label" = "Consumption";
+"st.cost.label" = "Monthly cost";
+
+/* Receipt photo */
+"receipt.title" = "Receipt / photo";
+"receipt.add" = "Add photo";
+"receipt.source.title" = "Photo source";
+"receipt.camera" = "Camera";
+"receipt.library" = "Photo library";
+"receipt.share" = "Share";
+"receipt.tap.hint" = "Tap to view · pinch to zoom";
+
+/* PDF Export */
+"export.title" = "PDF Export";
+"export.period" = "Period";
+"export.weekly" = "Weekly";
+"export.monthly" = "Monthly";
+"export.yearly" = "Yearly";
+"export.custom" = "Custom";
+"export.custom.from" = "Start date";
+"export.custom.to" = "End date";
+"export.type" = "Content";
+"export.type.fuel" = "Refuels";
+"export.type.service" = "Service";
+"export.type.combined" = "Both";
+"export.options" = "Options";
+"export.receipts" = "Include receipt photos";
+"export.receipts.sub" = "JPEG images embedded in the PDF";
+"export.generate" = "Create PDF";
+"export.generating" = "Generating…";
+"export.share" = "Share / Save";
+"export.regenerate" = "Regenerate";
+"export.empty" = "No data for the selected period.";
+"export.error" = "PDF generation failed. Please try again.";
+"export.total" = "Total";
+"export.sum.count" = "Refuels";
+"export.sum.volume" = "Total volume";
+"export.sum.cost" = "Total cost";
+"export.sum.avg" = "Avg. consumption";
+"export.sum.svc.count" = "Service records";
+"export.sum.svc.cost" = "Total service cost";
+"export.pdf.generated" = "Generated: %@";
+"export.language" = "Language";
+"export.preview" = "Preview";
+
+/* Service – workshop contact */
+"svc.phone" = "Phone number";
+"svc.address" = "Address";
+"svc.call" = "Call";
+"svc.map" = "Map";
+"svc.detail.title" = "Service details";
+
+/* Odometer-based reminders */
+"rem.type.oil" = "Oil change";
+"rem.type.tire" = "Tire change";
+"rem.type.airfilter" = "Air filter";
+"rem.type.brakes" = "Brake pads";
+"rem.type.timing" = "Timing belt";
+"rem.trigger" = "Reminder trigger";
+"rem.trigger.date" = "Date";
+"rem.trigger.km" = "Odometer";
+"rem.trigger.both" = "Both";
+"rem.km.last" = "Last service at";
+"rem.km.interval" = "Repeat every";
+"rem.km.warning" = "Warn before";
+"rem.km.preview" = "Next due at %d · %d %@ remaining";
+"rs.km.remaining" = "Due in %d km";
+"rs.km.overdue" = "%d km overdue";
+"dash.urgent.km.overdue" = "%d km overdue";
+"dash.urgent.km.upcoming" = "Due within %d km";
+"notif.km.warning" = "%d km to go – service due soon!";
+"notif.km.overdue" = "%d km past the service interval";
+
+/* Widget */
+"widget.desc" = "Consumption, monthly cost and reminders.";
+"widget.updated" = "Updated";
+"widget.allclear" = "All clear";
+
+/* Trip Cost Calculator */
+"trip.title" = "Trip Cost Calculator";
+"trip.section.route" = "Route";
+"trip.section.fuel" = "Fuel";
+"trip.section.extras" = "Extra costs";
+"trip.distance" = "Distance";
+"trip.consumption" = "Consumption";
+"trip.fuel.price" = "Fuel price";
+"trip.use.avg" = "Use average consumption";
+"trip.toll" = "Highway / toll";
+"trip.parking" = "Parking";
+"trip.other" = "Other";
+"trip.hint" = "Enter the distance to see the result.";
+"trip.result.title" = "Route";
+"trip.result.total" = "Total cost";
+"trip.result.fuel.detail" = "%@ × %@";
+"trip.result.per.km" = "Cost per km";
+"trip.reset" = "Reset";
+
+/* Business Mileage Log */
+"mileage.title" = "Mileage Log";
+"mileage.new" = "New business trip";
+"mileage.edit" = "Edit trip";
+"mileage.add" = "Add trip";
+"mileage.save" = "Save trip";
+"mileage.update" = "Save changes";
+"mileage.saved" = "Saved · %@";
+"mileage.purpose" = "Purpose";
+"mileage.from" = "From";
+"mileage.to" = "To";
+"mileage.from.hint" = "e.g. Office, Vienna";
+"mileage.to.hint" = "e.g. Client, Graz";
+"mileage.distance" = "Distance (one way)";
+"mileage.return" = "Return trip";
+"mileage.return.label" = "Return trip";
+"mileage.rate" = "Mileage rate";
+"mileage.total.km" = "Total km";
+"mileage.total.amount" = "Deductible";
+"mileage.this.month" = "This month";
+"mileage.preview.km" = "Billable km";
+"mileage.preview.amount" = "Amount";
+"mileage.billable" = "Billable";
+"mileage.amount" = "Amount";
+"mileage.route" = "Route";
+"mileage.rate.label" = "Mileage rate";
+"mileage.empty.title" = "No trips logged";
+"mileage.empty.body" = "Log your business trips to calculate tax deductions.";
+"mileage.export.title" = "Mileage log export";
+"mileage.export.count" = "%d trips in selected period";
+"mileage.export.count.label" = "Trips";
+"mileage.preset.client" = "Client visit";
+"mileage.preset.office" = "Office";
+"mileage.preset.meeting" = "Meeting";
+"mileage.preset.training" = "Training";
+"mileage.preset.delivery" = "Delivery";
+"settings.mileage" = "Mileage";
+"settings.mileage.rate" = "Mileage rate";
+"settings.mileage.presets" = "By country";
+"settings.mileage.custom" = "Custom rate";
+"settings.mileage.custom.header" = "Enter manually";
+
+/* Expense log */
+"exp.title" = "Expenses";
+"exp.new" = "New expense";
+"exp.edit" = "Edit expense";
+"exp.add" = "Add expense";
+"exp.save" = "Save expense";
+"exp.update" = "Save changes";
+"exp.saved" = "Saved · %@";
+"exp.category" = "Category";
+"exp.title.label" = "Title";
+"exp.amount" = "Amount";
+"exp.empty.title" = "No expenses logged";
+"exp.empty.body" = "Parking, insurance, toll stickers – all vehicle costs in one place.";
+"exp.filter.all" = "All";
+"exp.filter.empty" = "No expenses in this category.";
+"exp.sum.year" = "This year";
+"exp.sum.month" = "This month";
+"exp.export.title" = "Export expenses";
+"exp.export.count" = "%d expenses in selected period";
+"exp.cat.parking" = "Parking";
+"exp.cat.insurance" = "Insurance";
+"exp.cat.vignette" = "Vignette";
+"exp.cat.carwash" = "Car wash";
+"exp.cat.tire" = "Tires";
+"exp.cat.tax" = "Tax / levy";
+"exp.cat.repair" = "Repair";
+"exp.cat.other" = "Other";
+
+/* CO₂ emissions */
+"dash.monthly.co2" = "Monthly CO₂";
+"st.co2.avg" = "Avg CO₂/km";
+"st.co2.above" = "%d g/km above EU avg";
+"st.co2.below" = "%d g/km below EU avg";
+"st.co2.total.year" = "Total CO₂ this year";
+"st.co2.monthly" = "Monthly CO₂ emissions (kg)";
+
+/* Stats breakdown */
+"st.gran" = "Breakdown";
+"st.gran.weekly" = "Weekly";
+"st.gran.monthly" = "Monthly";
+"st.gran.yearly" = "Yearly";
+
+/* Seasonal tire reminder */
+"settings.tire" = "Tire change";
+"settings.tire.title" = "Seasonal reminder";
+"settings.tire.dates" = "Notification dates";
+"settings.tire.winter" = "Winter tire switch";
+"settings.tire.summer" = "Summer tire switch";
+"settings.tire.footer" = "Sends a notification once a year at 9:00 AM.";
+"notif.tire.winter.title" = "🔵 Time to switch to winter tires";
+"notif.tire.winter.body" = "Winter tire season has started – don't miss it!";
+"notif.tire.summer.title" = "🌞 Time to switch back to summer tires";
+"notif.tire.summer.body" = "Summer season is approaching – switch your tires!";
+
+/* Refuel prediction */
+"dash.range.title" = "Est. range";
+"dash.range.days" = "Refuel in";
+"dash.range.days.val" = "%d days";
+"dash.range.today" = "Today";
+"dash.range.level" = "Est. tank level";
+"dash.range.low" = "Refuel soon!";
+"notif.refuel.title" = "⛽ Time to refuel soon";
+"notif.refuel.body" = "Est. range: ~%d km – %@ may be running low.";
+
+/* Sale package */
+"sale.title" = "Sale package";
+"sale.context" = "Sale package";
+"sale.optional" = "(optional)";
+"sale.seller.section" = "Seller details";
+"sale.seller.name" = "Name";
+"sale.seller.phone" = "Phone";
+"sale.seller.email" = "Email";
+"sale.generate" = "Generate PDF";
+"sale.share" = "Share / Send";
+"sale.preview.section" = "Document contents";
+"sale.preview.refuels" = "Refuels";
+"sale.preview.service" = "Service log";
+"sale.preview.records" = "records";
+"sale.preview.fuel.cost" = "Total fuel cost";
+"sale.preview.svc.cost" = "Total service cost";
+"sale.preview.expenses" = "Other expenses";
+"sale.preview.grand.total" = "Grand total";
+"sale.sum.refuels" = "Total refuels";
+"sale.sum.fuel.cost" = "Fuel cost";
+"sale.last.12" = "last 12";
+"sale.more.entries" = "+ %d more entries";
+
+/* StoreKit / Paywall */
+"store.title" = "FullyFilled Pro";
+"store.subtitle" = "One-time purchase · Yours forever · Ad-free";
+"store.buy" = "Get FullyFilled Pro";
+"store.onetime" = "one-time · lifetime access";
+"store.restore" = "Restore Purchase";
+"store.locked" = "Purchase required";
+"store.unavailable" = "Product is currently unavailable.";
+"store.legal" = "Purchase is linked to your Apple ID. Tap Restore Purchase to retrieve a previous purchase.";
+"store.error.unverified" = "Purchase verification failed. Please try again.";
+"store.feature.fuel" = "Unlimited refuel tracking";
+"store.feature.service" = "Service log with workshop navigation";
+"store.feature.reminders" = "Odometer-based reminders";
+"store.feature.export" = "PDF export (fuel, service, expenses)";
+"store.feature.mileage" = "Business mileage log";
+"store.feature.expenses" = "Other expenses (8 categories)";
+"store.feature.icloud" = "iCloud sync across all devices";
+"store.feature.widget" = "Home Screen Widget";
+
+/* Monetization – tiers, paywall, nudge */
+"tier.free" = "Free";
+"tier.pro" = "Pro";
+"tier.business" = "Business";
+"tier.peryear" = "/ year";
+"tier.free.price" = "Free";
+"tier.free.tag" = "The basics, forever";
+"tier.free.f1" = "Unlimited vehicles & refuels";
+"tier.free.f2" = "Date-based reminders";
+"tier.free.f3" = "Statistics & CO₂";
+"tier.pro.tag" = "For serious drivers";
+"tier.business.tag" = "For company cars & taxes";
+"tier.business.inc" = "Everything in Pro";
+"tier.unlock" = "Unlock";
+"tier.subscribe" = "Subscribe";
+"tier.owned" = "Active";
+"tier.current.free" = "Current plan";
+"settings.plan.upgrade" = "Tap to see plans";
+"settings.plan.active" = "Active subscription · thank you!";
+"feat.service" = "Service log";
+"feat.kmrem" = "Odometer-based reminders";
+"feat.trip" = "Trip cost calculator";
+"feat.tire" = "Seasonal tire reminder";
+"feat.mileage" = "Business mileage log";
+"feat.expenses" = "Other expenses";
+"feat.pdf" = "PDF export (all)";
+"nudge.pro" = "This is a Pro feature. Unlock it with a one-time purchase — yours forever.";
+"nudge.business" = "This is a Business feature. The yearly plan unlocks all business and tax tools.";
+"nudge.buy.pro" = "Unlock Pro – %@";
+"nudge.buy.business" = "Business – %@ / year";
+"nudge.seeall" = "See all plans";
+
+/* Subscription disclosure (Apple 3.1.2) */
+"sub.terms.title" = "%@ – %@ / year, auto-renews";
+"sub.terms.renewal" = "Your subscription automatically renews 24 hours before the end of the period unless cancelled beforehand. Your account is charged for renewal within 24 hours prior to the end of the period. You can manage and cancel your subscription in your App Store account settings after purchase.";
+"sub.terms.link" = "Terms of Use";
+"sub.privacy.link" = "Privacy Policy";
+
+/* Cost of ownership (TCO) */
+"st.tco.title" = "Cost of ownership";
+"st.tco.perkm" = "Cost per distance";
+"st.tco.total" = "Total";
+"st.tco.permonth" = "Monthly avg.";
+"st.tco.fuel" = "Fuel";
+"st.tco.service" = "Service";
+"st.tco.other" = "Other";
+
+/* CSV import/export */
+"done" = "Done";
+"feat.csv" = "CSV export";
+"csv.menu.pdf" = "Export as PDF";
+"csv.menu.export" = "Export as CSV";
+"csv.menu.import" = "Import from CSV";
+"csv.export.title" = "Export CSV";
+"csv.export.desc" = "Download your full fuel log as a CSV file – open it in a spreadsheet or import it into another app.";
+"csv.export.rows" = "%d fill-ups";
+"csv.import.title" = "Import CSV";
+"csv.import.desc" = "Choose a CSV file (e.g. an export from another app). Date, odometer and volume columns are required.";
+"csv.import.into" = "Into: %@";
+"csv.import.choose" = "Choose file";
+"csv.import.parsed" = "%d rows read";
+"csv.import.skipped" = "%d rows skipped (incomplete)";
+"csv.import.range" = "Range: %@ – %@";
+"csv.import.confirm" = "Import %d entries";
+"csv.import.done" = "%d entries imported";
+"csv.import.empty" = "No valid rows found. Expected columns: date, odometer, volume.";
+"csv.import.error.read" = "The file could not be read.";
+"csv.import.error.columns" = "Missing required column. At least date, odometer and volume are needed.";
+
+/* Siri Shortcut + km-javaslat */
+"intent.logRefuel.title" = "Log a refuel";
+"intent.logRefuel.desc" = "Record a new fill-up in FullyFilled.";
+"intent.logRefuel.short" = "Refuel";
+"fuel.odometer.suggest" = "Estimated: %@";
+
+/* Törlés-megerősítés + visszavonás */
+"veh.delete.body.count" = "“%@” and all its data will be permanently deleted — %d records in total (fill-ups, services, reminders, trips, expenses). This cannot be undone.";
+"undo.deleted" = "Deleted";
+"undo.action" = "Undo";
+
+/* Vignette emlékeztető-típus */
+"rem.type.vignette" = "Motorway vignette";
+
+/* In-app language selector */
+"settings.language" = "Language";
+"settings.lang.system" = "System";
+
+"store.retry" = "Try again";
+
+/* Currency converter (fuel form) */
+"fuel.converter.title" = "Currency converter";
+"fuel.converter.amount" = "Amount";
+"fuel.converter.result" = "Converted";
+"fuel.converter.use" = "Use as unit price";
+"fuel.converter.disclaimer" = "Approximate offline rate — for reference only.";
+
+/* Currency converter v2 */
+"fuel.converter.total" = "Total paid";
+"fuel.converter.unit.price" = "Calculated unit price";
+"fuel.converter.need.volume" = "Enter the quantity first to calculate the unit price.";
+"fuel.converter.rate.date" = "Rate date: %@";
+"fuel.converter.offline" = "Offline approximate rate.";
+"fuel.converter.source" = "Source: frankfurter.app (ECB)";
+
+/* Mark reminder as done */
+"rs.done.confirm" = "Mark \"%@\" as done?";
+"rs.done.confirm.action" = "Yes, done";
+
+/* Dual Energy hero */
+"hero.consumption" = "Average consumption";
+"hero.status.ok" = "Ready";
+"hero.range" = "≈ %@ range";
+
+/* EV-specific labels */
+"dash.monthly.charging" = "This month · charging";
+"fuel.new.ev" = "New charge";
+"fuel.edit.ev" = "Edit charge";
+
+/* Document attachment (service) */
+"attach.title" = "Document";
+"attach.add" = "Add document";
+"attach.error.large" = "File too large (max 10 MB).";

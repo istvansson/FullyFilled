@@ -1,0 +1,497 @@
+"tab.overview" = "Áttekintés";
+"tab.reminders" = "Emlékeztető";
+"tab.service" = "Szerviz";
+"tab.stats" = "Statisztika";
+
+"dash.consumption.current" = "Aktuális fogyasztás";
+"dash.consumption.unit" = "l / 100 km";
+"dash.monthly.cost" = "Ez a hónap · üzemanyag";
+"dash.avg.consumption" = "Ø fogyasztás / 100 km";
+"dash.recent" = "Legutóbbi tankolások";
+"dash.all" = "Összes";
+"dash.empty" = "Még nincs tankolás ehhez a járműhöz.\nKoppints a + gombra az elsőhöz.";
+"dash.urgent.overdue" = "%d napja lejárt";
+"dash.urgent.upcoming" = "%d nap múlva · %@";
+
+"fuel.new" = "Új tankolás";
+"fuel.edit" = "Tankolás szerkesztése";
+"fuel.odometer" = "Kilométeróra";
+"fuel.quantity" = "Mennyiség";
+"fuel.unit.price" = "Egységár";
+"fuel.date" = "Dátum";
+"fuel.station" = "Töltőállomás (opcionális)";
+"fuel.total" = "Végösszeg";
+"fuel.full.tank" = "Tele tank";
+"fuel.full.tank.sub" = "pontosabb fogyasztásszámításhoz";
+"fuel.save" = "Tankolás mentése";
+"fuel.success" = "%@ · frissítjük a fogyasztást";
+"fuel.unknown" = "Ismeretlen";
+
+"rem.new" = "Új emlékeztető";
+"rem.edit" = "Emlékeztető szerkesztése";
+"rem.type" = "Típus";
+"rem.name" = "Megnevezés";
+"rem.due" = "Esedékesség";
+"rem.note" = "Megjegyzés (opcionális)";
+"rem.days.info" = "%d nap múlva · értesítés 14 és 3 nappal előtte";
+"rem.save" = "Emlékeztető mentése";
+"rem.success" = "„%@” hozzáadva";
+"rem.type.inspection" = "Vizsga";
+"rem.type.service" = "Szerviz";
+"rem.type.insurance" = "Biztosítás";
+
+"svc.new" = "Új szervizbejegyzés";
+"svc.edit" = "Szerviz szerkesztése";
+"svc.desc" = "Munka megnevezése";
+"svc.cost" = "Költség";
+"svc.parts" = "Alkatrészek / részletek";
+"svc.shop" = "Műhely";
+"svc.save" = "Szerviz mentése";
+"svc.success" = "%@ rögzítve";
+
+"veh.new" = "Új jármű";
+"veh.edit" = "Jármű szerkesztése";
+"veh.name" = "Név";
+"veh.trim" = "Kivitel (opcionális)";
+"veh.fuel" = "Üzemanyag";
+"veh.plate" = "Rendszám";
+"veh.km" = "Km óra";
+"veh.tank" = "Tank űrtartalom (opcionális)";
+"veh.tank.hint" = "Megadásával pontosabb a hatótáv és a tankszint.";
+"veh.battery" = "Akku kapacitás (opcionális)";
+"veh.battery.hint" = "Megadásával pontosabb a hatótáv és a töltöttségi szint.";
+"veh.color" = "Szín";
+"veh.add" = "Jármű hozzáadása";
+"veh.save" = "Változások mentése";
+"veh.delete" = "Jármű törlése";
+"veh.delete.confirm" = "Biztosan törlöd ezt a járművet?";
+"veh.delete.action" = "Törlés – minden bejegyzésével";
+"veh.delete.body" = "A tankolások, emlékeztetők és szervizbejegyzések is törlődnek.";
+"veh.delete.msg" = "A(z) %@ összes tankolása, emlékeztetője és szervizbejegyzése is törlődik.";
+"veh.success" = "%@ elmentve";
+
+"fk.petrol" = "Benzin";
+"fk.diesel" = "Dízel";
+"fk.electric" = "Elektromos";
+"fk.hybrid" = "Hibrid";
+
+"log.title" = "Tankolások";
+"log.empty" = "Koppints a + gombra az elsőhöz.";
+
+"rs.title" = "Emlékeztetők";
+"rs.empty" = "Vizsga, szerviz vagy biztosítás – koppints a +-ra.";
+"rs.overdue" = "%dn késés";
+"rs.days" = "%d nap";
+"rs.notif.title" = "Értesítések letiltva";
+"rs.notif.body" = "Engedélyezd a Beállításokban, hogy szóljunk a határidők előtt.";
+
+"ss.title" = "Szerviznapló";
+"ss.total" = "Összes szervizköltség";
+
+"st.title" = "Statisztika";
+"st.consumption" = "Fogyasztás (l/100 km)";
+"st.cost" = "Havi költség (€)";
+"st.empty" = "Még nincs elég adat a diagramhoz.";
+
+"nv.title" = "Nincs jármű";
+"nv.body" = "Adj hozzá egy járművet, hogy elkezdhesd a rögzítést.";
+"nv.button" = "Jármű hozzáadása";
+"nv.inline" = "Előbb adj hozzá egy járművet az Áttekintés fülön.";
+
+"sw.title" = "Járművek";
+"sw.add" = "Új jármű hozzáadása";
+
+"action.edit" = "Szerkesztés";
+"action.delete" = "Törlés";
+
+"saved" = "Elmentve";
+"cancel" = "Mégse";
+
+"notif.14" = "14 nap múlva esedékes – %@";
+"notif.3" = "Csak 3 napod van hátra! Esedékes: %@";
+
+/* Beállítások */
+"settings.title" = "Beállítások";
+"settings.units" = "Mértékegységek";
+"settings.distance" = "Távolság";
+"settings.consumption" = "Fogyasztás";
+"settings.volume" = "Térfogat";
+"settings.currency" = "Pénznem szimbólum";
+"settings.about" = "Az appról";
+"settings.version" = "Verzió";
+"unit.km" = "Kilométer (km)";
+"unit.mi" = "Mérföld (mi)";
+"unit.l100km" = "l / 100 km  (EU-szabvány)";
+"unit.mpgus" = "mpg US  (USA)";
+"unit.mpguk" = "mpg UK  (Brit)";
+"unit.kml" = "km / l  (Japán / HU)";
+"unit.liter" = "Liter (l)";
+"unit.galus" = "Gallon US";
+"unit.galuk" = "Gallon UK";
+"st.consumption.label" = "Fogyasztás";
+"st.cost.label" = "Havi költség";
+
+/* Nyugtafotó */
+"receipt.title" = "Nyugta / fotó";
+"receipt.add" = "Fotó hozzáadása";
+"receipt.source.title" = "Fotó forrása";
+"receipt.camera" = "Kamera";
+"receipt.library" = "Fotótár";
+"receipt.share" = "Megosztás";
+"receipt.tap.hint" = "Koppints a nagyításhoz · csípdbe a zoomhoz";
+
+/* PDF Export */
+"export.title" = "PDF kivonat";
+"export.period" = "Időszak";
+"export.weekly" = "Heti";
+"export.monthly" = "Havi";
+"export.yearly" = "Éves";
+"export.custom" = "Egyéni";
+"export.custom.from" = "Kezdő dátum";
+"export.custom.to" = "Záró dátum";
+"export.type" = "Tartalom";
+"export.type.fuel" = "Tankolások";
+"export.type.service" = "Szerviz";
+"export.type.combined" = "Mindkettő";
+"export.options" = "Beállítások";
+"export.receipts" = "Nyugtafotók mellékletként";
+"export.receipts.sub" = "JPEG képek beágyazva a PDF-be";
+"export.generate" = "PDF létrehozása";
+"export.generating" = "Létrehozás…";
+"export.share" = "Megosztás / Mentés";
+"export.regenerate" = "Újra generálás";
+"export.empty" = "Nincs adat a kiválasztott időszakban.";
+"export.error" = "A PDF létrehozása sikertelen. Próbáld újra.";
+"export.total" = "Összesen";
+"export.sum.count" = "Tankolások";
+"export.sum.volume" = "Összes mennyiség";
+"export.sum.cost" = "Összes költség";
+"export.sum.avg" = "Átlag fogyasztás";
+"export.sum.svc.count" = "Szerviz bejegyzések";
+"export.sum.svc.cost" = "Szerviz összköltség";
+"export.pdf.generated" = "Létrehozva: %@";
+"export.language" = "Nyelv";
+"export.preview" = "Előnézet";
+
+/* Szerviz – műhely elérhetőség */
+"svc.phone" = "Telefonszám";
+"svc.address" = "Cím";
+"svc.call" = "Hívás";
+"svc.map" = "Térkép";
+"svc.detail.title" = "Szerviz részletei";
+
+/* Km-alapú emlékeztetők */
+"rem.type.oil" = "Olajcsere";
+"rem.type.tire" = "Gumicsere";
+"rem.type.airfilter" = "Légszűrő";
+"rem.type.brakes" = "Fékbetét";
+"rem.type.timing" = "Vezérszíj";
+"rem.trigger" = "Emlékeztető alapja";
+"rem.trigger.date" = "Dátum";
+"rem.trigger.km" = "Km-állás";
+"rem.trigger.both" = "Mindkettő";
+"rem.km.last" = "Utolsó elvégzés km-nél";
+"rem.km.interval" = "Ismétlési intervallum";
+"rem.km.warning" = "Figyelmeztetés ennyivel előtte";
+"rem.km.preview" = "Következő esedékes: %d km-nél · %d %@ múlva";
+"rs.km.remaining" = "%d km múlva esedékes";
+"rs.km.overdue" = "%d km-rel lejárt";
+"dash.urgent.km.overdue" = "%d km-rel túllépte";
+"dash.urgent.km.upcoming" = "%d km-en belül esedékes";
+"notif.km.warning" = "Még %d km és esedékes – ne hagyd ki!";
+"notif.km.overdue" = "%d km-rel túllépte az intervallumot";
+
+/* Widget */
+"widget.desc" = "Fogyasztás, havi költség és emlékeztetők.";
+"widget.updated" = "Frissítve";
+"widget.allclear" = "Minden rendben";
+
+/* Útköltség-kalkulátor */
+"trip.title" = "Útköltség-kalkulátor";
+"trip.section.route" = "Útvonal";
+"trip.section.fuel" = "Üzemanyag";
+"trip.section.extras" = "Egyéb költségek";
+"trip.distance" = "Távolság";
+"trip.consumption" = "Fogyasztás";
+"trip.fuel.price" = "Üzemanyagár";
+"trip.use.avg" = "Átlagfogyasztás használata";
+"trip.toll" = "Autópálya / matrica";
+"trip.parking" = "Parkolás";
+"trip.other" = "Egyéb";
+"trip.hint" = "Add meg a távolságot az eredményhez.";
+"trip.result.title" = "Útvonal";
+"trip.result.total" = "Összköltség";
+"trip.result.fuel.detail" = "%@ × %@";
+"trip.result.per.km" = "Km-ár";
+"trip.reset" = "Visszaállítás";
+
+/* Kilométernapló */
+"mileage.title" = "Kilométernapló";
+"mileage.new" = "Új üzleti út";
+"mileage.edit" = "Út szerkesztése";
+"mileage.add" = "Út hozzáadása";
+"mileage.save" = "Út mentése";
+"mileage.update" = "Változások mentése";
+"mileage.saved" = "Elmentve · %@";
+"mileage.purpose" = "Cél / megnevezés";
+"mileage.from" = "Indulás";
+"mileage.to" = "Érkezés";
+"mileage.from.hint" = "pl. Iroda, Wien";
+"mileage.to.hint" = "pl. Ügyfél, Graz";
+"mileage.distance" = "Távolság (oda)";
+"mileage.return" = "Oda-vissza";
+"mileage.return.label" = "Oda-vissza";
+"mileage.rate" = "Km-pénz ráta";
+"mileage.total.km" = "Összes km";
+"mileage.total.amount" = "Elszámolható";
+"mileage.this.month" = "Ez a hónap";
+"mileage.preview.km" = "Elszámolható km";
+"mileage.preview.amount" = "Összeg";
+"mileage.billable" = "Elszámolható";
+"mileage.amount" = "Összeg";
+"mileage.route" = "Útvonal";
+"mileage.rate.label" = "Km-pénz ráta";
+"mileage.empty.title" = "Nincs bejegyzett út";
+"mileage.empty.body" = "Rögzítsd az üzleti útjaidat az adókedvezmény kiszámításához.";
+"mileage.export.title" = "Kilométernapló export";
+"mileage.export.count" = "%d út a kiválasztott időszakban";
+"mileage.export.count.label" = "Utak száma";
+"mileage.preset.client" = "Ügyfél látogatás";
+"mileage.preset.office" = "Iroda";
+"mileage.preset.meeting" = "Tárgyalás";
+"mileage.preset.training" = "Képzés";
+"mileage.preset.delivery" = "Kiszállítás";
+"settings.mileage" = "Km-pénz";
+"settings.mileage.rate" = "Km-pénz ráta";
+"settings.mileage.presets" = "Ország szerint";
+"settings.mileage.custom" = "Egyedi ráta";
+"settings.mileage.custom.header" = "Saját megadás";
+
+/* Kiadásnapló */
+"exp.title" = "Kiadások";
+"exp.new" = "Új kiadás";
+"exp.edit" = "Kiadás szerkesztése";
+"exp.add" = "Kiadás hozzáadása";
+"exp.save" = "Kiadás mentése";
+"exp.update" = "Változások mentése";
+"exp.saved" = "Mentve · %@";
+"exp.category" = "Kategória";
+"exp.title.label" = "Megnevezés";
+"exp.amount" = "Összeg";
+"exp.empty.title" = "Nincs kiadás rögzítve";
+"exp.empty.body" = "Parkolás, biztosítás, matrica – minden járműköltség egy helyen.";
+"exp.filter.all" = "Összes";
+"exp.filter.empty" = "Nincs kiadás ebben a kategóriában.";
+"exp.sum.year" = "Idei összes";
+"exp.sum.month" = "Ez a hónap";
+"exp.export.title" = "Kiadások exportálása";
+"exp.export.count" = "%d kiadás a kiválasztott időszakban";
+"exp.cat.parking" = "Parkolás";
+"exp.cat.insurance" = "Biztosítás";
+"exp.cat.vignette" = "Matrica";
+"exp.cat.carwash" = "Autómosó";
+"exp.cat.tire" = "Gumi";
+"exp.cat.tax" = "Adó / illeték";
+"exp.cat.repair" = "Javítás";
+"exp.cat.other" = "Egyéb";
+
+/* CO₂ kibocsátás */
+"dash.monthly.co2" = "Havi CO₂";
+"st.co2.avg" = "Átlag CO₂/km";
+"st.co2.above" = "%d g/km az EU átlag felett";
+"st.co2.below" = "%d g/km az EU átlag alatt";
+"st.co2.total.year" = "Idei összes CO₂";
+"st.co2.monthly" = "Havi CO₂ kibocsátás (kg)";
+
+/* Stats breakdown */
+"st.gran" = "Bontás";
+"st.gran.weekly" = "Heti";
+"st.gran.monthly" = "Havi";
+"st.gran.yearly" = "Éves";
+
+/* Gumiszezon emlékeztető */
+"settings.tire" = "Gumicsere";
+"settings.tire.title" = "Szezonális emlékeztető";
+"settings.tire.dates" = "Értesítési dátumok";
+"settings.tire.winter" = "Téli gumira váltás";
+"settings.tire.summer" = "Nyári gumira váltás";
+"settings.tire.footer" = "Évente egyszer, reggel 9 órakor küld értesítést.";
+"notif.tire.winter.title" = "🔵 Ideje téli gumira váltani";
+"notif.tire.winter.body" = "A téli gumiváltás szezonja elkezdődött – ne hagyd ki!";
+"notif.tire.summer.title" = "🌞 Ideje nyári gumira visszaváltani";
+"notif.tire.summer.body" = "A nyári szezon közeleg – váltsd vissza a gumikat!";
+
+/* Tankolás-előrejelzés */
+"dash.range.title" = "Becsült hatótáv";
+"dash.range.days" = "Várható tankolás";
+"dash.range.days.val" = "%d nap múlva";
+"dash.range.today" = "Ma";
+"dash.range.level" = "Becsült tankszint";
+"dash.range.low" = "Hamarosan tankolj!";
+"notif.refuel.title" = "⛽ Hamarosan kell tankolni";
+"notif.refuel.body" = "Becsült hatótáv: ~%d km – %@ szinte üres lehet.";
+
+/* Adás-vételi csomag */
+"sale.title" = "Adás-vételi csomag";
+"sale.context" = "Adás-vételi csomag";
+"sale.optional" = "(opcionális)";
+"sale.seller.section" = "Eladói adatok";
+"sale.seller.name" = "Név";
+"sale.seller.phone" = "Telefon";
+"sale.seller.email" = "Email";
+"sale.generate" = "PDF létrehozása";
+"sale.share" = "Megosztás / Küldés";
+"sale.preview.section" = "Dokumentum tartalma";
+"sale.preview.refuels" = "Tankolások";
+"sale.preview.service" = "Szerviznapló";
+"sale.preview.records" = "bejegyzés";
+"sale.preview.fuel.cost" = "Üzemanyag összköltség";
+"sale.preview.svc.cost" = "Szerviz összköltség";
+"sale.preview.expenses" = "Egyéb kiadások";
+"sale.preview.grand.total" = "Teljes összes költség";
+"sale.sum.refuels" = "Összes tankolás";
+"sale.sum.fuel.cost" = "Üzemanyag-költség";
+"sale.last.12" = "utolsó 12";
+"sale.more.entries" = "+ %d további bejegyzés";
+
+/* StoreKit / Paywall */
+"store.title" = "FullyFilled Pro";
+"store.subtitle" = "Egyszeri vásárlás · Örökre tiéd · Hirdetésmentes";
+"store.buy" = "Megvásárolom";
+"store.onetime" = "egyszeri ár · örök hozzáférés";
+"store.restore" = "Vásárlás visszaállítása";
+"store.locked" = "Vásárlás szükséges";
+"store.unavailable" = "A termék jelenleg nem elérhető.";
+"store.legal" = "A vásárlás az Apple ID-fiókodhoz kötődik. A korábbi vásárlás a „Vásárlás visszaállítása” gombbal állítható helyre.";
+"store.error.unverified" = "A vásárlás ellenőrzése sikertelen. Kérjük, próbáld újra.";
+"store.feature.fuel" = "Korlátlan tankolás rögzítés";
+"store.feature.service" = "Szerviznapló műhely-navigációval";
+"store.feature.reminders" = "Km-alapú emlékeztetők";
+"store.feature.export" = "PDF export (tankolás, szerviz, kiadás)";
+"store.feature.mileage" = "Üzleti kilométernapló";
+"store.feature.expenses" = "Egyéb kiadások (8 kategória)";
+"store.feature.icloud" = "iCloud szinkron minden eszközön";
+"store.feature.widget" = "Home Screen Widget";
+
+/* Monetizáció – tier-ek, paywall, nudge */
+"tier.free" = "Ingyenes";
+"tier.pro" = "Pro";
+"tier.business" = "Business";
+"tier.peryear" = "/ év";
+"tier.free.price" = "Ingyenes";
+"tier.free.tag" = "Az alapok, örökre";
+"tier.free.f1" = "Korlátlan jármű és tankolás";
+"tier.free.f2" = "Dátum-alapú emlékeztetők";
+"tier.free.f3" = "Statisztikák és CO₂";
+"tier.pro.tag" = "A komoly autósoknak";
+"tier.business.tag" = "Céges autóhoz, adózáshoz";
+"tier.business.inc" = "Minden, ami a Pro-ban";
+"tier.unlock" = "Feloldás";
+"tier.subscribe" = "Előfizetés";
+"tier.owned" = "Aktív";
+"tier.current.free" = "Jelenlegi csomag";
+"settings.plan.upgrade" = "Koppints a csomagok megtekintéséhez";
+"settings.plan.active" = "Aktív előfizetés · köszönjük!";
+"feat.service" = "Szerviznapló";
+"feat.kmrem" = "Km-alapú emlékeztetők";
+"feat.trip" = "Útköltség-kalkulátor";
+"feat.tire" = "Gumiszezon emlékeztető";
+"feat.mileage" = "Üzleti kilométernapló";
+"feat.expenses" = "Egyéb kiadások";
+"feat.pdf" = "PDF export (összes)";
+"nudge.pro" = "Ez egy Pro funkció. Old fel egyszeri vásárlással, és örökre a tiéd.";
+"nudge.business" = "Ez egy Business funkció. Az éves előfizetés feloldja az összes üzleti és adózási eszközt.";
+"nudge.buy.pro" = "Pro feloldása – %@";
+"nudge.buy.business" = "Business – %@ / év";
+"nudge.seeall" = "Összes csomag megtekintése";
+
+/* Előfizetési disclosure (Apple 3.1.2) */
+"sub.terms.title" = "%@ – %@ / év, automatikusan megújul";
+"sub.terms.renewal" = "Az előfizetés a periódus vége előtt 24 órával automatikusan megújul, hacsak előtte le nem mondod. A megújulás díja a periódus vége előtti 24 órában kerül felszámításra. Az előfizetést a vásárlás után az App Store fiókbeállításaiban kezelheted és mondhatod le.";
+"sub.terms.link" = "Felhasználási feltételek";
+"sub.privacy.link" = "Adatvédelmi szabályzat";
+
+/* Üzemeltetési költség (TCO) */
+"st.tco.title" = "Üzemeltetési költség";
+"st.tco.perkm" = "Fajlagos költség";
+"st.tco.total" = "Összesen";
+"st.tco.permonth" = "Havi átlag";
+"st.tco.fuel" = "Üzemanyag";
+"st.tco.service" = "Szerviz";
+"st.tco.other" = "Egyéb";
+
+/* CSV import/export */
+"done" = "Kész";
+"feat.csv" = "CSV export";
+"csv.menu.pdf" = "Exportálás PDF-be";
+"csv.menu.export" = "Exportálás CSV-be";
+"csv.menu.import" = "Importálás CSV-ből";
+"csv.export.title" = "CSV exportálás";
+"csv.export.desc" = "A teljes tankolási napló letölthető CSV-fájlként – táblázatkezelőben megnyitható vagy más appba importálható.";
+"csv.export.rows" = "%d tankolás";
+"csv.import.title" = "CSV importálás";
+"csv.import.desc" = "Válassz egy CSV-fájlt (pl. egy másik app exportját). A dátum, kilométeróra és liter oszlop kötelező.";
+"csv.import.into" = "Cél jármű: %@";
+"csv.import.choose" = "Fájl kiválasztása";
+"csv.import.parsed" = "%d sor beolvasva";
+"csv.import.skipped" = "%d sor kihagyva (hiányos adat)";
+"csv.import.range" = "Tartomány: %@ – %@";
+"csv.import.confirm" = "%d bejegyzés importálása";
+"csv.import.done" = "%d bejegyzés importálva";
+"csv.import.empty" = "Nem található érvényes sor. Várt oszlopok: dátum, kilométeróra, liter.";
+"csv.import.error.read" = "A fájl nem olvasható.";
+"csv.import.error.columns" = "Hiányzó kötelező oszlop. Legalább ezek kellenek: dátum, kilométeróra, liter.";
+
+/* Siri Shortcut + km-javaslat */
+"intent.logRefuel.title" = "Új tankolás";
+"intent.logRefuel.desc" = "Új tankolás rögzítése a FullyFilled-ban.";
+"intent.logRefuel.short" = "Tankolás";
+"fuel.odometer.suggest" = "Becsült: %@";
+
+/* Törlés-megerősítés + visszavonás */
+"veh.delete.body.count" = "A(z) „%@” és minden adata véglegesen törlődik – összesen %d rekord (tankolások, szervizek, emlékeztetők, utak, kiadások). Ez nem vonható vissza.";
+"undo.deleted" = "Törölve";
+"undo.action" = "Visszavonás";
+
+/* Vignette emlékeztető-típus */
+"rem.type.vignette" = "Autópálya-matrica";
+
+/* Beépített nyelvválasztó */
+"settings.language" = "Nyelv";
+"settings.lang.system" = "Rendszer";
+
+"store.retry" = "Újrapróbálás";
+
+/* Valutaváltó (tankolás űrlap) */
+"fuel.converter.title" = "Valutaváltó";
+"fuel.converter.amount" = "Összeg";
+"fuel.converter.result" = "Átszámítva";
+"fuel.converter.use" = "Beillesztés egységárként";
+"fuel.converter.disclaimer" = "Közelítő, offline árfolyam — csak tájékoztató jellegű.";
+
+/* Valutaváltó v2 */
+"fuel.converter.total" = "Fizetett összeg";
+"fuel.converter.unit.price" = "Számolt egységár";
+"fuel.converter.need.volume" = "Először a mennyiséget töltsd ki az egységár számolásához.";
+"fuel.converter.rate.date" = "Árfolyam dátuma: %@";
+"fuel.converter.offline" = "Offline közelítő árfolyam.";
+"fuel.converter.source" = "Forrás: frankfurter.app (EKB)";
+
+/* Emlékeztető kész jelölése */
+"rs.done.confirm" = "Biztosan kész a(z) \"%@\"?";
+"rs.done.confirm.action" = "Igen, kész";
+
+/* Dual Energy hero */
+"hero.consumption" = "Átlagfogyasztás";
+"hero.status.ok" = "Üzemkész";
+"hero.range" = "≈ %@ hatótáv";
+
+/* EV-specifikus címkék */
+"dash.monthly.charging" = "Ez a hónap · töltés";
+"fuel.new.ev" = "Új töltés";
+"fuel.edit.ev" = "Töltés szerkesztése";
+
+/* Dokumentum-melléklet (szerviz) */
+"attach.title" = "Dokumentum";
+"attach.add" = "Dokumentum hozzáadása";
+"attach.error.large" = "A fájl túl nagy (max. 10 MB).";

@@ -1,0 +1,513 @@
+/* Tabs */
+"tab.overview" = "Обзор";
+"tab.reminders" = "Напоминания";
+"tab.service" = "Сервис";
+"tab.stats" = "Статистика";
+
+/* Dashboard */
+"dash.consumption.current" = "Текущий расход";
+"dash.consumption.unit" = "л / 100 км";
+"dash.monthly.cost" = "В этом месяце · топливо";
+"dash.avg.consumption" = "Средн. расход / 100 км";
+"dash.recent" = "Последние заправки";
+"dash.all" = "Все";
+"dash.empty" = "Для этого автомобиля ещё нет заправок.\nНажмите +, чтобы добавить первую.";
+"dash.urgent.overdue" = "Просрочено на %d дн.";
+"dash.urgent.upcoming" = "Через %d дн. · %@";
+
+/* Fuel form */
+"fuel.new" = "Новая заправка";
+"fuel.edit" = "Изменить заправку";
+"fuel.odometer" = "Одометр";
+"fuel.quantity" = "Количество";
+"fuel.unit.price" = "Цена за единицу";
+"fuel.date" = "Дата";
+"fuel.station" = "АЗС (необязательно)";
+"fuel.total" = "Итого";
+"fuel.full.tank" = "Полный бак";
+"fuel.full.tank.sub" = "для более точного расчёта расхода";
+"fuel.save" = "Сохранить заправку";
+"fuel.success" = "%@ · обновление расхода";
+"fuel.unknown" = "Неизвестно";
+
+/* Reminder form */
+"rem.new" = "Новое напоминание";
+"rem.edit" = "Изменить напоминание";
+"rem.type" = "Тип";
+"rem.name" = "Название";
+"rem.due" = "Срок";
+"rem.note" = "Заметка (необязательно)";
+"rem.days.info" = "Через %d дн. · уведомление за 14 и 3 дня";
+"rem.save" = "Сохранить напоминание";
+"rem.success" = "«%@» добавлено";
+"rem.type.inspection" = "Техосмотр";
+"rem.type.service" = "Сервис";
+"rem.type.insurance" = "Страховка";
+
+/* Service form */
+"svc.new" = "Новая запись о сервисе";
+"svc.edit" = "Изменить запись";
+"svc.desc" = "Описание работ";
+"svc.cost" = "Стоимость";
+"svc.parts" = "Запчасти / детали";
+"svc.shop" = "Сервис";
+"svc.save" = "Сохранить";
+"svc.success" = "%@ записано";
+
+/* Vehicle form */
+"veh.new" = "Новый автомобиль";
+"veh.edit" = "Изменить автомобиль";
+"veh.name" = "Название";
+"veh.trim" = "Комплектация (необязательно)";
+"veh.fuel" = "Тип топлива";
+"veh.plate" = "Номер";
+"veh.km" = "Одометр";
+"veh.tank" = "Объём бака (необязательно)";
+"veh.tank.hint" = "Указание повышает точность запаса хода и уровня топлива.";
+"veh.battery" = "Ёмкость батареи (необязательно)";
+"veh.battery.hint" = "Указание повышает точность запаса хода и уровня заряда.";
+"veh.color" = "Цвет";
+"veh.add" = "Добавить автомобиль";
+"veh.save" = "Сохранить изменения";
+"veh.delete" = "Удалить автомобиль";
+"veh.delete.confirm" = "Удалить этот автомобиль?";
+"veh.delete.action" = "Удалить со всеми записями";
+"veh.delete.body" = "Заправки, напоминания и записи о сервисе также будут удалены.";
+"veh.delete.msg" = "Все заправки, напоминания и записи о сервисе для %@ также будут удалены.";
+"veh.success" = "%@ сохранено";
+
+/* Fuel kinds */
+"fk.petrol" = "Бензин";
+"fk.diesel" = "Дизель";
+"fk.electric" = "Электро";
+"fk.hybrid" = "Гибрид";
+
+/* Log screen */
+"log.title" = "Заправки";
+"log.empty" = "Нажмите +, чтобы добавить первую.";
+
+/* Reminders screen */
+"rs.title" = "Напоминания";
+"rs.empty" = "Техосмотр, сервис или страховка — нажмите +.";
+"rs.overdue" = "Просрочено на %d дн.";
+"rs.days" = "%d дн.";
+"rs.notif.title" = "Уведомления отключены";
+"rs.notif.body" = "Включите в Настройках, чтобы получать оповещения о сроках.";
+
+/* Service screen */
+"ss.title" = "Журнал сервиса";
+"ss.total" = "Итого по сервису";
+
+/* Stats */
+"st.title" = "Статистика";
+"st.consumption" = "Расход (л/100 км)";
+"st.cost" = "Расходы за месяц (€)";
+"st.empty" = "Пока недостаточно данных для графика.";
+
+/* No vehicle */
+"nv.title" = "Нет автомобиля";
+"nv.body" = "Добавьте автомобиль, чтобы начать вести учёт.";
+"nv.button" = "Добавить автомобиль";
+"nv.inline" = "Сначала добавьте автомобиль на вкладке «Обзор».";
+
+/* Vehicle switcher */
+"sw.title" = "Автомобили";
+"sw.add" = "Добавить автомобиль";
+
+/* Context menu */
+"action.edit" = "Изменить";
+"action.delete" = "Удалить";
+
+/* Shared */
+"saved" = "Сохранено";
+"cancel" = "Отмена";
+
+/* Notifications */
+"notif.14" = "Через 14 дней — %@";
+"notif.3" = "Осталось всего 3 дня! Срок: %@";
+
+/* Settings */
+"settings.title" = "Настройки";
+"settings.units" = "Единицы измерения";
+"settings.distance" = "Расстояние";
+"settings.consumption" = "Расход";
+"settings.volume" = "Объём";
+"settings.currency" = "Символ валюты";
+"settings.about" = "О приложении";
+"settings.version" = "Версия";
+"unit.km" = "Километр (км)";
+"unit.mi" = "Миля (mi)";
+"unit.l100km" = "л / 100 км  (стандарт ЕС)";
+"unit.mpgus" = "mpg US  (США)";
+"unit.mpguk" = "mpg UK  (Имперская)";
+"unit.kml" = "км / л  (Япония / часть ЕС)";
+"unit.liter" = "Литр (л)";
+"unit.galus" = "Галлон США";
+"unit.galuk" = "Британский галлон";
+"st.consumption.label" = "Расход";
+"st.cost.label" = "Расходы за месяц";
+
+/* Receipt photo */
+"receipt.title" = "Чек / фото";
+"receipt.add" = "Добавить фото";
+"receipt.source.title" = "Источник";
+"receipt.camera" = "Камера";
+"receipt.library" = "Фотогалерея";
+"receipt.share" = "Поделиться";
+"receipt.tap.hint" = "Нажмите для просмотра · щипок для масштаба";
+
+/* PDF Export */
+"export.title" = "Экспорт в PDF";
+"export.period" = "Период";
+"export.weekly" = "За неделю";
+"export.monthly" = "За месяц";
+"export.yearly" = "За год";
+"export.custom" = "Выбрать";
+"export.custom.from" = "Дата начала";
+"export.custom.to" = "Дата окончания";
+"export.type" = "Содержимое";
+"export.type.fuel" = "Заправки";
+"export.type.service" = "Сервис";
+"export.type.combined" = "Оба";
+"export.options" = "Параметры";
+"export.receipts" = "Включить фото чеков";
+"export.receipts.sub" = "JPEG-изображения, встроенные в PDF";
+"export.generate" = "Создать PDF";
+"export.generating" = "Создание…";
+"export.share" = "Поделиться / Сохранить";
+"export.regenerate" = "Создать заново";
+"export.empty" = "Нет данных за выбранный период.";
+"export.error" = "Не удалось создать PDF. Попробуйте ещё раз.";
+"export.total" = "Итого";
+"export.sum.count" = "Заправки";
+"export.sum.volume" = "Общий объём";
+"export.sum.cost" = "Общая стоимость";
+"export.sum.avg" = "Средн. расход";
+"export.sum.svc.count" = "Записи сервиса";
+"export.sum.svc.cost" = "Сумма сервиса";
+"export.pdf.generated" = "Создано: %@";
+"export.language" = "Язык";
+"export.preview" = "Предпросмотр";
+
+/* Service – workshop contact */
+"svc.phone" = "Телефон";
+"svc.address" = "Адрес";
+"svc.call" = "Позвонить";
+"svc.map" = "Карта";
+"svc.detail.title" = "Подробности сервиса";
+
+/* Odometer-based reminders */
+"rem.type.oil" = "Замена масла";
+"rem.type.tire" = "Замена шин";
+"rem.type.airfilter" = "Воздушный фильтр";
+"rem.type.brakes" = "Тормозные колодки";
+"rem.type.timing" = "Ремень ГРМ";
+"rem.trigger" = "Триггер напоминания";
+"rem.trigger.date" = "Дата";
+"rem.trigger.km" = "Одометр";
+"rem.trigger.both" = "Оба";
+"rem.km.last" = "Последнее обслуживание при";
+"rem.km.interval" = "Повторять каждые";
+"rem.km.warning" = "Предупреждать за";
+"rem.km.preview" = "Следующий срок: %d · осталось %d %@";
+"rs.km.remaining" = "Через %d км";
+"rs.km.overdue" = "Просрочено на %d км";
+"dash.urgent.km.overdue" = "Просрочено на %d км";
+"dash.urgent.km.upcoming" = "Скоро — через %d км";
+"notif.km.warning" = "Осталось %d км — скоро сервис!";
+"notif.km.overdue" = "Сервис просрочен на %d км";
+
+/* Widget */
+"widget.desc" = "Расход, расходы за месяц и напоминания.";
+"widget.updated" = "Обновлено";
+"widget.allclear" = "Всё в порядке";
+
+/* Trip Cost Calculator */
+"trip.title" = "Калькулятор стоимости поездки";
+"trip.section.route" = "Маршрут";
+"trip.section.fuel" = "Топливо";
+"trip.section.extras" = "Доп. расходы";
+"trip.distance" = "Расстояние";
+"trip.consumption" = "Расход";
+"trip.fuel.price" = "Цена топлива";
+"trip.use.avg" = "Использовать средний расход";
+"trip.toll" = "Платная дорога";
+"trip.parking" = "Парковка";
+"trip.other" = "Прочее";
+"trip.hint" = "Введите расстояние, чтобы увидеть результат.";
+"trip.result.title" = "Маршрут";
+"trip.result.total" = "Общая стоимость";
+"trip.result.fuel.detail" = "%@ × %@";
+"trip.result.per.km" = "Стоимость за км";
+"trip.reset" = "Сбросить";
+
+/* Business Mileage Log */
+"mileage.title" = "Журнал пробега";
+"mileage.new" = "Новая служебная поездка";
+"mileage.edit" = "Изменить поездку";
+"mileage.add" = "Добавить поездку";
+"mileage.save" = "Сохранить поездку";
+"mileage.update" = "Сохранить изменения";
+"mileage.saved" = "Сохранено · %@";
+"mileage.purpose" = "Цель";
+"mileage.from" = "Откуда";
+"mileage.to" = "Куда";
+"mileage.from.hint" = "напр. Офис, Вена";
+"mileage.to.hint" = "напр. Клиент, Грац";
+"mileage.distance" = "Расстояние (в одну сторону)";
+"mileage.return" = "Обратная поездка";
+"mileage.return.label" = "Обратная поездка";
+"mileage.rate" = "Ставка за км";
+"mileage.total.km" = "Всего км";
+"mileage.total.amount" = "К вычету";
+"mileage.this.month" = "В этом месяце";
+"mileage.preview.km" = "Оплачиваемые км";
+"mileage.preview.amount" = "Сумма";
+"mileage.billable" = "Оплачиваемые";
+"mileage.amount" = "Сумма";
+"mileage.route" = "Маршрут";
+"mileage.rate.label" = "Ставка за км";
+"mileage.empty.title" = "Поездок нет";
+"mileage.empty.body" = "Учитывайте служебные поездки для расчёта налоговых вычетов.";
+"mileage.export.title" = "Экспорт журнала пробега";
+"mileage.export.count" = "%d поездок за выбранный период";
+"mileage.export.count.label" = "Поездки";
+"mileage.preset.client" = "Визит к клиенту";
+"mileage.preset.office" = "Офис";
+"mileage.preset.meeting" = "Совещание";
+"mileage.preset.training" = "Обучение";
+"mileage.preset.delivery" = "Доставка";
+"settings.mileage" = "Пробег";
+"settings.mileage.rate" = "Ставка за км";
+"settings.mileage.presets" = "По стране";
+"settings.mileage.custom" = "Своя ставка";
+"settings.mileage.custom.header" = "Указать вручную";
+
+/* Expense log */
+"exp.title" = "Расходы";
+"exp.new" = "Новый расход";
+"exp.edit" = "Изменить расход";
+"exp.add" = "Добавить расход";
+"exp.save" = "Сохранить расход";
+"exp.update" = "Сохранить изменения";
+"exp.saved" = "Сохранено · %@";
+"exp.category" = "Категория";
+"exp.title.label" = "Название";
+"exp.amount" = "Сумма";
+"exp.empty.title" = "Расходов нет";
+"exp.empty.body" = "Парковка, страховка, виньетки — все расходы на автомобиль в одном месте.";
+"exp.filter.all" = "Все";
+"exp.filter.empty" = "В этой категории нет расходов.";
+"exp.sum.year" = "За год";
+"exp.sum.month" = "За месяц";
+"exp.export.title" = "Экспорт расходов";
+"exp.export.count" = "%d расходов за выбранный период";
+"exp.cat.parking" = "Парковка";
+"exp.cat.insurance" = "Страховка";
+"exp.cat.vignette" = "Виньетка";
+"exp.cat.carwash" = "Мойка";
+"exp.cat.tire" = "Шины";
+"exp.cat.tax" = "Налог / сбор";
+"exp.cat.repair" = "Ремонт";
+"exp.cat.other" = "Прочее";
+
+/* CO₂ emissions */
+"dash.monthly.co2" = "CO₂ за месяц";
+"st.co2.avg" = "Средн. CO₂/км";
+"st.co2.above" = "%d г/км выше среднего по ЕС";
+"st.co2.below" = "%d г/км ниже среднего по ЕС";
+"st.co2.total.year" = "Всего CO₂ за год";
+"st.co2.monthly" = "CO₂ за месяц (кг)";
+
+/* Stats breakdown */
+"st.gran" = "Разбивка";
+"st.gran.weekly" = "Неделя";
+"st.gran.monthly" = "Месяц";
+"st.gran.yearly" = "Год";
+
+/* Seasonal tire reminder */
+"settings.tire" = "Сезонные шины";
+"settings.tire.title" = "Сезонное напоминание";
+"settings.tire.dates" = "Даты уведомлений";
+"settings.tire.winter" = "Переход на зимние шины";
+"settings.tire.summer" = "Переход на летние шины";
+"settings.tire.footer" = "Раз в год отправляет уведомление в 9:00.";
+"notif.tire.winter.title" = "🔵 Пора менять на зимние шины";
+"notif.tire.winter.body" = "Сезон зимних шин начался — не пропустите!";
+"notif.tire.summer.title" = "🌞 Пора возвращаться на летние шины";
+"notif.tire.summer.body" = "Скоро лето — поменяйте шины!";
+
+/* Refuel prediction */
+"dash.range.title" = "Ост. пробег";
+"dash.range.days" = "Заправка через";
+"dash.range.days.val" = "%d дн.";
+"dash.range.today" = "Сегодня";
+"dash.range.level" = "Уровень в баке";
+"dash.range.low" = "Скоро заправка!";
+"notif.refuel.title" = "⛽ Скоро потребуется заправка";
+"notif.refuel.body" = "Ост. пробег: ~%d км — у %@ заканчивается топливо.";
+
+/* Sale package */
+"sale.title" = "Пакет для продажи";
+"sale.context" = "Пакет для продажи";
+"sale.optional" = "(необязательно)";
+"sale.seller.section" = "Данные продавца";
+"sale.seller.name" = "Имя";
+"sale.seller.phone" = "Телефон";
+"sale.seller.email" = "Эл. почта";
+"sale.generate" = "Создать PDF";
+"sale.share" = "Поделиться / Отправить";
+"sale.preview.section" = "Содержимое документа";
+"sale.preview.refuels" = "Заправки";
+"sale.preview.service" = "Журнал сервиса";
+"sale.preview.records" = "записей";
+"sale.preview.fuel.cost" = "Сумма за топливо";
+"sale.preview.svc.cost" = "Сумма за сервис";
+"sale.preview.expenses" = "Прочие расходы";
+"sale.preview.grand.total" = "Общий итог";
+"sale.sum.refuels" = "Всего заправок";
+"sale.sum.fuel.cost" = "Топливо";
+"sale.last.12" = "последние 12";
+"sale.more.entries" = "+ ещё %d записей";
+
+/* StoreKit / Paywall */
+"store.title" = "FullyFilled Pro";
+"store.subtitle" = "Разовая покупка · Навсегда ваша · Без рекламы";
+"store.buy" = "Получить FullyFilled Pro";
+"store.onetime" = "разовая · пожизненный доступ";
+"store.restore" = "Восстановить покупку";
+"store.locked" = "Требуется покупка";
+"store.unavailable" = "Продукт сейчас недоступен.";
+"store.legal" = "Покупка привязана к вашему Apple ID. Нажмите «Восстановить покупку», чтобы вернуть предыдущую покупку.";
+"store.error.unverified" = "Не удалось подтвердить покупку. Попробуйте ещё раз.";
+"store.feature.fuel" = "Безлимитный учёт заправок";
+"store.feature.service" = "Журнал сервиса с навигацией к мастерской";
+"store.feature.reminders" = "Напоминания по одометру";
+"store.feature.export" = "Экспорт в PDF (топливо, сервис, расходы)";
+"store.feature.mileage" = "Журнал служебного пробега";
+"store.feature.expenses" = "Прочие расходы (8 категорий)";
+"store.feature.icloud" = "Синхронизация iCloud между устройствами";
+"store.feature.widget" = "Виджет на главный экран";
+
+/* Monetization – tiers, paywall, nudge */
+"tier.free" = "Бесплатно";
+"tier.pro" = "Pro";
+"tier.business" = "Business";
+"tier.peryear" = "/ год";
+"tier.free.price" = "Бесплатно";
+"tier.free.tag" = "Основы, навсегда";
+"tier.free.f1" = "Безлимит автомобилей и заправок";
+"tier.free.f2" = "Напоминания по дате";
+"tier.free.f3" = "Статистика и CO₂";
+"tier.pro.tag" = "Для активных водителей";
+"tier.business.tag" = "Для служебных авто и налогов";
+"tier.business.inc" = "Всё из Pro";
+"tier.unlock" = "Разблокировать";
+"tier.subscribe" = "Подписаться";
+"tier.owned" = "Активна";
+"tier.current.free" = "Текущий план";
+"settings.plan.upgrade" = "Нажмите, чтобы увидеть планы";
+"settings.plan.active" = "Активная подписка · спасибо!";
+"feat.service" = "Журнал сервиса";
+"feat.kmrem" = "Напоминания по одометру";
+"feat.trip" = "Калькулятор поездки";
+"feat.tire" = "Сезонные напоминания о шинах";
+"feat.mileage" = "Служебный пробег";
+"feat.expenses" = "Прочие расходы";
+"feat.pdf" = "PDF-экспорт (всё)";
+"nudge.pro" = "Это функция Pro. Разблокируйте её одной покупкой — навсегда вашей.";
+"nudge.business" = "Это функция Business. Годовой план открывает все бизнес-инструменты.";
+"nudge.buy.pro" = "Открыть Pro — %@";
+"nudge.buy.business" = "Business — %@ / год";
+"nudge.seeall" = "Все планы";
+
+/* Subscription disclosure (Apple 3.1.2) */
+"sub.terms.title" = "%@ — %@ / год, автопродление";
+"sub.terms.renewal" = "Подписка автоматически продлевается за 24 часа до конца периода, если её не отменить заранее. Списание происходит в течение 24 часов до конца периода. Управлять подпиской и отменять её можно в настройках учётной записи App Store.";
+"sub.terms.link" = "Условия использования";
+"sub.privacy.link" = "Политика конфиденциальности";
+
+/* Cost of ownership (TCO) */
+"st.tco.title" = "Стоимость владения";
+"st.tco.perkm" = "Стоимость за км";
+"st.tco.total" = "Итого";
+"st.tco.permonth" = "В среднем в месяц";
+"st.tco.fuel" = "Топливо";
+"st.tco.service" = "Сервис";
+"st.tco.other" = "Прочее";
+
+/* CSV import/export */
+"done" = "Готово";
+"feat.csv" = "CSV-экспорт";
+"csv.menu.pdf" = "Экспорт в PDF";
+"csv.menu.export" = "Экспорт в CSV";
+"csv.menu.import" = "Импорт из CSV";
+"csv.export.title" = "Экспорт CSV";
+"csv.export.desc" = "Скачайте журнал заправок в формате CSV — откройте в таблице или импортируйте в другое приложение.";
+"csv.export.rows" = "%d заправок";
+"csv.import.title" = "Импорт CSV";
+"csv.import.desc" = "Выберите CSV-файл (напр. экспорт из другого приложения). Обязательные столбцы: дата, одометр, объём.";
+"csv.import.into" = "Куда: %@";
+"csv.import.choose" = "Выбрать файл";
+"csv.import.parsed" = "Прочитано строк: %d";
+"csv.import.skipped" = "Пропущено строк: %d (неполные)";
+"csv.import.range" = "Диапазон: %@ — %@";
+"csv.import.confirm" = "Импортировать %d записей";
+"csv.import.done" = "Импортировано записей: %d";
+"csv.import.empty" = "Действительных строк не найдено. Нужны: дата, одометр, объём.";
+"csv.import.error.read" = "Не удалось прочитать файл.";
+"csv.import.error.columns" = "Отсутствует обязательный столбец. Нужны хотя бы дата, одометр и объём.";
+
+/* Siri Shortcut + km-javaslat */
+"intent.logRefuel.title" = "Записать заправку";
+"intent.logRefuel.desc" = "Добавить новую заправку в FullyFilled.";
+"intent.logRefuel.short" = "Заправка";
+"fuel.odometer.suggest" = "Оценка: %@";
+
+/* Törlés-megerősítés + visszavonás */
+"veh.delete.body.count" = "«%@» и все его данные будут удалены навсегда — всего %d записей (заправки, сервис, напоминания, поездки, расходы). Отменить нельзя.";
+"undo.deleted" = "Удалено";
+"undo.action" = "Отменить";
+
+/* Vignette emlékeztető-típus */
+"rem.type.vignette" = "Виньетка";
+
+/* In-app language selector */
+"settings.language" = "Язык";
+"settings.lang.system" = "Системный";
+
+"store.retry" = "Повторить";
+
+/* Конвертер валют (форма заправки) */
+"fuel.converter.title" = "Конвертер валют";
+"fuel.converter.amount" = "Сумма";
+"fuel.converter.result" = "Пересчитано";
+"fuel.converter.use" = "Использовать как цену за единицу";
+"fuel.converter.disclaimer" = "Приблизительный офлайн-курс — только для справки.";
+
+/* Конвертер валют v2 */
+"fuel.converter.total" = "Уплачено всего";
+"fuel.converter.unit.price" = "Рассчитанная цена за единицу";
+"fuel.converter.need.volume" = "Сначала введите количество, чтобы рассчитать цену за единицу.";
+"fuel.converter.rate.date" = "Дата курса: %@";
+"fuel.converter.offline" = "Приблизительный офлайн-курс.";
+"fuel.converter.source" = "Источник: frankfurter.app (ЕЦБ)";
+
+/* Отметить напоминание как выполненное */
+"rs.done.confirm" = "Отметить «%@» как выполненное?";
+"rs.done.confirm.action" = "Да, выполнено";
+
+/* Dual Energy hero */
+"hero.consumption" = "Средний расход";
+"hero.status.ok" = "Готов";
+"hero.range" = "≈ %@ запас хода";
+
+/* Метки для электромобилей */
+"dash.monthly.charging" = "В этом месяце · зарядка";
+"fuel.new.ev" = "Новая зарядка";
+"fuel.edit.ev" = "Изменить зарядку";
+
+/* Прикреплённый документ (сервис) */
+"attach.title" = "Документ";
+"attach.add" = "Добавить документ";
+"attach.error.large" = "Файл слишком большой (макс. 10 МБ).";

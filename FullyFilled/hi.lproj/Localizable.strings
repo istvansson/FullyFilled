@@ -1,0 +1,514 @@
+/* Tabs */
+"tab.overview" = "अवलोकन";
+"tab.reminders" = "अनुस्मारक";
+"tab.service" = "सर्विस";
+"tab.stats" = "आँकड़े";
+
+/* Dashboard */
+"dash.consumption.current" = "वर्तमान खपत";
+"dash.consumption.unit" = "l / 100 km";
+"dash.monthly.cost" = "इस माह · ईंधन";
+"dash.avg.consumption" = "औसत खपत / 100 km";
+"dash.recent" = "हाल की फ्यूल एंट्रीज़";
+"dash.all" = "सभी";
+"dash.empty" = "इस वाहन के लिए अभी कोई ईंधन भरना नहीं है।\nपहला जोड़ने के लिए + पर टैप करें।";
+"dash.urgent.overdue" = "%d दिन देर से";
+"dash.urgent.upcoming" = "%d दिन में · %@";
+
+/* Fuel form */
+"fuel.new" = "नई फ्यूल एंट्री";
+"fuel.edit" = "फ्यूल एंट्री संपादित करें";
+"fuel.odometer" = "ओडोमीटर";
+"fuel.quantity" = "मात्रा";
+"fuel.unit.price" = "इकाई मूल्य";
+"fuel.date" = "तिथि";
+"fuel.station" = "स्टेशन (वैकल्पिक)";
+"fuel.total" = "कुल";
+"fuel.full.tank" = "पूरा टैंक";
+"fuel.full.tank.sub" = "अधिक सटीक खपत के लिए";
+"fuel.save" = "ईंधन भरना सहेजें";
+"fuel.success" = "%@ · खपत अद्यतन हो रही है";
+"fuel.unknown" = "अज्ञात";
+
+/* Reminder form */
+"rem.new" = "नया अनुस्मारक";
+"rem.edit" = "अनुस्मारक संपादित करें";
+"rem.type" = "प्रकार";
+"rem.name" = "नाम";
+"rem.due" = "नियत तिथि";
+"rem.note" = "नोट (वैकल्पिक)";
+"rem.days.info" = "%d दिन में · 14 और 3 दिन पहले सूचना";
+"rem.save" = "अनुस्मारक सहेजें";
+"rem.success" = "\"%@\" जोड़ा गया";
+"rem.type.inspection" = "निरीक्षण";
+"rem.type.service" = "सर्विस";
+"rem.type.insurance" = "बीमा";
+
+/* Service form */
+"svc.new" = "नई सर्विस प्रविष्टि";
+"svc.edit" = "सर्विस संपादित करें";
+"svc.desc" = "कार्य विवरण";
+"svc.cost" = "लागत";
+"svc.parts" = "पुर्जे / विवरण";
+"svc.shop" = "कार्यशाला";
+"svc.save" = "सर्विस सहेजें";
+"svc.success" = "%@ दर्ज किया गया";
+
+/* Vehicle form */
+"veh.new" = "नया वाहन";
+"veh.edit" = "वाहन संपादित करें";
+"veh.name" = "नाम";
+"veh.trim" = "ट्रिम (वैकल्पिक)";
+"veh.fuel" = "ईंधन प्रकार";
+"veh.plate" = "नंबर प्लेट";
+"veh.km" = "ओडोमीटर";
+"veh.tank" = "टैंक क्षमता (वैकल्पिक)";
+"veh.tank.hint" = "इसे भरने से रेंज और ईंधन-स्तर अधिक सटीक होते हैं।";
+"veh.battery" = "बैटरी क्षमता (वैकल्पिक)";
+"veh.battery.hint" = "इसे भरने से रेंज और बैटरी-स्तर अधिक सटीक होते हैं।";
+"veh.color" = "रंग";
+"veh.add" = "वाहन जोड़ें";
+"veh.save" = "परिवर्तन सहेजें";
+"veh.delete" = "वाहन हटाएँ";
+"veh.delete.confirm" = "इस वाहन को हटाएँ?";
+"veh.delete.action" = "सभी प्रविष्टियों के साथ हटाएँ";
+"veh.delete.body" = "ईंधन भरना, अनुस्मारक और सर्विस रिकॉर्ड भी हटा दिए जाएँगे।";
+"veh.delete.msg" = "%@ के लिए सभी ईंधन भरना, अनुस्मारक और सर्विस रिकॉर्ड भी हटा दिए जाएँगे।";
+"veh.success" = "%@ सहेजा गया";
+
+/* Fuel kinds */
+"fk.petrol" = "पेट्रोल";
+"fk.diesel" = "डीज़ल";
+"fk.electric" = "इलेक्ट्रिक";
+"fk.hybrid" = "हाइब्रिड";
+
+/* Log screen */
+"log.title" = "ईंधन भरना";
+"log.empty" = "पहला जोड़ने के लिए + पर टैप करें।";
+
+/* Reminders screen */
+"rs.title" = "अनुस्मारक";
+"rs.empty" = "निरीक्षण, सर्विस या बीमा – + पर टैप करें।";
+"rs.overdue" = "%d दिन देर";
+"rs.days" = "%d दिन";
+"rs.notif.title" = "सूचनाएँ अक्षम";
+"rs.notif.body" = "समय सीमा से पहले सूचनाएँ पाने के लिए सेटिंग्स में सक्षम करें।";
+
+/* Service screen */
+"ss.title" = "सर्विस लॉग";
+"ss.total" = "कुल सर्विस लागत";
+
+/* Stats */
+"st.title" = "आँकड़े";
+"st.consumption" = "खपत (l/100 km)";
+"st.cost" = "मासिक लागत (€)";
+"st.empty" = "चार्ट के लिए पर्याप्त डेटा नहीं है।";
+
+/* No vehicle */
+"nv.title" = "कोई वाहन नहीं";
+"nv.body" = "रिकॉर्डिंग शुरू करने के लिए एक वाहन जोड़ें।";
+"nv.button" = "वाहन जोड़ें";
+"nv.inline" = "पहले अवलोकन टैब पर एक वाहन जोड़ें।";
+
+/* Vehicle switcher */
+"sw.title" = "वाहन";
+"sw.add" = "नया वाहन जोड़ें";
+
+/* Context menu */
+"action.edit" = "संपादित करें";
+"action.delete" = "हटाएँ";
+
+/* Shared */
+"saved" = "सहेजा गया";
+"cancel" = "रद्द करें";
+
+/* Notifications */
+"notif.14" = "14 दिन में – %@";
+"notif.3" = "केवल 3 दिन शेष! नियत: %@";
+
+/* Settings */
+"settings.title" = "सेटिंग्स";
+"settings.units" = "इकाइयाँ";
+"settings.distance" = "दूरी";
+"settings.consumption" = "खपत";
+"settings.volume" = "आयतन";
+"settings.currency" = "मुद्रा प्रतीक";
+"settings.about" = "के बारे में";
+"settings.version" = "संस्करण";
+"unit.km" = "किलोमीटर (km)";
+"unit.mi" = "मील (mi)";
+"unit.l100km" = "l / 100 km  (EU मानक)";
+"unit.mpgus" = "mpg US  (अमेरिका)";
+"unit.mpguk" = "mpg UK  (इम्पीरियल)";
+"unit.kml" = "km / l  (जापान / कुछ EU)";
+"unit.liter" = "लीटर (l)";
+"unit.galus" = "US गैलन";
+"unit.galuk" = "UK गैलन";
+"st.consumption.label" = "खपत";
+"st.cost.label" = "मासिक लागत";
+
+/* Receipt photo */
+"receipt.title" = "रसीद / फ़ोटो";
+"receipt.add" = "फ़ोटो जोड़ें";
+"receipt.source.title" = "फ़ोटो स्रोत";
+"receipt.camera" = "कैमरा";
+"receipt.library" = "फ़ोटो लाइब्रेरी";
+"receipt.share" = "साझा करें";
+"receipt.tap.hint" = "देखने के लिए टैप करें · ज़ूम के लिए पिंच करें";
+
+/* PDF Export */
+"export.title" = "PDF निर्यात";
+"export.period" = "अवधि";
+"export.weekly" = "साप्ताहिक";
+"export.monthly" = "मासिक";
+"export.yearly" = "वार्षिक";
+"export.custom" = "कस्टम";
+"export.custom.from" = "प्रारंभ तिथि";
+"export.custom.to" = "समाप्ति तिथि";
+"export.type" = "सामग्री";
+"export.type.fuel" = "ईंधन भरना";
+"export.type.service" = "सर्विस";
+"export.type.combined" = "दोनों";
+"export.options" = "विकल्प";
+"export.receipts" = "रसीद की फ़ोटो शामिल करें";
+"export.receipts.sub" = "PDF में एम्बेड किए गए JPEG चित्र";
+"export.generate" = "PDF बनाएँ";
+"export.generating" = "बनाया जा रहा है…";
+"export.share" = "साझा / सहेजें";
+"export.regenerate" = "पुनः उत्पन्न करें";
+"export.empty" = "चयनित अवधि के लिए कोई डेटा नहीं।";
+"export.error" = "PDF निर्माण विफल। कृपया पुनः प्रयास करें।";
+"export.total" = "कुल";
+"export.sum.count" = "ईंधन भरना";
+"export.sum.volume" = "कुल मात्रा";
+"export.sum.cost" = "कुल लागत";
+"export.sum.avg" = "औसत खपत";
+"export.sum.svc.count" = "सर्विस रिकॉर्ड";
+"export.sum.svc.cost" = "कुल सर्विस लागत";
+"export.pdf.generated" = "उत्पन्न: %@";
+"export.language" = "भाषा";
+"export.preview" = "पूर्वावलोकन";
+
+/* Service – workshop contact */
+"svc.phone" = "फ़ोन नंबर";
+"svc.address" = "पता";
+"svc.call" = "कॉल करें";
+"svc.map" = "मानचित्र";
+"svc.detail.title" = "सर्विस विवरण";
+
+/* Odometer-based reminders */
+"rem.type.oil" = "तेल परिवर्तन";
+"rem.type.tire" = "टायर परिवर्तन";
+"rem.type.airfilter" = "एयर फ़िल्टर";
+"rem.type.brakes" = "ब्रेक पैड";
+"rem.type.timing" = "टाइमिंग बेल्ट";
+"rem.trigger" = "अनुस्मारक ट्रिगर";
+"rem.trigger.date" = "तिथि";
+"rem.trigger.km" = "ओडोमीटर";
+"rem.trigger.both" = "दोनों";
+"rem.km.last" = "अंतिम सर्विस";
+"rem.km.interval" = "हर बार दोहराएँ";
+"rem.km.warning" = "पहले चेतावनी दें";
+"rem.km.preview" = "अगली नियत %d · शेष %d %@";
+"rs.km.remaining" = "%d km में";
+"rs.km.overdue" = "%d km देर";
+"dash.urgent.km.overdue" = "%d km देर";
+"dash.urgent.km.upcoming" = "%d km के भीतर";
+"notif.km.warning" = "%d km शेष – सर्विस शीघ्र!";
+"notif.km.overdue" = "सर्विस अंतराल से %d km आगे";
+
+/* Widget */
+"widget.desc" = "खपत, मासिक लागत और अनुस्मारक।";
+"widget.updated" = "अद्यतन";
+"widget.allclear" = "सब ठीक";
+
+/* Trip Cost Calculator */
+"trip.title" = "यात्रा लागत कैलकुलेटर";
+"trip.section.route" = "मार्ग";
+"trip.section.fuel" = "ईंधन";
+"trip.section.extras" = "अतिरिक्त लागत";
+"trip.distance" = "दूरी";
+"trip.consumption" = "खपत";
+"trip.fuel.price" = "ईंधन मूल्य";
+"trip.use.avg" = "औसत खपत का उपयोग करें";
+"trip.toll" = "हाईवे / टोल";
+"trip.parking" = "पार्किंग";
+"trip.other" = "अन्य";
+"trip.hint" = "परिणाम देखने के लिए दूरी दर्ज करें।";
+"trip.result.title" = "मार्ग";
+"trip.result.total" = "कुल लागत";
+"trip.result.fuel.detail" = "%@ × %@";
+"trip.result.per.km" = "प्रति km लागत";
+"trip.reset" = "रीसेट";
+
+/* Business Mileage Log */
+"mileage.title" = "माइलेज लॉग";
+"mileage.new" = "नई व्यावसायिक यात्रा";
+"mileage.edit" = "यात्रा संपादित करें";
+"mileage.add" = "यात्रा जोड़ें";
+"mileage.save" = "यात्रा सहेजें";
+"mileage.update" = "परिवर्तन सहेजें";
+"mileage.saved" = "सहेजा गया · %@";
+"mileage.purpose" = "उद्देश्य";
+"mileage.from" = "से";
+"mileage.to" = "तक";
+"mileage.from.hint" = "जैसे कार्यालय, मुंबई";
+"mileage.to.hint" = "जैसे ग्राहक, दिल्ली";
+"mileage.distance" = "दूरी (एक तरफ़)";
+"mileage.return" = "वापसी यात्रा";
+"mileage.return.label" = "वापसी यात्रा";
+"mileage.rate" = "माइलेज दर";
+"mileage.total.km" = "कुल km";
+"mileage.total.amount" = "कटौती योग्य";
+"mileage.this.month" = "इस माह";
+"mileage.preview.km" = "बिल योग्य km";
+"mileage.preview.amount" = "राशि";
+"mileage.billable" = "बिल योग्य";
+"mileage.amount" = "राशि";
+"mileage.route" = "मार्ग";
+"mileage.rate.label" = "माइलेज दर";
+"mileage.empty.title" = "कोई यात्राएँ दर्ज नहीं";
+"mileage.empty.body" = "कर कटौती की गणना के लिए अपनी व्यावसायिक यात्राएँ दर्ज करें।";
+"mileage.export.title" = "माइलेज लॉग निर्यात";
+"mileage.export.count" = "चयनित अवधि में %d यात्राएँ";
+"mileage.export.count.label" = "यात्राएँ";
+"mileage.preset.client" = "ग्राहक भेंट";
+"mileage.preset.office" = "कार्यालय";
+"mileage.preset.meeting" = "मीटिंग";
+"mileage.preset.training" = "प्रशिक्षण";
+"mileage.preset.delivery" = "डिलीवरी";
+"settings.mileage" = "माइलेज";
+"settings.mileage.rate" = "माइलेज दर";
+"settings.mileage.presets" = "देश के अनुसार";
+"settings.mileage.custom" = "कस्टम दर";
+"settings.mileage.custom.header" = "मैन्युअल रूप से दर्ज करें";
+
+/* Expense log */
+"exp.title" = "खर्च";
+"exp.new" = "नया खर्च";
+"exp.edit" = "खर्च संपादित करें";
+"exp.add" = "खर्च जोड़ें";
+"exp.save" = "खर्च सहेजें";
+"exp.update" = "परिवर्तन सहेजें";
+"exp.saved" = "सहेजा गया · %@";
+"exp.category" = "श्रेणी";
+"exp.title.label" = "शीर्षक";
+"exp.amount" = "राशि";
+"exp.empty.title" = "कोई खर्च दर्ज नहीं";
+"exp.empty.body" = "पार्किंग, बीमा, टोल स्टिकर – सभी वाहन लागत एक जगह।";
+"exp.filter.all" = "सभी";
+"exp.filter.empty" = "इस श्रेणी में कोई खर्च नहीं।";
+"exp.sum.year" = "इस वर्ष";
+"exp.sum.month" = "इस माह";
+"exp.export.title" = "खर्च निर्यात";
+"exp.export.count" = "चयनित अवधि में %d खर्च";
+"exp.cat.parking" = "पार्किंग";
+"exp.cat.insurance" = "बीमा";
+"exp.cat.vignette" = "विनेट";
+"exp.cat.carwash" = "कार वॉश";
+"exp.cat.tire" = "टायर";
+"exp.cat.tax" = "कर / शुल्क";
+"exp.cat.repair" = "मरम्मत";
+"exp.cat.other" = "अन्य";
+
+/* CO₂ */
+"dash.monthly.co2" = "मासिक CO₂";
+"st.co2.avg" = "औसत CO₂/km";
+"st.co2.above" = "EU औसत से %d g/km ऊपर";
+"st.co2.below" = "EU औसत से %d g/km नीचे";
+"st.co2.total.year" = "इस वर्ष कुल CO₂";
+"st.co2.monthly" = "मासिक CO₂ उत्सर्जन (kg)";
+
+/* Stats breakdown */
+"st.gran" = "विभाजन";
+"st.gran.weekly" = "साप्ताहिक";
+"st.gran.monthly" = "मासिक";
+"st.gran.yearly" = "वार्षिक";
+
+/* Seasonal tire reminder */
+"settings.tire" = "टायर परिवर्तन";
+"settings.tire.title" = "मौसमी अनुस्मारक";
+"settings.tire.dates" = "सूचना तिथियाँ";
+"settings.tire.winter" = "शीतकालीन टायर स्विच";
+"settings.tire.summer" = "ग्रीष्मकालीन टायर स्विच";
+"settings.tire.footer" = "वर्ष में एक बार सुबह 9:00 बजे सूचना भेजता है।";
+"notif.tire.winter.title" = "🔵 शीतकालीन टायर पर स्विच करने का समय";
+"notif.tire.winter.body" = "शीतकालीन टायर का मौसम शुरू हो गया है – चूकें नहीं!";
+"notif.tire.summer.title" = "🌞 ग्रीष्मकालीन टायर पर वापस स्विच करने का समय";
+"notif.tire.summer.body" = "गर्मी का मौसम आ रहा है – अपने टायर बदलें!";
+
+/* Refuel prediction */
+"dash.range.title" = "अनुमानित रेंज";
+"dash.range.days" = "ईंधन भरना में";
+"dash.range.days.val" = "%d दिन";
+"dash.range.today" = "आज";
+"dash.range.level" = "अनुमानित टैंक स्तर";
+"dash.range.low" = "जल्द ईंधन भरें!";
+"notif.refuel.title" = "⛽ जल्द ईंधन भरने का समय";
+"notif.refuel.body" = "अनुमानित रेंज: ~%d km – %@ कम हो सकता है।";
+
+/* Sale package */
+"sale.title" = "बिक्री पैकेज";
+"sale.context" = "बिक्री पैकेज";
+"sale.optional" = "(वैकल्पिक)";
+"sale.seller.section" = "विक्रेता विवरण";
+"sale.seller.name" = "नाम";
+"sale.seller.phone" = "फ़ोन";
+"sale.seller.email" = "ईमेल";
+"sale.generate" = "PDF उत्पन्न करें";
+"sale.share" = "साझा / भेजें";
+"sale.preview.section" = "दस्तावेज़ सामग्री";
+"sale.preview.refuels" = "ईंधन भरना";
+"sale.preview.service" = "सर्विस लॉग";
+"sale.preview.records" = "रिकॉर्ड";
+"sale.preview.fuel.cost" = "कुल ईंधन लागत";
+"sale.preview.svc.cost" = "कुल सर्विस लागत";
+"sale.preview.expenses" = "अन्य खर्च";
+"sale.preview.grand.total" = "महायोग";
+"sale.sum.refuels" = "कुल ईंधन भरना";
+"sale.sum.fuel.cost" = "ईंधन लागत";
+"sale.last.12" = "अंतिम 12";
+"sale.more.entries" = "+ %d और प्रविष्टियाँ";
+
+/* StoreKit / Paywall */
+"store.title" = "FullyFilled Pro";
+"store.subtitle" = "एक बार की खरीदारी · हमेशा आपकी · विज्ञापन मुक्त";
+"store.buy" = "FullyFilled Pro प्राप्त करें";
+"store.onetime" = "एक बार · आजीवन पहुँच";
+"store.restore" = "खरीदारी पुनर्स्थापित करें";
+"store.locked" = "खरीदारी आवश्यक";
+"store.unavailable" = "उत्पाद वर्तमान में अनुपलब्ध है।";
+"store.legal" = "खरीदारी आपके Apple ID से जुड़ी है। पिछली खरीदारी पुनः प्राप्त करने के लिए खरीदारी पुनर्स्थापित करें पर टैप करें।";
+"store.error.unverified" = "खरीदारी सत्यापन विफल। कृपया पुनः प्रयास करें।";
+"store.feature.fuel" = "असीमित ईंधन भरने का ट्रैकिंग";
+"store.feature.service" = "कार्यशाला नेविगेशन के साथ सर्विस लॉग";
+"store.feature.reminders" = "ओडोमीटर-आधारित अनुस्मारक";
+"store.feature.export" = "PDF निर्यात (ईंधन, सर्विस, खर्च)";
+"store.feature.mileage" = "व्यावसायिक माइलेज लॉग";
+"store.feature.expenses" = "अन्य खर्च (8 श्रेणियाँ)";
+"store.feature.icloud" = "सभी डिवाइस पर iCloud सिंक";
+"store.feature.widget" = "होम स्क्रीन विजेट";
+
+/* Monetization */
+"tier.free" = "मुफ़्त";
+"tier.pro" = "Pro";
+"tier.business" = "Business";
+"tier.peryear" = "/ वर्ष";
+"tier.free.price" = "मुफ़्त";
+"tier.free.tag" = "मूल बातें, हमेशा के लिए";
+"tier.free.f1" = "असीमित वाहन और ईंधन भरना";
+"tier.free.f2" = "दिनांक-आधारित अनुस्मारक";
+"tier.free.f3" = "आँकड़े और CO₂";
+"tier.pro.tag" = "गंभीर ड्राइवरों के लिए";
+"tier.business.tag" = "कंपनी कारों और करों के लिए";
+"tier.business.inc" = "Pro में सब कुछ";
+"tier.unlock" = "अनलॉक करें";
+"tier.subscribe" = "सदस्यता लें";
+"tier.owned" = "सक्रिय";
+"tier.current.free" = "वर्तमान योजना";
+"settings.plan.upgrade" = "योजनाएँ देखने के लिए टैप करें";
+"settings.plan.active" = "सक्रिय सदस्यता · धन्यवाद!";
+"feat.service" = "सर्विस लॉग";
+"feat.kmrem" = "ओडोमीटर-आधारित अनुस्मारक";
+"feat.trip" = "यात्रा लागत कैलकुलेटर";
+"feat.tire" = "मौसमी टायर अनुस्मारक";
+"feat.mileage" = "व्यावसायिक माइलेज लॉग";
+"feat.expenses" = "अन्य खर्च";
+"feat.pdf" = "PDF निर्यात (सभी)";
+"nudge.pro" = "यह एक Pro सुविधा है। एक बार की खरीदारी के साथ इसे अनलॉक करें — हमेशा आपकी।";
+"nudge.business" = "यह एक Business सुविधा है। वार्षिक योजना सभी व्यावसायिक और कर उपकरण अनलॉक करती है।";
+"nudge.buy.pro" = "Pro अनलॉक – %@";
+"nudge.buy.business" = "Business – %@ / वर्ष";
+"nudge.seeall" = "सभी योजनाएँ देखें";
+
+/* Subscription disclosure */
+"sub.terms.title" = "%@ – %@ / वर्ष, स्वचालित नवीनीकरण";
+"sub.terms.renewal" = "जब तक पहले रद्द न किया जाए, आपकी सदस्यता अवधि समाप्त होने से 24 घंटे पहले स्वचालित रूप से नवीनीकृत होती है। अवधि समाप्त होने से 24 घंटे पहले आपके खाते से नवीनीकरण शुल्क लिया जाता है। खरीदारी के बाद आप अपने App Store खाता सेटिंग्स में अपनी सदस्यता प्रबंधित और रद्द कर सकते हैं।";
+"sub.terms.link" = "उपयोग की शर्तें";
+"sub.privacy.link" = "गोपनीयता नीति";
+
+/* Cost of ownership */
+"st.tco.title" = "स्वामित्व की लागत";
+"st.tco.perkm" = "दूरी के अनुसार लागत";
+"st.tco.total" = "कुल";
+"st.tco.permonth" = "मासिक औसत";
+"st.tco.fuel" = "ईंधन";
+"st.tco.service" = "सर्विस";
+"st.tco.other" = "अन्य";
+
+/* CSV */
+"done" = "हो गया";
+"feat.csv" = "CSV निर्यात";
+"csv.menu.pdf" = "PDF के रूप में निर्यात";
+"csv.menu.export" = "CSV के रूप में निर्यात";
+"csv.menu.import" = "CSV से आयात";
+"csv.export.title" = "CSV निर्यात";
+"csv.export.desc" = "अपना पूरा ईंधन लॉग CSV फ़ाइल के रूप में डाउनलोड करें – इसे स्प्रेडशीट में खोलें या किसी अन्य ऐप में आयात करें।";
+"csv.export.rows" = "%d ईंधन भरना";
+"csv.import.title" = "CSV आयात";
+"csv.import.desc" = "एक CSV फ़ाइल चुनें (जैसे किसी अन्य ऐप से निर्यात)। दिनांक, ओडोमीटर और मात्रा कॉलम आवश्यक हैं।";
+"csv.import.into" = "में: %@";
+"csv.import.choose" = "फ़ाइल चुनें";
+"csv.import.parsed" = "%d पंक्तियाँ पढ़ी गईं";
+"csv.import.skipped" = "%d पंक्तियाँ छोड़ी गईं (अधूरी)";
+"csv.import.range" = "सीमा: %@ – %@";
+"csv.import.confirm" = "%d प्रविष्टियाँ आयात करें";
+"csv.import.done" = "%d प्रविष्टियाँ आयात की गईं";
+"csv.import.empty" = "कोई वैध पंक्तियाँ नहीं मिलीं। अपेक्षित कॉलम: दिनांक, ओडोमीटर, मात्रा।";
+"csv.import.error.read" = "फ़ाइल नहीं पढ़ी जा सकी।";
+"csv.import.error.columns" = "आवश्यक कॉलम गायब। कम से कम दिनांक, ओडोमीटर और मात्रा आवश्यक हैं।";
+
+/* Siri Shortcut */
+"intent.logRefuel.title" = "ईंधन भरना दर्ज करें";
+"intent.logRefuel.desc" = "FullyFilled में एक नई फ्यूल एंट्री रिकॉर्ड करें।";
+"intent.logRefuel.short" = "ईंधन भरना";
+"fuel.odometer.suggest" = "अनुमानित: %@";
+
+/* Delete */
+"veh.delete.body.count" = "\"%@\" और उसका सारा डेटा स्थायी रूप से हटा दिया जाएगा — कुल %d रिकॉर्ड (ईंधन भरना, सर्विस, अनुस्मारक, यात्राएँ, खर्च)। इसे पूर्ववत नहीं किया जा सकता।";
+"undo.deleted" = "हटाया गया";
+"undo.action" = "पूर्ववत";
+
+/* Vignette */
+"rem.type.vignette" = "हाईवे टोल पास";
+
+/* Language */
+"settings.language" = "भाषा";
+"settings.lang.system" = "सिस्टम";
+
+"store.retry" = "पुनः प्रयास";
+
+/* Currency converter */
+"fuel.converter.title" = "मुद्रा कनवर्टर";
+"fuel.converter.amount" = "राशि";
+"fuel.converter.result" = "परिवर्तित";
+"fuel.converter.use" = "इकाई मूल्य के रूप में उपयोग करें";
+"fuel.converter.disclaimer" = "अनुमानित ऑफ़लाइन दर — केवल संदर्भ के लिए।";
+"fuel.converter.total" = "कुल भुगतान";
+"fuel.converter.unit.price" = "गणना की गई इकाई मूल्य";
+"fuel.converter.need.volume" = "इकाई मूल्य की गणना के लिए पहले मात्रा दर्ज करें।";
+"fuel.converter.rate.date" = "दर तिथि: %@";
+"fuel.converter.offline" = "अनुमानित ऑफ़लाइन दर।";
+"fuel.converter.source" = "स्रोत: frankfurter.app (ECB)";
+
+/* Mark reminder as done */
+"rs.done.confirm" = "\"%@\" को पूर्ण के रूप में चिह्नित करें?";
+"rs.done.confirm.action" = "हाँ, पूर्ण";
+
+/* Dual Energy hero */
+"hero.consumption" = "औसत खपत";
+"hero.status.ok" = "तैयार";
+"hero.range" = "≈ %@ रेंज";
+
+/* EV-specific */
+"dash.monthly.charging" = "इस माह · चार्जिंग";
+"fuel.new.ev" = "नया चार्जिंग सेशन";
+"fuel.edit.ev" = "चार्जिंग सेशन संपादित करें";
+
+/* Document attachment */
+"attach.title" = "दस्तावेज़";
+"attach.add" = "दस्तावेज़ जोड़ें";
+"attach.error.large" = "फ़ाइल बहुत बड़ी है (अधिकतम 10 MB)।";
+
+/* Delete reminder confirmation */
+"rem.delete.confirm" = "इस अनुस्मारक को हटाएँ?";

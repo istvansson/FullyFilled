@@ -1,0 +1,514 @@
+/* Tabs */
+"tab.overview" = "Genel bakış";
+"tab.reminders" = "Hatırlatıcılar";
+"tab.service" = "Servis";
+"tab.stats" = "İstatistikler";
+
+/* Dashboard */
+"dash.consumption.current" = "Anlık tüketim";
+"dash.consumption.unit" = "l / 100 km";
+"dash.monthly.cost" = "Bu ay · yakıt";
+"dash.avg.consumption" = "Ort. tüketim / 100 km";
+"dash.recent" = "Son yakıt alımları";
+"dash.all" = "Tümü";
+"dash.empty" = "Bu araç için henüz yakıt alımı yok.\nİlkini eklemek için + dokunun.";
+"dash.urgent.overdue" = "%d gün gecikti";
+"dash.urgent.upcoming" = "%d gün içinde · %@";
+
+/* Fuel form */
+"fuel.new" = "Yeni yakıt alımı";
+"fuel.edit" = "Yakıt alımını düzenle";
+"fuel.odometer" = "Kilometre sayacı";
+"fuel.quantity" = "Miktar";
+"fuel.unit.price" = "Birim fiyatı";
+"fuel.date" = "Tarih";
+"fuel.station" = "İstasyon (isteğe bağlı)";
+"fuel.total" = "Toplam";
+"fuel.full.tank" = "Dolu depo";
+"fuel.full.tank.sub" = "daha doğru tüketim için";
+"fuel.save" = "Yakıt alımını kaydet";
+"fuel.success" = "%@ · tüketim güncelleniyor";
+"fuel.unknown" = "Bilinmiyor";
+
+/* Reminder form */
+"rem.new" = "Yeni hatırlatıcı";
+"rem.edit" = "Hatırlatıcıyı düzenle";
+"rem.type" = "Tür";
+"rem.name" = "İsim";
+"rem.due" = "Son tarih";
+"rem.note" = "Not (isteğe bağlı)";
+"rem.days.info" = "%d gün içinde · 14 ve 3 gün önce bildirim";
+"rem.save" = "Hatırlatıcıyı kaydet";
+"rem.success" = "\"%@\" eklendi";
+"rem.type.inspection" = "Muayene";
+"rem.type.service" = "Servis";
+"rem.type.insurance" = "Sigorta";
+
+/* Service form */
+"svc.new" = "Yeni servis kaydı";
+"svc.edit" = "Servisi düzenle";
+"svc.desc" = "İş açıklaması";
+"svc.cost" = "Maliyet";
+"svc.parts" = "Parçalar / detaylar";
+"svc.shop" = "Servis";
+"svc.save" = "Servisi kaydet";
+"svc.success" = "%@ kaydedildi";
+
+/* Vehicle form */
+"veh.new" = "Yeni araç";
+"veh.edit" = "Aracı düzenle";
+"veh.name" = "İsim";
+"veh.trim" = "Donanım (isteğe bağlı)";
+"veh.fuel" = "Yakıt türü";
+"veh.plate" = "Plaka";
+"veh.km" = "Kilometre sayacı";
+"veh.tank" = "Depo hacmi (isteğe bağlı)";
+"veh.tank.hint" = "Girmek menzil ve yakıt seviyesi doğruluğunu artırır.";
+"veh.battery" = "Pil kapasitesi (isteğe bağlı)";
+"veh.battery.hint" = "Girmek menzil ve şarj seviyesi doğruluğunu artırır.";
+"veh.color" = "Renk";
+"veh.add" = "Araç ekle";
+"veh.save" = "Değişiklikleri kaydet";
+"veh.delete" = "Aracı sil";
+"veh.delete.confirm" = "Bu aracı silinsin mi?";
+"veh.delete.action" = "Tüm kayıtlarla sil";
+"veh.delete.body" = "Yakıt alımları, hatırlatıcılar ve servis kayıtları da silinecek.";
+"veh.delete.msg" = "%@ için tüm yakıt alımları, hatırlatıcılar ve servis kayıtları da silinecek.";
+"veh.success" = "%@ kaydedildi";
+
+/* Fuel kinds */
+"fk.petrol" = "Benzin";
+"fk.diesel" = "Dizel";
+"fk.electric" = "Elektrikli";
+"fk.hybrid" = "Hibrit";
+
+/* Log screen */
+"log.title" = "Yakıt alımları";
+"log.empty" = "İlkini eklemek için + dokunun.";
+
+/* Reminders screen */
+"rs.title" = "Hatırlatıcılar";
+"rs.empty" = "Muayene, servis veya sigorta – + dokunun.";
+"rs.overdue" = "%d gün geç";
+"rs.days" = "%d gün";
+"rs.notif.title" = "Bildirimler devre dışı";
+"rs.notif.body" = "Son tarihten önce bildirim almak için Ayarlar'da etkinleştirin.";
+
+/* Service screen */
+"ss.title" = "Servis günlüğü";
+"ss.total" = "Toplam servis maliyeti";
+
+/* Stats */
+"st.title" = "İstatistikler";
+"st.consumption" = "Tüketim (l/100 km)";
+"st.cost" = "Aylık maliyet (€)";
+"st.empty" = "Grafik için henüz yeterli veri yok.";
+
+/* No vehicle */
+"nv.title" = "Araç yok";
+"nv.body" = "Kayda başlamak için bir araç ekleyin.";
+"nv.button" = "Araç ekle";
+"nv.inline" = "Önce Genel Bakış sekmesinde bir araç ekleyin.";
+
+/* Vehicle switcher */
+"sw.title" = "Araçlar";
+"sw.add" = "Yeni araç ekle";
+
+/* Context menu */
+"action.edit" = "Düzenle";
+"action.delete" = "Sil";
+
+/* Shared */
+"saved" = "Kaydedildi";
+"cancel" = "İptal";
+
+/* Notifications */
+"notif.14" = "14 gün içinde – %@";
+"notif.3" = "Sadece 3 gün kaldı! Son tarih: %@";
+
+/* Settings */
+"settings.title" = "Ayarlar";
+"settings.units" = "Birimler";
+"settings.distance" = "Mesafe";
+"settings.consumption" = "Tüketim";
+"settings.volume" = "Hacim";
+"settings.currency" = "Para birimi simgesi";
+"settings.about" = "Hakkında";
+"settings.version" = "Sürüm";
+"unit.km" = "Kilometre (km)";
+"unit.mi" = "Mil (mi)";
+"unit.l100km" = "l / 100 km  (AB standardı)";
+"unit.mpgus" = "mpg US  (ABD)";
+"unit.mpguk" = "mpg UK  (İmparatorluk)";
+"unit.kml" = "km / l  (Japonya / bazı AB)";
+"unit.liter" = "Litre (l)";
+"unit.galus" = "US Galon";
+"unit.galuk" = "UK Galon";
+"st.consumption.label" = "Tüketim";
+"st.cost.label" = "Aylık maliyet";
+
+/* Receipt photo */
+"receipt.title" = "Fiş / fotoğraf";
+"receipt.add" = "Fotoğraf ekle";
+"receipt.source.title" = "Fotoğraf kaynağı";
+"receipt.camera" = "Kamera";
+"receipt.library" = "Fotoğraf kitaplığı";
+"receipt.share" = "Paylaş";
+"receipt.tap.hint" = "Görmek için dokun · yakınlaştırmak için sıkıştır";
+
+/* PDF Export */
+"export.title" = "PDF Dışa aktar";
+"export.period" = "Dönem";
+"export.weekly" = "Haftalık";
+"export.monthly" = "Aylık";
+"export.yearly" = "Yıllık";
+"export.custom" = "Özel";
+"export.custom.from" = "Başlangıç tarihi";
+"export.custom.to" = "Bitiş tarihi";
+"export.type" = "İçerik";
+"export.type.fuel" = "Yakıt alımları";
+"export.type.service" = "Servis";
+"export.type.combined" = "Her ikisi";
+"export.options" = "Seçenekler";
+"export.receipts" = "Fiş fotoğraflarını dahil et";
+"export.receipts.sub" = "PDF'ye gömülü JPEG resimler";
+"export.generate" = "PDF oluştur";
+"export.generating" = "Oluşturuluyor…";
+"export.share" = "Paylaş / Kaydet";
+"export.regenerate" = "Yeniden oluştur";
+"export.empty" = "Seçilen dönem için veri yok.";
+"export.error" = "PDF oluşturma başarısız oldu. Lütfen tekrar deneyin.";
+"export.total" = "Toplam";
+"export.sum.count" = "Yakıt alımları";
+"export.sum.volume" = "Toplam hacim";
+"export.sum.cost" = "Toplam maliyet";
+"export.sum.avg" = "Ort. tüketim";
+"export.sum.svc.count" = "Servis kayıtları";
+"export.sum.svc.cost" = "Toplam servis maliyeti";
+"export.pdf.generated" = "Oluşturuldu: %@";
+"export.language" = "Dil";
+"export.preview" = "Önizleme";
+
+/* Service – workshop contact */
+"svc.phone" = "Telefon numarası";
+"svc.address" = "Adres";
+"svc.call" = "Ara";
+"svc.map" = "Harita";
+"svc.detail.title" = "Servis detayları";
+
+/* Odometer-based reminders */
+"rem.type.oil" = "Yağ değişimi";
+"rem.type.tire" = "Lastik değişimi";
+"rem.type.airfilter" = "Hava filtresi";
+"rem.type.brakes" = "Fren balatası";
+"rem.type.timing" = "Triger kayışı";
+"rem.trigger" = "Hatırlatıcı tetikleyici";
+"rem.trigger.date" = "Tarih";
+"rem.trigger.km" = "Kilometre sayacı";
+"rem.trigger.both" = "Her ikisi";
+"rem.km.last" = "Son servis";
+"rem.km.interval" = "Her tekrar et";
+"rem.km.warning" = "Önceden uyar";
+"rem.km.preview" = "Sonraki tarih %d · kalan %d %@";
+"rs.km.remaining" = "%d km içinde";
+"rs.km.overdue" = "%d km geç";
+"dash.urgent.km.overdue" = "%d km geç";
+"dash.urgent.km.upcoming" = "%d km içinde";
+"notif.km.warning" = "%d km kaldı – yakında servis!";
+"notif.km.overdue" = "Servis aralığını %d km geçti";
+
+/* Widget */
+"widget.desc" = "Tüketim, aylık maliyet ve hatırlatıcılar.";
+"widget.updated" = "Güncellendi";
+"widget.allclear" = "Her şey yolunda";
+
+/* Trip Cost Calculator */
+"trip.title" = "Seyahat Maliyet Hesaplayıcısı";
+"trip.section.route" = "Rota";
+"trip.section.fuel" = "Yakıt";
+"trip.section.extras" = "Ek maliyetler";
+"trip.distance" = "Mesafe";
+"trip.consumption" = "Tüketim";
+"trip.fuel.price" = "Yakıt fiyatı";
+"trip.use.avg" = "Ortalama tüketim kullan";
+"trip.toll" = "Otoyol / geçiş";
+"trip.parking" = "Park";
+"trip.other" = "Diğer";
+"trip.hint" = "Sonucu görmek için mesafe girin.";
+"trip.result.title" = "Rota";
+"trip.result.total" = "Toplam maliyet";
+"trip.result.fuel.detail" = "%@ × %@";
+"trip.result.per.km" = "km başına maliyet";
+"trip.reset" = "Sıfırla";
+
+/* Business Mileage Log */
+"mileage.title" = "Kilometre günlüğü";
+"mileage.new" = "Yeni iş seyahati";
+"mileage.edit" = "Seyahati düzenle";
+"mileage.add" = "Seyahat ekle";
+"mileage.save" = "Seyahati kaydet";
+"mileage.update" = "Değişiklikleri kaydet";
+"mileage.saved" = "Kaydedildi · %@";
+"mileage.purpose" = "Amaç";
+"mileage.from" = "Nereden";
+"mileage.to" = "Nereye";
+"mileage.from.hint" = "ör. Ofis, İstanbul";
+"mileage.to.hint" = "ör. Müşteri, Ankara";
+"mileage.distance" = "Mesafe (tek yön)";
+"mileage.return" = "Gidiş-dönüş";
+"mileage.return.label" = "Gidiş-dönüş";
+"mileage.rate" = "km başına ücret";
+"mileage.total.km" = "Toplam km";
+"mileage.total.amount" = "Düşülebilir";
+"mileage.this.month" = "Bu ay";
+"mileage.preview.km" = "Faturalandırılabilir km";
+"mileage.preview.amount" = "Tutar";
+"mileage.billable" = "Faturalandırılabilir";
+"mileage.amount" = "Tutar";
+"mileage.route" = "Rota";
+"mileage.rate.label" = "km başına ücret";
+"mileage.empty.title" = "Kayıtlı seyahat yok";
+"mileage.empty.body" = "Vergi indirimi hesaplamak için iş seyahatlerinizi kaydedin.";
+"mileage.export.title" = "Kilometre günlüğü dışa aktarımı";
+"mileage.export.count" = "Seçilen dönemde %d seyahat";
+"mileage.export.count.label" = "Seyahatler";
+"mileage.preset.client" = "Müşteri ziyareti";
+"mileage.preset.office" = "Ofis";
+"mileage.preset.meeting" = "Toplantı";
+"mileage.preset.training" = "Eğitim";
+"mileage.preset.delivery" = "Teslimat";
+"settings.mileage" = "Kilometre";
+"settings.mileage.rate" = "km başına ücret";
+"settings.mileage.presets" = "Ülkeye göre";
+"settings.mileage.custom" = "Özel ücret";
+"settings.mileage.custom.header" = "Manuel girin";
+
+/* Expense log */
+"exp.title" = "Giderler";
+"exp.new" = "Yeni gider";
+"exp.edit" = "Gideri düzenle";
+"exp.add" = "Gider ekle";
+"exp.save" = "Gideri kaydet";
+"exp.update" = "Değişiklikleri kaydet";
+"exp.saved" = "Kaydedildi · %@";
+"exp.category" = "Kategori";
+"exp.title.label" = "Başlık";
+"exp.amount" = "Tutar";
+"exp.empty.title" = "Kayıtlı gider yok";
+"exp.empty.body" = "Park, sigorta, otoyol etiketleri – tüm araç maliyetleri tek yerde.";
+"exp.filter.all" = "Tümü";
+"exp.filter.empty" = "Bu kategoride gider yok.";
+"exp.sum.year" = "Bu yıl";
+"exp.sum.month" = "Bu ay";
+"exp.export.title" = "Giderleri dışa aktar";
+"exp.export.count" = "Seçilen dönemde %d gider";
+"exp.cat.parking" = "Park";
+"exp.cat.insurance" = "Sigorta";
+"exp.cat.vignette" = "Vinyet";
+"exp.cat.carwash" = "Oto yıkama";
+"exp.cat.tire" = "Lastikler";
+"exp.cat.tax" = "Vergi / harç";
+"exp.cat.repair" = "Onarım";
+"exp.cat.other" = "Diğer";
+
+/* CO₂ */
+"dash.monthly.co2" = "Aylık CO₂";
+"st.co2.avg" = "Ort. CO₂/km";
+"st.co2.above" = "AB ort. üzerinde %d g/km";
+"st.co2.below" = "AB ort. altında %d g/km";
+"st.co2.total.year" = "Bu yıl toplam CO₂";
+"st.co2.monthly" = "Aylık CO₂ emisyonu (kg)";
+
+/* Stats breakdown */
+"st.gran" = "Dağılım";
+"st.gran.weekly" = "Haftalık";
+"st.gran.monthly" = "Aylık";
+"st.gran.yearly" = "Yıllık";
+
+/* Seasonal tire reminder */
+"settings.tire" = "Lastik değişimi";
+"settings.tire.title" = "Mevsimsel hatırlatıcı";
+"settings.tire.dates" = "Bildirim tarihleri";
+"settings.tire.winter" = "Kış lastiği geçişi";
+"settings.tire.summer" = "Yaz lastiği geçişi";
+"settings.tire.footer" = "Yılda bir kez 09:00'da bildirim gönderir.";
+"notif.tire.winter.title" = "🔵 Kış lastiğine geçiş zamanı";
+"notif.tire.winter.body" = "Kış lastiği sezonu başladı – kaçırmayın!";
+"notif.tire.summer.title" = "🌞 Yaz lastiğine dönüş zamanı";
+"notif.tire.summer.body" = "Yaz sezonu yaklaşıyor – lastiklerinizi değiştirin!";
+
+/* Refuel prediction */
+"dash.range.title" = "Tah. menzil";
+"dash.range.days" = "Yakıt alma süresi";
+"dash.range.days.val" = "%d gün";
+"dash.range.today" = "Bugün";
+"dash.range.level" = "Tah. depo seviyesi";
+"dash.range.low" = "Yakında yakıt alın!";
+"notif.refuel.title" = "⛽ Yakında yakıt alma zamanı";
+"notif.refuel.body" = "Tah. menzil: ~%d km – %@ neredeyse bitiyor olabilir.";
+
+/* Sale package */
+"sale.title" = "Satış paketi";
+"sale.context" = "Satış paketi";
+"sale.optional" = "(isteğe bağlı)";
+"sale.seller.section" = "Satıcı bilgileri";
+"sale.seller.name" = "İsim";
+"sale.seller.phone" = "Telefon";
+"sale.seller.email" = "E-posta";
+"sale.generate" = "PDF oluştur";
+"sale.share" = "Paylaş / Gönder";
+"sale.preview.section" = "Belge içeriği";
+"sale.preview.refuels" = "Yakıt alımları";
+"sale.preview.service" = "Servis günlüğü";
+"sale.preview.records" = "kayıt";
+"sale.preview.fuel.cost" = "Toplam yakıt maliyeti";
+"sale.preview.svc.cost" = "Toplam servis maliyeti";
+"sale.preview.expenses" = "Diğer giderler";
+"sale.preview.grand.total" = "Genel toplam";
+"sale.sum.refuels" = "Toplam yakıt alımı";
+"sale.sum.fuel.cost" = "Yakıt maliyeti";
+"sale.last.12" = "son 12";
+"sale.more.entries" = "+ %d kayıt daha";
+
+/* StoreKit / Paywall */
+"store.title" = "FullyFilled Pro";
+"store.subtitle" = "Tek seferlik satın alma · Sonsuza dek sizin · Reklamsız";
+"store.buy" = "FullyFilled Pro Edin";
+"store.onetime" = "tek seferlik · ömür boyu erişim";
+"store.restore" = "Satın almayı geri yükle";
+"store.locked" = "Satın alma gerekli";
+"store.unavailable" = "Ürün şu anda mevcut değil.";
+"store.legal" = "Satın alma Apple ID'nize bağlıdır. Önceki satın almayı geri almak için Satın Almayı Geri Yükle'ye dokunun.";
+"store.error.unverified" = "Satın alma doğrulaması başarısız oldu. Lütfen tekrar deneyin.";
+"store.feature.fuel" = "Sınırsız yakıt takibi";
+"store.feature.service" = "Servis navigasyonlu servis günlüğü";
+"store.feature.reminders" = "Kilometre tabanlı hatırlatıcılar";
+"store.feature.export" = "PDF dışa aktarım (yakıt, servis, giderler)";
+"store.feature.mileage" = "İş kilometre günlüğü";
+"store.feature.expenses" = "Diğer giderler (8 kategori)";
+"store.feature.icloud" = "Tüm cihazlarda iCloud senkronizasyonu";
+"store.feature.widget" = "Ana ekran widget'ı";
+
+/* Monetization */
+"tier.free" = "Ücretsiz";
+"tier.pro" = "Pro";
+"tier.business" = "Business";
+"tier.peryear" = "/ yıl";
+"tier.free.price" = "Ücretsiz";
+"tier.free.tag" = "Temeller, sonsuza dek";
+"tier.free.f1" = "Sınırsız araç ve yakıt alımı";
+"tier.free.f2" = "Tarih tabanlı hatırlatıcılar";
+"tier.free.f3" = "İstatistikler ve CO₂";
+"tier.pro.tag" = "Ciddi sürücüler için";
+"tier.business.tag" = "Şirket arabaları ve vergiler için";
+"tier.business.inc" = "Pro'daki her şey";
+"tier.unlock" = "Kilidi aç";
+"tier.subscribe" = "Abone ol";
+"tier.owned" = "Aktif";
+"tier.current.free" = "Mevcut plan";
+"settings.plan.upgrade" = "Planları görmek için dokun";
+"settings.plan.active" = "Aktif abonelik · teşekkürler!";
+"feat.service" = "Servis günlüğü";
+"feat.kmrem" = "Kilometre tabanlı hatırlatıcılar";
+"feat.trip" = "Seyahat maliyet hesaplayıcısı";
+"feat.tire" = "Mevsimsel lastik hatırlatıcısı";
+"feat.mileage" = "İş kilometre günlüğü";
+"feat.expenses" = "Diğer giderler";
+"feat.pdf" = "PDF dışa aktarım (tümü)";
+"nudge.pro" = "Bu bir Pro özelliği. Tek seferlik bir satın alma ile kilidini açın — sonsuza dek sizin.";
+"nudge.business" = "Bu bir Business özelliği. Yıllık plan tüm iş ve vergi araçlarının kilidini açar.";
+"nudge.buy.pro" = "Pro kilidini aç – %@";
+"nudge.buy.business" = "Business – %@ / yıl";
+"nudge.seeall" = "Tüm planları gör";
+
+/* Subscription disclosure */
+"sub.terms.title" = "%@ – %@ / yıl, otomatik yenilenir";
+"sub.terms.renewal" = "Aboneliğiniz, önceden iptal edilmediği takdirde dönem sonundan 24 saat önce otomatik olarak yenilenir. Hesabınız dönem sonundan 24 saat önce yenileme için ücretlendirilir. Aboneliğinizi satın alma sonrasında App Store hesap ayarlarınızda yönetebilir ve iptal edebilirsiniz.";
+"sub.terms.link" = "Kullanım Koşulları";
+"sub.privacy.link" = "Gizlilik Politikası";
+
+/* Cost of ownership */
+"st.tco.title" = "Sahip olma maliyeti";
+"st.tco.perkm" = "Mesafe başına maliyet";
+"st.tco.total" = "Toplam";
+"st.tco.permonth" = "Aylık ort.";
+"st.tco.fuel" = "Yakıt";
+"st.tco.service" = "Servis";
+"st.tco.other" = "Diğer";
+
+/* CSV */
+"done" = "Tamam";
+"feat.csv" = "CSV dışa aktarım";
+"csv.menu.pdf" = "PDF olarak dışa aktar";
+"csv.menu.export" = "CSV olarak dışa aktar";
+"csv.menu.import" = "CSV'den içe aktar";
+"csv.export.title" = "CSV dışa aktar";
+"csv.export.desc" = "Tam yakıt günlüğünüzü bir CSV dosyası olarak indirin – bir hesap tablosunda açın veya başka bir uygulamaya aktarın.";
+"csv.export.rows" = "%d yakıt alımı";
+"csv.import.title" = "CSV içe aktar";
+"csv.import.desc" = "Bir CSV dosyası seçin (örn. başka bir uygulamadan dışa aktarım). Tarih, kilometre ve hacim sütunları gereklidir.";
+"csv.import.into" = "İçeri: %@";
+"csv.import.choose" = "Dosya seç";
+"csv.import.parsed" = "%d satır okundu";
+"csv.import.skipped" = "%d satır atlandı (eksik)";
+"csv.import.range" = "Aralık: %@ – %@";
+"csv.import.confirm" = "%d kayıt içe aktar";
+"csv.import.done" = "%d kayıt içe aktarıldı";
+"csv.import.empty" = "Geçerli satır bulunamadı. Beklenen sütunlar: tarih, kilometre, hacim.";
+"csv.import.error.read" = "Dosya okunamadı.";
+"csv.import.error.columns" = "Gerekli sütun eksik. En azından tarih, kilometre ve hacim gereklidir.";
+
+/* Siri Shortcut */
+"intent.logRefuel.title" = "Yakıt alımı kaydet";
+"intent.logRefuel.desc" = "FullyFilled'de yeni bir yakıt alımı kaydet.";
+"intent.logRefuel.short" = "Yakıt alımı";
+"fuel.odometer.suggest" = "Tahmini: %@";
+
+/* Delete */
+"veh.delete.body.count" = "\"%@\" ve tüm verileri kalıcı olarak silinecek — toplam %d kayıt (yakıt alımları, servisler, hatırlatıcılar, seyahatler, giderler). Bu geri alınamaz.";
+"undo.deleted" = "Silindi";
+"undo.action" = "Geri al";
+
+/* Vignette */
+"rem.type.vignette" = "Otoyol vinyeti";
+
+/* Language */
+"settings.language" = "Dil";
+"settings.lang.system" = "Sistem";
+
+"store.retry" = "Tekrar dene";
+
+/* Currency converter */
+"fuel.converter.title" = "Para birimi dönüştürücü";
+"fuel.converter.amount" = "Tutar";
+"fuel.converter.result" = "Dönüştürüldü";
+"fuel.converter.use" = "Birim fiyatı olarak kullan";
+"fuel.converter.disclaimer" = "Yaklaşık çevrimdışı kur — yalnızca referans için.";
+"fuel.converter.total" = "Ödenen toplam";
+"fuel.converter.unit.price" = "Hesaplanan birim fiyatı";
+"fuel.converter.need.volume" = "Birim fiyatını hesaplamak için önce miktarı girin.";
+"fuel.converter.rate.date" = "Kur tarihi: %@";
+"fuel.converter.offline" = "Yaklaşık çevrimdışı kur.";
+"fuel.converter.source" = "Kaynak: frankfurter.app (ECB)";
+
+/* Mark reminder as done */
+"rs.done.confirm" = "\"%@\" tamamlandı olarak işaretlensin mi?";
+"rs.done.confirm.action" = "Evet, tamamlandı";
+
+/* Dual Energy hero */
+"hero.consumption" = "Ortalama tüketim";
+"hero.status.ok" = "Hazır";
+"hero.range" = "≈ %@ menzil";
+
+/* EV-specific */
+"dash.monthly.charging" = "Bu ay · şarj";
+"fuel.new.ev" = "Yeni şarj";
+"fuel.edit.ev" = "Şarjı düzenle";
+
+/* Document attachment */
+"attach.title" = "Belge";
+"attach.add" = "Belge ekle";
+"attach.error.large" = "Dosya çok büyük (maks. 10 MB).";
+
+/* Delete reminder confirmation */
+"rem.delete.confirm" = "Bu hatırlatıcı silinsin mi?";

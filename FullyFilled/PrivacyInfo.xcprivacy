@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- ─────────────────────────────────────────────────────────────
+       NSPrivacyTracking
+       Az app NEM követ felhasználókat reklámcélra.
+       ───────────────────────────────────────────────────────────── -->
+  <key>NSPrivacyTracking</key>
+  <false/>
+
+  <!-- ─────────────────────────────────────────────────────────────
+       NSPrivacyTrackingDomains
+       Nincs tracking domain – az app offline-first.
+       ───────────────────────────────────────────────────────────── -->
+  <key>NSPrivacyTrackingDomains</key>
+  <array/>
+
+  <!-- ─────────────────────────────────────────────────────────────
+       NSPrivacyCollectedDataTypes
+       Adattípusok, amiket az app gyűjt / tárol.
+       ───────────────────────────────────────────────────────────── -->
+  <key>NSPrivacyCollectedDataTypes</key>
+  <array>
+    <!--
+      ÜRES, szándékosan. Az app nem "gyűjt" adatot az Apple definíciója szerint:
+      minden adat a felhasználó privát CloudKit-adatbázisában (iCloud) van, amihez
+      a fejlesztő NEM fér hozzá. Az Apple iránymutatása szerint a privát CloudKit
+      DB-ben tárolt, a fejlesztő számára hozzáférhetetlen adatot nem kell jelenteni.
+      Nincs analitika, nincs reklám, nincs harmadik fél SDK, nincs hálózati adatküldés.
+
+      → Az App Store Connect adatvédelmi címkéknél is "Data Not Collected" választandó.
+
+      FONTOS: ha BEKAPCSOLOD a Sentry-t (CrashReporter.swift), akkor az crash- és
+      teljesítményadatot gyűjt — ekkor ezt a tömböt és az ASC-címkéket frissíteni kell
+      (lásd a SETUP.md adatvédelmi szakaszát).
+    -->
+  </array>
+
+  <!-- ─────────────────────────────────────────────────────────────
+       NSPrivacyAccessedAPITypes
+       Rendszer API-k, amiket az app használ (Apple kötelező lista).
+       ───────────────────────────────────────────────────────────── -->
+  <key>NSPrivacyAccessedAPITypes</key>
+  <array>
+
+    <!-- UserDefaults – beállítások, mértékegységek, seed flag tárolása -->
+    <dict>
+      <key>NSPrivacyAccessedAPIType</key>
+      <string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+      <key>NSPrivacyAccessedAPITypeReasons</key>
+      <array>
+        <!-- CA92.1: App settings and user preferences -->
+        <string>CA92.1</string>
+      </array>
+    </dict>
+
+    <!-- File timestamp – SwiftData lokális fájlok módosítási ideje -->
+    <dict>
+      <key>NSPrivacyAccessedAPIType</key>
+      <string>NSPrivacyAccessedAPICategoryFileTimestamp</string>
+      <key>NSPrivacyAccessedAPITypeReasons</key>
+      <array>
+        <!-- DDA9.1: Display to user, not sent off device -->
+        <string>DDA9.1</string>
+      </array>
+    </dict>
+
+    <!-- Disk space – SwiftData és képtárolás előtti méret-ellenőrzés -->
+    <dict>
+      <key>NSPrivacyAccessedAPIType</key>
+      <string>NSPrivacyAccessedAPICategoryDiskSpace</string>
+      <key>NSPrivacyAccessedAPITypeReasons</key>
+      <array>
+        <!-- E174.1: Check if enough disk space to write/read files -->
+        <string>E174.1</string>
+      </array>
+    </dict>
+
+  </array>
+
+</dict>
+</plist>

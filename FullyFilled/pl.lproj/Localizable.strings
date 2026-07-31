@@ -1,0 +1,514 @@
+/* Tabs */
+"tab.overview" = "Przegląd";
+"tab.reminders" = "Przypomnienia";
+"tab.service" = "Serwis";
+"tab.stats" = "Statystyki";
+
+/* Dashboard */
+"dash.consumption.current" = "Aktualne spalanie";
+"dash.consumption.unit" = "l / 100 km";
+"dash.monthly.cost" = "Ten miesiąc · paliwo";
+"dash.avg.consumption" = "Śr. spalanie / 100 km";
+"dash.recent" = "Ostatnie tankowania";
+"dash.all" = "Wszystkie";
+"dash.empty" = "Brak tankowań dla tego pojazdu.\nDotknij +, aby dodać pierwsze.";
+"dash.urgent.overdue" = "Przeterminowane o %d dni";
+"dash.urgent.upcoming" = "Za %d dni · %@";
+
+/* Fuel form */
+"fuel.new" = "Nowe tankowanie";
+"fuel.edit" = "Edytuj tankowanie";
+"fuel.odometer" = "Licznik";
+"fuel.quantity" = "Ilość";
+"fuel.unit.price" = "Cena jednostkowa";
+"fuel.date" = "Data";
+"fuel.station" = "Stacja (opcjonalnie)";
+"fuel.total" = "Suma";
+"fuel.full.tank" = "Pełny bak";
+"fuel.full.tank.sub" = "dla dokładniejszego spalania";
+"fuel.save" = "Zapisz tankowanie";
+"fuel.success" = "%@ · aktualizacja spalania";
+"fuel.unknown" = "Nieznane";
+
+/* Reminder form */
+"rem.new" = "Nowe przypomnienie";
+"rem.edit" = "Edytuj przypomnienie";
+"rem.type" = "Typ";
+"rem.name" = "Nazwa";
+"rem.due" = "Termin";
+"rem.note" = "Notatka (opcjonalnie)";
+"rem.days.info" = "Za %d dni · powiadomienie 14 i 3 dni wcześniej";
+"rem.save" = "Zapisz przypomnienie";
+"rem.success" = "\"%@\" dodane";
+"rem.type.inspection" = "Przegląd";
+"rem.type.service" = "Serwis";
+"rem.type.insurance" = "Ubezpieczenie";
+
+/* Service form */
+"svc.new" = "Nowy wpis serwisowy";
+"svc.edit" = "Edytuj serwis";
+"svc.desc" = "Opis pracy";
+"svc.cost" = "Koszt";
+"svc.parts" = "Części / szczegóły";
+"svc.shop" = "Warsztat";
+"svc.save" = "Zapisz serwis";
+"svc.success" = "%@ zapisano";
+
+/* Vehicle form */
+"veh.new" = "Nowy pojazd";
+"veh.edit" = "Edytuj pojazd";
+"veh.name" = "Nazwa";
+"veh.trim" = "Wersja (opcjonalnie)";
+"veh.fuel" = "Rodzaj paliwa";
+"veh.plate" = "Tablica rejestracyjna";
+"veh.km" = "Licznik";
+"veh.tank" = "Pojemność baku (opcjonalnie)";
+"veh.tank.hint" = "Podanie poprawia zasięg i dokładność poziomu paliwa.";
+"veh.battery" = "Pojemność baterii (opcjonalnie)";
+"veh.battery.hint" = "Podanie poprawia zasięg i dokładność poziomu naładowania.";
+"veh.color" = "Kolor";
+"veh.add" = "Dodaj pojazd";
+"veh.save" = "Zapisz zmiany";
+"veh.delete" = "Usuń pojazd";
+"veh.delete.confirm" = "Usunąć ten pojazd?";
+"veh.delete.action" = "Usuń ze wszystkimi wpisami";
+"veh.delete.body" = "Tankowania, przypomnienia i serwisy również zostaną usunięte.";
+"veh.delete.msg" = "Wszystkie tankowania, przypomnienia i serwisy %@ również zostaną usunięte.";
+"veh.success" = "%@ zapisano";
+
+/* Fuel kinds */
+"fk.petrol" = "Benzyna";
+"fk.diesel" = "Diesel";
+"fk.electric" = "Elektryczny";
+"fk.hybrid" = "Hybrydowy";
+
+/* Log screen */
+"log.title" = "Tankowania";
+"log.empty" = "Dotknij +, aby dodać pierwsze.";
+
+/* Reminders screen */
+"rs.title" = "Przypomnienia";
+"rs.empty" = "Przegląd, serwis lub ubezpieczenie – dotknij +.";
+"rs.overdue" = "%d dni po terminie";
+"rs.days" = "%d dni";
+"rs.notif.title" = "Powiadomienia wyłączone";
+"rs.notif.body" = "Włącz w Ustawieniach, aby otrzymywać powiadomienia przed terminami.";
+
+/* Service screen */
+"ss.title" = "Dziennik serwisu";
+"ss.total" = "Suma kosztów serwisu";
+
+/* Stats */
+"st.title" = "Statystyki";
+"st.consumption" = "Spalanie (l/100 km)";
+"st.cost" = "Miesięczne koszty (€)";
+"st.empty" = "Za mało danych do wykresu.";
+
+/* No vehicle */
+"nv.title" = "Brak pojazdu";
+"nv.body" = "Dodaj pojazd, aby rozpocząć rejestrację.";
+"nv.button" = "Dodaj pojazd";
+"nv.inline" = "Najpierw dodaj pojazd na karcie Przegląd.";
+
+/* Vehicle switcher */
+"sw.title" = "Pojazdy";
+"sw.add" = "Dodaj nowy pojazd";
+
+/* Context menu */
+"action.edit" = "Edytuj";
+"action.delete" = "Usuń";
+
+/* Shared */
+"saved" = "Zapisano";
+"cancel" = "Anuluj";
+
+/* Notifications */
+"notif.14" = "Za 14 dni – %@";
+"notif.3" = "Tylko 3 dni pozostało! Termin: %@";
+
+/* Settings */
+"settings.title" = "Ustawienia";
+"settings.units" = "Jednostki";
+"settings.distance" = "Odległość";
+"settings.consumption" = "Spalanie";
+"settings.volume" = "Objętość";
+"settings.currency" = "Symbol waluty";
+"settings.about" = "O aplikacji";
+"settings.version" = "Wersja";
+"unit.km" = "Kilometr (km)";
+"unit.mi" = "Mila (mi)";
+"unit.l100km" = "l / 100 km  (standard UE)";
+"unit.mpgus" = "mpg US  (USA)";
+"unit.mpguk" = "mpg UK  (Imperial)";
+"unit.kml" = "km / l  (Japonia / część UE)";
+"unit.liter" = "Litr (l)";
+"unit.galus" = "Galon US";
+"unit.galuk" = "Galon UK";
+"st.consumption.label" = "Spalanie";
+"st.cost.label" = "Miesięczne koszty";
+
+/* Receipt photo */
+"receipt.title" = "Paragon / zdjęcie";
+"receipt.add" = "Dodaj zdjęcie";
+"receipt.source.title" = "Źródło zdjęcia";
+"receipt.camera" = "Aparat";
+"receipt.library" = "Biblioteka zdjęć";
+"receipt.share" = "Udostępnij";
+"receipt.tap.hint" = "Dotknij, aby zobaczyć · uszczypnij, aby powiększyć";
+
+/* PDF Export */
+"export.title" = "Eksport PDF";
+"export.period" = "Okres";
+"export.weekly" = "Tygodniowy";
+"export.monthly" = "Miesięczny";
+"export.yearly" = "Roczny";
+"export.custom" = "Niestandardowy";
+"export.custom.from" = "Data początkowa";
+"export.custom.to" = "Data końcowa";
+"export.type" = "Zawartość";
+"export.type.fuel" = "Tankowania";
+"export.type.service" = "Serwis";
+"export.type.combined" = "Oba";
+"export.options" = "Opcje";
+"export.receipts" = "Dołącz zdjęcia paragonów";
+"export.receipts.sub" = "Obrazy JPEG osadzone w PDF";
+"export.generate" = "Utwórz PDF";
+"export.generating" = "Tworzenie…";
+"export.share" = "Udostępnij / Zapisz";
+"export.regenerate" = "Regeneruj";
+"export.empty" = "Brak danych dla wybranego okresu.";
+"export.error" = "Generowanie PDF nie powiodło się. Spróbuj ponownie.";
+"export.total" = "Suma";
+"export.sum.count" = "Tankowania";
+"export.sum.volume" = "Łączna objętość";
+"export.sum.cost" = "Łączny koszt";
+"export.sum.avg" = "Śr. spalanie";
+"export.sum.svc.count" = "Wpisy serwisowe";
+"export.sum.svc.cost" = "Łączny koszt serwisu";
+"export.pdf.generated" = "Wygenerowano: %@";
+"export.language" = "Język";
+"export.preview" = "Podgląd";
+
+/* Service – workshop contact */
+"svc.phone" = "Numer telefonu";
+"svc.address" = "Adres";
+"svc.call" = "Zadzwoń";
+"svc.map" = "Mapa";
+"svc.detail.title" = "Szczegóły serwisu";
+
+/* Odometer-based reminders */
+"rem.type.oil" = "Wymiana oleju";
+"rem.type.tire" = "Wymiana opon";
+"rem.type.airfilter" = "Filtr powietrza";
+"rem.type.brakes" = "Klocki hamulcowe";
+"rem.type.timing" = "Pasek rozrządu";
+"rem.trigger" = "Wyzwalacz przypomnienia";
+"rem.trigger.date" = "Data";
+"rem.trigger.km" = "Licznik";
+"rem.trigger.both" = "Oba";
+"rem.km.last" = "Ostatni serwis przy";
+"rem.km.interval" = "Powtarzaj co";
+"rem.km.warning" = "Ostrzegaj przed";
+"rem.km.preview" = "Następny termin %d · pozostało %d %@";
+"rs.km.remaining" = "Za %d km";
+"rs.km.overdue" = "%d km po terminie";
+"dash.urgent.km.overdue" = "%d km po terminie";
+"dash.urgent.km.upcoming" = "Za mniej niż %d km";
+"notif.km.warning" = "Zostało %d km – serwis wkrótce!";
+"notif.km.overdue" = "%d km po terminie serwisu";
+
+/* Widget */
+"widget.desc" = "Spalanie, koszt miesięczny i przypomnienia.";
+"widget.updated" = "Zaktualizowano";
+"widget.allclear" = "Wszystko w porządku";
+
+/* Trip Cost Calculator */
+"trip.title" = "Kalkulator kosztów podróży";
+"trip.section.route" = "Trasa";
+"trip.section.fuel" = "Paliwo";
+"trip.section.extras" = "Dodatkowe koszty";
+"trip.distance" = "Odległość";
+"trip.consumption" = "Spalanie";
+"trip.fuel.price" = "Cena paliwa";
+"trip.use.avg" = "Użyj średniego spalania";
+"trip.toll" = "Autostrada / opłaty";
+"trip.parking" = "Parking";
+"trip.other" = "Inne";
+"trip.hint" = "Wprowadź odległość, aby zobaczyć wynik.";
+"trip.result.title" = "Trasa";
+"trip.result.total" = "Całkowity koszt";
+"trip.result.fuel.detail" = "%@ × %@";
+"trip.result.per.km" = "Koszt na km";
+"trip.reset" = "Wyzeruj";
+
+/* Business Mileage Log */
+"mileage.title" = "Dziennik przebiegu";
+"mileage.new" = "Nowa podróż służbowa";
+"mileage.edit" = "Edytuj podróż";
+"mileage.add" = "Dodaj podróż";
+"mileage.save" = "Zapisz podróż";
+"mileage.update" = "Zapisz zmiany";
+"mileage.saved" = "Zapisano · %@";
+"mileage.purpose" = "Cel";
+"mileage.from" = "Skąd";
+"mileage.to" = "Dokąd";
+"mileage.from.hint" = "np. Biuro, Warszawa";
+"mileage.to.hint" = "np. Klient, Kraków";
+"mileage.distance" = "Odległość (w jedną stronę)";
+"mileage.return" = "Powrót";
+"mileage.return.label" = "Powrót";
+"mileage.rate" = "Stawka km";
+"mileage.total.km" = "Łączne km";
+"mileage.total.amount" = "Do odliczenia";
+"mileage.this.month" = "Ten miesiąc";
+"mileage.preview.km" = "Rozliczalne km";
+"mileage.preview.amount" = "Kwota";
+"mileage.billable" = "Rozliczalne";
+"mileage.amount" = "Kwota";
+"mileage.route" = "Trasa";
+"mileage.rate.label" = "Stawka km";
+"mileage.empty.title" = "Brak zarejestrowanych podróży";
+"mileage.empty.body" = "Rejestruj podróże służbowe, aby obliczyć odliczenia podatkowe.";
+"mileage.export.title" = "Eksport dziennika przebiegu";
+"mileage.export.count" = "%d podróży w wybranym okresie";
+"mileage.export.count.label" = "Podróże";
+"mileage.preset.client" = "Wizyta u klienta";
+"mileage.preset.office" = "Biuro";
+"mileage.preset.meeting" = "Spotkanie";
+"mileage.preset.training" = "Szkolenie";
+"mileage.preset.delivery" = "Dostawa";
+"settings.mileage" = "Przebieg";
+"settings.mileage.rate" = "Stawka km";
+"settings.mileage.presets" = "Według kraju";
+"settings.mileage.custom" = "Własna stawka";
+"settings.mileage.custom.header" = "Wprowadź ręcznie";
+
+/* Expense log */
+"exp.title" = "Wydatki";
+"exp.new" = "Nowy wydatek";
+"exp.edit" = "Edytuj wydatek";
+"exp.add" = "Dodaj wydatek";
+"exp.save" = "Zapisz wydatek";
+"exp.update" = "Zapisz zmiany";
+"exp.saved" = "Zapisano · %@";
+"exp.category" = "Kategoria";
+"exp.title.label" = "Tytuł";
+"exp.amount" = "Kwota";
+"exp.empty.title" = "Brak zarejestrowanych wydatków";
+"exp.empty.body" = "Parking, ubezpieczenie, winiety – wszystkie koszty pojazdu w jednym miejscu.";
+"exp.filter.all" = "Wszystkie";
+"exp.filter.empty" = "Brak wydatków w tej kategorii.";
+"exp.sum.year" = "Ten rok";
+"exp.sum.month" = "Ten miesiąc";
+"exp.export.title" = "Eksport wydatków";
+"exp.export.count" = "%d wydatków w wybranym okresie";
+"exp.cat.parking" = "Parking";
+"exp.cat.insurance" = "Ubezpieczenie";
+"exp.cat.vignette" = "Winieta";
+"exp.cat.carwash" = "Myjnia";
+"exp.cat.tire" = "Opony";
+"exp.cat.tax" = "Podatek / opłata";
+"exp.cat.repair" = "Naprawa";
+"exp.cat.other" = "Inne";
+
+/* CO₂ emissions */
+"dash.monthly.co2" = "Miesięczne CO₂";
+"st.co2.avg" = "Śr. CO₂/km";
+"st.co2.above" = "%d g/km powyżej śr. UE";
+"st.co2.below" = "%d g/km poniżej śr. UE";
+"st.co2.total.year" = "Łączne CO₂ w tym roku";
+"st.co2.monthly" = "Miesięczna emisja CO₂ (kg)";
+
+/* Stats breakdown */
+"st.gran" = "Podział";
+"st.gran.weekly" = "Tydzień";
+"st.gran.monthly" = "Miesiąc";
+"st.gran.yearly" = "Rok";
+
+/* Seasonal tire reminder */
+"settings.tire" = "Wymiana opon";
+"settings.tire.title" = "Sezonowe przypomnienie";
+"settings.tire.dates" = "Daty powiadomień";
+"settings.tire.winter" = "Zmiana na opony zimowe";
+"settings.tire.summer" = "Zmiana na opony letnie";
+"settings.tire.footer" = "Wysyła powiadomienie raz w roku o 9:00.";
+"notif.tire.winter.title" = "🔵 Czas zmienić na opony zimowe";
+"notif.tire.winter.body" = "Sezon opon zimowych się zaczął – nie przegap!";
+"notif.tire.summer.title" = "🌞 Czas wrócić do opon letnich";
+"notif.tire.summer.body" = "Sezon letni się zbliża – wymień opony!";
+
+/* Refuel prediction */
+"dash.range.title" = "Szac. zasięg";
+"dash.range.days" = "Tankowanie za";
+"dash.range.days.val" = "%d dni";
+"dash.range.today" = "Dzisiaj";
+"dash.range.level" = "Szac. poziom paliwa";
+"dash.range.low" = "Wkrótce zatankuj!";
+"notif.refuel.title" = "⛽ Czas zatankować wkrótce";
+"notif.refuel.body" = "Szac. zasięg: ~%d km – %@ może być prawie pusty.";
+
+/* Sale package */
+"sale.title" = "Pakiet sprzedaży";
+"sale.context" = "Pakiet sprzedaży";
+"sale.optional" = "(opcjonalnie)";
+"sale.seller.section" = "Dane sprzedającego";
+"sale.seller.name" = "Imię i nazwisko";
+"sale.seller.phone" = "Telefon";
+"sale.seller.email" = "E-mail";
+"sale.generate" = "Generuj PDF";
+"sale.share" = "Udostępnij / Wyślij";
+"sale.preview.section" = "Zawartość dokumentu";
+"sale.preview.refuels" = "Tankowania";
+"sale.preview.service" = "Dziennik serwisu";
+"sale.preview.records" = "wpisów";
+"sale.preview.fuel.cost" = "Łączny koszt paliwa";
+"sale.preview.svc.cost" = "Łączny koszt serwisu";
+"sale.preview.expenses" = "Inne wydatki";
+"sale.preview.grand.total" = "Suma końcowa";
+"sale.sum.refuels" = "Łączne tankowania";
+"sale.sum.fuel.cost" = "Koszt paliwa";
+"sale.last.12" = "ostatnie 12";
+"sale.more.entries" = "+ %d więcej wpisów";
+
+/* StoreKit / Paywall */
+"store.title" = "FullyFilled Pro";
+"store.subtitle" = "Jednorazowy zakup · Na zawsze Twój · Bez reklam";
+"store.buy" = "Kup FullyFilled Pro";
+"store.onetime" = "jednorazowo · dożywotni dostęp";
+"store.restore" = "Przywróć zakup";
+"store.locked" = "Wymagany zakup";
+"store.unavailable" = "Produkt jest obecnie niedostępny.";
+"store.legal" = "Zakup jest powiązany z Twoim Apple ID. Dotknij Przywróć zakup, aby odzyskać poprzedni zakup.";
+"store.error.unverified" = "Weryfikacja zakupu nie powiodła się. Spróbuj ponownie.";
+"store.feature.fuel" = "Nieograniczone tankowania";
+"store.feature.service" = "Dziennik serwisu z nawigacją do warsztatu";
+"store.feature.reminders" = "Przypomnienia oparte na liczniku";
+"store.feature.export" = "Eksport PDF (paliwo, serwis, wydatki)";
+"store.feature.mileage" = "Dziennik podróży służbowych";
+"store.feature.expenses" = "Inne wydatki (8 kategorii)";
+"store.feature.icloud" = "Synchronizacja iCloud na wszystkich urządzeniach";
+"store.feature.widget" = "Widget na ekranie głównym";
+
+/* Monetization */
+"tier.free" = "Bezpłatny";
+"tier.pro" = "Pro";
+"tier.business" = "Business";
+"tier.peryear" = "/ rok";
+"tier.free.price" = "Bezpłatny";
+"tier.free.tag" = "Podstawy, na zawsze";
+"tier.free.f1" = "Nieograniczone pojazdy i tankowania";
+"tier.free.f2" = "Przypomnienia na podstawie daty";
+"tier.free.f3" = "Statystyki i CO₂";
+"tier.pro.tag" = "Dla poważnych kierowców";
+"tier.business.tag" = "Dla aut służbowych i podatków";
+"tier.business.inc" = "Wszystko z Pro";
+"tier.unlock" = "Odblokuj";
+"tier.subscribe" = "Subskrybuj";
+"tier.owned" = "Aktywny";
+"tier.current.free" = "Bieżący plan";
+"settings.plan.upgrade" = "Dotknij, aby zobaczyć plany";
+"settings.plan.active" = "Aktywna subskrypcja · dziękujemy!";
+"feat.service" = "Dziennik serwisu";
+"feat.kmrem" = "Przypomnienia oparte na liczniku";
+"feat.trip" = "Kalkulator kosztów podróży";
+"feat.tire" = "Sezonowe przypomnienie o oponach";
+"feat.mileage" = "Dziennik podróży służbowych";
+"feat.expenses" = "Inne wydatki";
+"feat.pdf" = "Eksport PDF (wszystko)";
+"nudge.pro" = "To funkcja Pro. Odblokuj ją jednorazowym zakupem — na zawsze Twoja.";
+"nudge.business" = "To funkcja Business. Plan roczny odblokowuje wszystkie narzędzia biznesowe i podatkowe.";
+"nudge.buy.pro" = "Odblokuj Pro – %@";
+"nudge.buy.business" = "Business – %@ / rok";
+"nudge.seeall" = "Zobacz wszystkie plany";
+
+/* Subscription disclosure */
+"sub.terms.title" = "%@ – %@ / rok, automatyczne odnowienie";
+"sub.terms.renewal" = "Subskrypcja odnawia się automatycznie 24 godziny przed końcem okresu, chyba że zostanie wcześniej anulowana. Konto jest obciążane za odnowienie w ciągu 24 godzin przed końcem okresu. Subskrypcją możesz zarządzać i ją anulować w ustawieniach konta App Store po zakupie.";
+"sub.terms.link" = "Warunki użytkowania";
+"sub.privacy.link" = "Polityka prywatności";
+
+/* Cost of ownership */
+"st.tco.title" = "Koszt posiadania";
+"st.tco.perkm" = "Koszt na odległość";
+"st.tco.total" = "Suma";
+"st.tco.permonth" = "Śr. miesięcznie";
+"st.tco.fuel" = "Paliwo";
+"st.tco.service" = "Serwis";
+"st.tco.other" = "Inne";
+
+/* CSV */
+"done" = "Gotowe";
+"feat.csv" = "Eksport CSV";
+"csv.menu.pdf" = "Eksportuj jako PDF";
+"csv.menu.export" = "Eksportuj jako CSV";
+"csv.menu.import" = "Importuj z CSV";
+"csv.export.title" = "Eksportuj CSV";
+"csv.export.desc" = "Pobierz pełny dziennik tankowań jako plik CSV – otwórz w arkuszu lub zaimportuj do innej aplikacji.";
+"csv.export.rows" = "%d tankowań";
+"csv.import.title" = "Importuj CSV";
+"csv.import.desc" = "Wybierz plik CSV (np. eksport z innej aplikacji). Wymagane kolumny: data, licznik, ilość.";
+"csv.import.into" = "Do: %@";
+"csv.import.choose" = "Wybierz plik";
+"csv.import.parsed" = "Odczytano %d wierszy";
+"csv.import.skipped" = "Pominięto %d wierszy (niekompletnych)";
+"csv.import.range" = "Zakres: %@ – %@";
+"csv.import.confirm" = "Importuj %d wpisów";
+"csv.import.done" = "Zaimportowano %d wpisów";
+"csv.import.empty" = "Nie znaleziono prawidłowych wierszy. Wymagane kolumny: data, licznik, ilość.";
+"csv.import.error.read" = "Nie można odczytać pliku.";
+"csv.import.error.columns" = "Brak wymaganej kolumny. Wymagane są co najmniej data, licznik i ilość.";
+
+/* Siri Shortcut */
+"intent.logRefuel.title" = "Zarejestruj tankowanie";
+"intent.logRefuel.desc" = "Dodaj nowe tankowanie w FullyFilled.";
+"intent.logRefuel.short" = "Tankowanie";
+"fuel.odometer.suggest" = "Szacowane: %@";
+
+/* Usunięcie */
+"veh.delete.body.count" = "\"%@\" i wszystkie jego dane zostaną trwale usunięte — łącznie %d wpisów (tankowania, serwisy, przypomnienia, podróże, wydatki). Tego nie można cofnąć.";
+"undo.deleted" = "Usunięto";
+"undo.action" = "Cofnij";
+
+/* Vignette */
+"rem.type.vignette" = "Winieta autostradowa";
+
+/* Language */
+"settings.language" = "Język";
+"settings.lang.system" = "Systemowy";
+
+"store.retry" = "Spróbuj ponownie";
+
+/* Currency converter */
+"fuel.converter.title" = "Konwerter walut";
+"fuel.converter.amount" = "Kwota";
+"fuel.converter.result" = "Przeliczone";
+"fuel.converter.use" = "Użyj jako cena jednostkowa";
+"fuel.converter.disclaimer" = "Przybliżony kurs offline — tylko orientacyjnie.";
+"fuel.converter.total" = "Łącznie zapłacone";
+"fuel.converter.unit.price" = "Obliczona cena jednostkowa";
+"fuel.converter.need.volume" = "Najpierw wprowadź ilość, aby obliczyć cenę jednostkową.";
+"fuel.converter.rate.date" = "Data kursu: %@";
+"fuel.converter.offline" = "Przybliżony kurs offline.";
+"fuel.converter.source" = "Źródło: frankfurter.app (EBC)";
+
+/* Mark reminder as done */
+"rs.done.confirm" = "Oznaczyć \"%@\" jako wykonane?";
+"rs.done.confirm.action" = "Tak, wykonane";
+
+/* Dual Energy hero */
+"hero.consumption" = "Średnie spalanie";
+"hero.status.ok" = "Gotowy";
+"hero.range" = "≈ zasięg %@";
+
+/* EV-specific */
+"dash.monthly.charging" = "Ten miesiąc · ładowanie";
+"fuel.new.ev" = "Nowe ładowanie";
+"fuel.edit.ev" = "Edytuj ładowanie";
+
+/* Document attachment */
+"attach.title" = "Dokument";
+"attach.add" = "Dodaj dokument";
+"attach.error.large" = "Plik za duży (maks. 10 MB).";
+
+/* Delete reminder confirmation */
+"rem.delete.confirm" = "Usunąć to przypomnienie?";

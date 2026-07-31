@@ -1,0 +1,87 @@
+{
+  "identifier" : "5C4B9D2A-1A6E-4D9F-9A4E-13F7F5E2C001",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "VOLT_PRO_001",
+      "localizations" : [
+        {
+          "description" : "One-time purchase for all Pro features — yours forever.",
+          "displayName" : "FullyFilled Pro",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "Egyszeri vásárlás minden Pro funkcióhoz — örökre a tiéd.",
+          "displayName" : "FullyFilled Pro",
+          "locale" : "hu_HU"
+        }
+      ],
+      "productID" : "com.yourapp.fullyfilled.pro",
+      "referenceName" : "FullyFilled Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_billingIssuesEnabled" : false,
+    "_compatibilityTimeRate" : 1,
+    "_disableDialogs" : false,
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      { "current" : null, "enabled" : false, "name" : "Load Products" },
+      { "current" : null, "enabled" : false, "name" : "Purchase" },
+      { "current" : null, "enabled" : false, "name" : "Verification" },
+      { "current" : null, "enabled" : false, "name" : "App Store Sync" },
+      { "current" : null, "enabled" : false, "name" : "Subscription Status" },
+      { "current" : null, "enabled" : false, "name" : "App Transaction" },
+      { "current" : null, "enabled" : false, "name" : "Manage Subscriptions Sheet" },
+      { "current" : null, "enabled" : false, "name" : "Refund Request Sheet" },
+      { "current" : null, "enabled" : false, "name" : "Offer Code Redeem Sheet" }
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21000000",
+      "localizations" : [
+        { "description" : "Business subscription group", "displayName" : "FullyFilled Business", "locale" : "en_US" }
+      ],
+      "name" : "FullyFilled Business",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "24.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "VOLT_BIZ_001",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Annual business subscription with mileage log, expenses and PDF export.",
+              "displayName" : "FullyFilled Business",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "Éves business előfizetés: km-napló, kiadások és PDF export.",
+              "displayName" : "FullyFilled Business",
+              "locale" : "hu_HU"
+            }
+          ],
+          "productID" : "com.yourapp.fullyfilled.business.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "FullyFilled Business",
+          "subscriptionGroupID" : "21000000",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : []
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

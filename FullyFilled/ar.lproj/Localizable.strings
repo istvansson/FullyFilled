@@ -1,0 +1,497 @@
+"tab.overview" = "نظرة عامة";
+"tab.reminders" = "التذكيرات";
+"tab.service" = "الصيانة";
+"tab.stats" = "الإحصائيات";
+
+"dash.consumption.current" = "الاستهلاك الحالي";
+"dash.consumption.unit" = "لتر / 100 كم";
+"dash.monthly.cost" = "هذا الشهر · وقود";
+"dash.avg.consumption" = "متوسط الاستهلاك / 100 كم";
+"dash.recent" = "آخر عمليات التزود بالوقود";
+"dash.all" = "الكل";
+"dash.empty" = "لا توجد سجلات وقود لهذه المركبة.\nاضغط + لإضافة أول سجل.";
+"dash.urgent.overdue" = "متأخر %d أيام";
+"dash.urgent.upcoming" = "بعد %d أيام · %@";
+
+"fuel.new" = "تزود جديد بالوقود";
+"fuel.edit" = "تعديل سجل الوقود";
+"fuel.odometer" = "عداد المسافة";
+"fuel.quantity" = "الكمية";
+"fuel.unit.price" = "السعر لكل لتر";
+"fuel.date" = "التاريخ";
+"fuel.station" = "محطة الوقود (اختياري)";
+"fuel.total" = "المجموع";
+"fuel.full.tank" = "خزان ممتلئ";
+"fuel.full.tank.sub" = "لحساب استهلاك أكثر دقة";
+"fuel.save" = "حفظ سجل الوقود";
+"fuel.success" = "%@ · جاري تحديث الاستهلاك";
+"fuel.unknown" = "غير معروف";
+
+"rem.new" = "تذكير جديد";
+"rem.edit" = "تعديل التذكير";
+"rem.type" = "النوع";
+"rem.name" = "الاسم";
+"rem.due" = "تاريخ الاستحقاق";
+"rem.note" = "ملاحظة (اختياري)";
+"rem.days.info" = "بعد %d أيام · إشعار قبل 14 و3 أيام";
+"rem.save" = "حفظ التذكير";
+"rem.success" = "تمت إضافة «%@»";
+"rem.type.inspection" = "فحص دوري";
+"rem.type.service" = "صيانة";
+"rem.type.insurance" = "تأمين";
+
+"svc.new" = "سجل صيانة جديد";
+"svc.edit" = "تعديل الصيانة";
+"svc.desc" = "وصف العمل";
+"svc.cost" = "التكلفة";
+"svc.parts" = "القطع / التفاصيل";
+"svc.shop" = "ورشة العمل";
+"svc.save" = "حفظ الصيانة";
+"svc.success" = "تم تسجيل %@";
+
+"veh.new" = "مركبة جديدة";
+"veh.edit" = "تعديل المركبة";
+"veh.name" = "الاسم";
+"veh.trim" = "الإصدار (اختياري)";
+"veh.fuel" = "نوع الوقود";
+"veh.plate" = "لوحة الترقيم";
+"veh.km" = "عداد المسافة";
+"veh.tank" = "سعة الخزان (اختياري)";
+"veh.tank.hint" = "إدخالها يحسّن دقة المدى ومستوى الوقود.";
+"veh.battery" = "سعة البطارية (اختياري)";
+"veh.battery.hint" = "إدخالها يحسّن دقة المدى ومستوى الشحن.";
+"veh.color" = "اللون";
+"veh.add" = "إضافة مركبة";
+"veh.save" = "حفظ التغييرات";
+"veh.delete" = "حذف المركبة";
+"veh.delete.confirm" = "هل تريد حذف هذه المركبة؟";
+"veh.delete.action" = "حذف مع جميع السجلات";
+"veh.delete.body" = "سيتم أيضاً حذف سجلات الوقود والتذكيرات والصيانة.";
+"veh.delete.msg" = "سيتم أيضاً حذف جميع سجلات الوقود والتذكيرات والصيانة لـ %@.";
+"veh.success" = "تم حفظ %@";
+
+"fk.petrol" = "بنزين";
+"fk.diesel" = "ديزل";
+"fk.electric" = "كهربائي";
+"fk.hybrid" = "هجين";
+
+"log.title" = "سجلات الوقود";
+"log.empty" = "اضغط + لإضافة أول سجل.";
+
+"rs.title" = "التذكيرات";
+"rs.empty" = "فحص دوري أو صيانة أو تأمين – اضغط +.";
+"rs.overdue" = "متأخر %d ي";
+"rs.days" = "%d أيام";
+"rs.notif.title" = "الإشعارات معطلة";
+"rs.notif.body" = "فعّلها في الإعدادات لتلقي تنبيهات قبل المواعيد النهائية.";
+
+"ss.title" = "سجل الصيانة";
+"ss.total" = "إجمالي تكاليف الصيانة";
+
+"st.title" = "الإحصائيات";
+"st.consumption" = "الاستهلاك (لتر/100 كم)";
+"st.cost" = "التكلفة الشهرية (€)";
+"st.empty" = "لا تتوفر بيانات كافية للرسم البياني.";
+
+"nv.title" = "لا توجد مركبة";
+"nv.body" = "أضف مركبة لبدء التسجيل.";
+"nv.button" = "إضافة مركبة";
+"nv.inline" = "أضف أولاً مركبة من تبويب نظرة عامة.";
+
+"sw.title" = "المركبات";
+"sw.add" = "إضافة مركبة جديدة";
+
+"action.edit" = "تعديل";
+"action.delete" = "حذف";
+
+"saved" = "تم الحفظ";
+"cancel" = "إلغاء";
+
+"notif.14" = "الاستحقاق بعد 14 يوماً – %@";
+"notif.3" = "لم يتبق سوى 3 أيام! الاستحقاق: %@";
+
+/* الإعدادات */
+"settings.title" = "الإعدادات";
+"settings.units" = "وحدات القياس";
+"settings.distance" = "المسافة";
+"settings.consumption" = "الاستهلاك";
+"settings.volume" = "الحجم";
+"settings.currency" = "رمز العملة";
+"settings.about" = "حول التطبيق";
+"settings.version" = "الإصدار";
+"unit.km" = "كيلومتر (km)";
+"unit.mi" = "ميل (mi)";
+"unit.l100km" = "لتر / 100 كم (معيار الاتحاد الأوروبي)";
+"unit.mpgus" = "mpg US (الولايات المتحدة)";
+"unit.mpguk" = "mpg UK (بريطاني)";
+"unit.kml" = "كم / لتر";
+"unit.liter" = "لتر (l)";
+"unit.galus" = "جالون أمريكي";
+"unit.galuk" = "جالون بريطاني";
+"st.consumption.label" = "الاستهلاك";
+"st.cost.label" = "التكلفة الشهرية";
+
+/* صورة الإيصال */
+"receipt.title" = "إيصال / صورة";
+"receipt.add" = "إضافة صورة";
+"receipt.source.title" = "مصدر الصورة";
+"receipt.camera" = "الكاميرا";
+"receipt.library" = "مكتبة الصور";
+"receipt.share" = "مشاركة";
+"receipt.tap.hint" = "اضغط للعرض · قرّب للتكبير";
+
+/* تصدير PDF */
+"export.title" = "تصدير PDF";
+"export.period" = "الفترة الزمنية";
+"export.weekly" = "أسبوعي";
+"export.monthly" = "شهري";
+"export.yearly" = "سنوي";
+"export.custom" = "مخصص";
+"export.custom.from" = "تاريخ البداية";
+"export.custom.to" = "تاريخ النهاية";
+"export.type" = "المحتوى";
+"export.type.fuel" = "التزود بالوقود";
+"export.type.service" = "الصيانة";
+"export.type.combined" = "الكل";
+"export.options" = "الخيارات";
+"export.receipts" = "تضمين صور الإيصالات";
+"export.receipts.sub" = "صور JPEG مضمنة في ملف PDF";
+"export.generate" = "إنشاء PDF";
+"export.generating" = "جارٍ الإنشاء…";
+"export.share" = "مشاركة / حفظ";
+"export.regenerate" = "إعادة الإنشاء";
+"export.empty" = "لا توجد بيانات للفترة المحددة.";
+"export.error" = "فشل إنشاء PDF. يرجى المحاولة مرة أخرى.";
+"export.total" = "المجموع";
+"export.sum.count" = "عمليات التزود بالوقود";
+"export.sum.volume" = "إجمالي الكمية";
+"export.sum.cost" = "إجمالي التكلفة";
+"export.sum.avg" = "متوسط الاستهلاك";
+"export.sum.svc.count" = "سجلات الصيانة";
+"export.sum.svc.cost" = "إجمالي تكاليف الصيانة";
+"export.pdf.generated" = "تم الإنشاء: %@";
+"export.language" = "اللغة";
+"export.preview" = "معاينة";
+
+/* الصيانة – معلومات الاتصال بالورشة */
+"svc.phone" = "رقم الهاتف";
+"svc.address" = "العنوان";
+"svc.call" = "اتصال";
+"svc.map" = "الخريطة";
+"svc.detail.title" = "تفاصيل الصيانة";
+
+/* تذكيرات الكيلومترات */
+"rem.type.oil" = "تغيير الزيت";
+"rem.type.tire" = "تغيير الإطارات";
+"rem.type.airfilter" = "فلتر الهواء";
+"rem.type.brakes" = "تيل الفرامل";
+"rem.type.timing" = "سير التوقيت";
+"rem.trigger" = "نوع التذكير";
+"rem.trigger.date" = "التاريخ";
+"rem.trigger.km" = "عداد المسافة";
+"rem.trigger.both" = "الاثنان";
+"rem.km.last" = "آخر صيانة عند";
+"rem.km.interval" = "كرر كل";
+"rem.km.warning" = "تحذير قبل";
+"rem.km.preview" = "الاستحقاق التالي عند %d كم · %d %@ متبقية";
+"rs.km.remaining" = "مستحق خلال %d كم";
+"rs.km.overdue" = "تأخر %d كم";
+"dash.urgent.km.overdue" = "تأخر %d كم";
+"dash.urgent.km.upcoming" = "مستحق خلال %d كم";
+"notif.km.warning" = "%d كم للصيانة القادمة";
+"notif.km.overdue" = "تجاوز فترة الصيانة بـ %d كم";
+
+/* Widget */
+"widget.desc" = "الاستهلاك والتكلفة الشهرية والتذكيرات.";
+"widget.updated" = "تم التحديث";
+"widget.allclear" = "كل شيء على ما يرام";
+
+/* حاسبة تكلفة الرحلة */
+"trip.title" = "حاسبة تكلفة الرحلة";
+"trip.section.route" = "المسار";
+"trip.section.fuel" = "الوقود";
+"trip.section.extras" = "تكاليف إضافية";
+"trip.distance" = "المسافة";
+"trip.consumption" = "الاستهلاك";
+"trip.fuel.price" = "سعر الوقود";
+"trip.use.avg" = "استخدام متوسط الاستهلاك";
+"trip.toll" = "طريق سريع / رسوم";
+"trip.parking" = "وقوف السيارات";
+"trip.other" = "أخرى";
+"trip.hint" = "أدخل المسافة لرؤية النتيجة.";
+"trip.result.title" = "المسار";
+"trip.result.total" = "التكلفة الإجمالية";
+"trip.result.fuel.detail" = "%@ × %@";
+"trip.result.per.km" = "التكلفة لكل كم";
+"trip.reset" = "إعادة تعيين";
+
+/* سجل المسافات */
+"mileage.title" = "سجل المسافات";
+"mileage.new" = "رحلة عمل جديدة";
+"mileage.edit" = "تعديل الرحلة";
+"mileage.add" = "إضافة رحلة";
+"mileage.save" = "حفظ الرحلة";
+"mileage.update" = "حفظ التغييرات";
+"mileage.saved" = "تم الحفظ · %@";
+"mileage.purpose" = "الغرض";
+"mileage.from" = "من";
+"mileage.to" = "إلى";
+"mileage.from.hint" = "مثل: المكتب، فيينا";
+"mileage.to.hint" = "مثل: العميل، غراتس";
+"mileage.distance" = "المسافة (ذهاب)";
+"mileage.return" = "ذهاب وإياب";
+"mileage.return.label" = "رحلة ذهاب وإياب";
+"mileage.rate" = "بدل الكيلومتر";
+"mileage.total.km" = "إجمالي كم";
+"mileage.total.amount" = "قابل للخصم";
+"mileage.this.month" = "هذا الشهر";
+"mileage.preview.km" = "كم قابلة للفوترة";
+"mileage.preview.amount" = "المبلغ";
+"mileage.billable" = "قابل للفوترة";
+"mileage.amount" = "المبلغ";
+"mileage.route" = "المسار";
+"mileage.rate.label" = "بدل الكيلومتر";
+"mileage.empty.title" = "لا توجد رحلات مسجلة";
+"mileage.empty.body" = "سجّل رحلات عملك لحساب الخصومات الضريبية.";
+"mileage.export.title" = "تصدير سجل المسافات";
+"mileage.export.count" = "%d رحلة في الفترة المحددة";
+"mileage.export.count.label" = "الرحلات";
+"mileage.preset.client" = "زيارة عميل";
+"mileage.preset.office" = "مكتب";
+"mileage.preset.meeting" = "اجتماع";
+"mileage.preset.training" = "تدريب";
+"mileage.preset.delivery" = "توصيل";
+"settings.mileage" = "بدل الكيلومتر";
+"settings.mileage.rate" = "معدل بدل الكيلومتر";
+"settings.mileage.presets" = "حسب الدولة";
+"settings.mileage.custom" = "معدل مخصص";
+"settings.mileage.custom.header" = "إدخال يدوي";
+
+/* سجل النفقات */
+"exp.title" = "النفقات";
+"exp.new" = "نفقة جديدة";
+"exp.edit" = "تعديل النفقة";
+"exp.add" = "إضافة نفقة";
+"exp.save" = "حفظ النفقة";
+"exp.update" = "حفظ التغييرات";
+"exp.saved" = "تم الحفظ · %@";
+"exp.category" = "الفئة";
+"exp.title.label" = "العنوان";
+"exp.amount" = "المبلغ";
+"exp.empty.title" = "لا توجد نفقات مسجلة";
+"exp.empty.body" = "الإيقاف، التأمين، رسوم الطريق – جميع تكاليف السيارة في مكان واحد.";
+"exp.filter.all" = "الكل";
+"exp.filter.empty" = "لا توجد نفقات في هذه الفئة.";
+"exp.sum.year" = "هذا العام";
+"exp.sum.month" = "هذا الشهر";
+"exp.export.title" = "تصدير النفقات";
+"exp.export.count" = "%d نفقة في الفترة المحددة";
+"exp.cat.parking" = "وقوف السيارات";
+"exp.cat.insurance" = "التأمين";
+"exp.cat.vignette" = "رسوم الطريق";
+"exp.cat.carwash" = "غسيل السيارة";
+"exp.cat.tire" = "الإطارات";
+"exp.cat.tax" = "ضريبة / رسوم";
+"exp.cat.repair" = "إصلاح";
+"exp.cat.other" = "أخرى";
+
+/* انبعاثات CO₂ */
+"dash.monthly.co2" = "CO₂ الشهري";
+"st.co2.avg" = "متوسط CO₂/كم";
+"st.co2.above" = "%d g/km فوق متوسط الاتحاد الأوروبي";
+"st.co2.below" = "%d g/km تحت متوسط الاتحاد الأوروبي";
+"st.co2.total.year" = "إجمالي CO₂ هذا العام";
+"st.co2.monthly" = "انبعاثات CO₂ الشهرية (كجم)";
+
+/* Stats breakdown */
+"st.gran" = "التقسيم";
+"st.gran.weekly" = "أسبوعي";
+"st.gran.monthly" = "شهري";
+"st.gran.yearly" = "سنوي";
+
+/* تذكير موسمي بالإطارات */
+"settings.tire" = "تغيير الإطارات";
+"settings.tire.title" = "تذكير موسمي";
+"settings.tire.dates" = "مواعيد الإشعارات";
+"settings.tire.winter" = "تركيب إطارات الشتاء";
+"settings.tire.summer" = "تركيب إطارات الصيف";
+"settings.tire.footer" = "يرسل إشعاراً مرة واحدة سنوياً في الساعة 9:00 صباحاً.";
+"notif.tire.winter.title" = "🔵 حان وقت تركيب إطارات الشتاء";
+"notif.tire.winter.body" = "بدأ موسم إطارات الشتاء – لا تنسَ التغيير!";
+"notif.tire.summer.title" = "🌞 حان وقت العودة لإطارات الصيف";
+"notif.tire.summer.body" = "يقترب الصيف – قم بتغيير الإطارات!";
+
+/* توقع التزود بالوقود */
+"dash.range.title" = "المدى المتوقع";
+"dash.range.days" = "التزود بعد";
+"dash.range.days.val" = "%d أيام";
+"dash.range.today" = "اليوم";
+"dash.range.level" = "مستوى الوقود المتوقع";
+"dash.range.low" = "التزود بالوقود قريباً!";
+"notif.refuel.title" = "⛽ حان وقت التزود بالوقود قريباً";
+"notif.refuel.body" = "المدى المتوقع: ~%d كم – %@ قد يكون على وشك النفاد.";
+
+/* حزمة البيع */
+"sale.title" = "حزمة البيع";
+"sale.context" = "حزمة البيع";
+"sale.optional" = "(اختياري)";
+"sale.seller.section" = "بيانات البائع";
+"sale.seller.name" = "الاسم";
+"sale.seller.phone" = "الهاتف";
+"sale.seller.email" = "البريد الإلكتروني";
+"sale.generate" = "إنشاء PDF";
+"sale.share" = "مشاركة / إرسال";
+"sale.preview.section" = "محتوى الوثيقة";
+"sale.preview.refuels" = "عمليات التزود";
+"sale.preview.service" = "سجل الصيانة";
+"sale.preview.records" = "سجلات";
+"sale.preview.fuel.cost" = "إجمالي تكلفة الوقود";
+"sale.preview.svc.cost" = "إجمالي تكلفة الصيانة";
+"sale.preview.expenses" = "نفقات أخرى";
+"sale.preview.grand.total" = "المجموع الإجمالي";
+"sale.sum.refuels" = "إجمالي التزود";
+"sale.sum.fuel.cost" = "تكلفة الوقود";
+"sale.last.12" = "آخر 12";
+"sale.more.entries" = "+ %d سجلات أخرى";
+
+/* StoreKit / Paywall */
+"store.title" = "FullyFilled Pro";
+"store.subtitle" = "شراء لمرة واحدة · للأبد · بدون إعلانات";
+"store.buy" = "احصل على FullyFilled Pro";
+"store.onetime" = "دفعة واحدة · وصول مدى الحياة";
+"store.restore" = "استعادة الشراء";
+"store.locked" = "الشراء مطلوب";
+"store.unavailable" = "المنتج غير متاح حالياً.";
+"store.legal" = "الشراء مرتبط بمعرف Apple الخاص بك. اضغط على استعادة الشراء لاسترداد عملية شراء سابقة.";
+"store.error.unverified" = "فشل التحقق من الشراء. يرجى المحاولة مرة أخرى.";
+"store.feature.fuel" = "تسجيل لا محدود للوقود";
+"store.feature.service" = "سجل الصيانة مع الملاحة";
+"store.feature.reminders" = "تذكيرات الكيلومترات";
+"store.feature.export" = "تصدير PDF";
+"store.feature.mileage" = "سجل الكيلومترات التجاري";
+"store.feature.expenses" = "نفقات أخرى (8 فئات)";
+"store.feature.icloud" = "مزامنة iCloud";
+"store.feature.widget" = "أداة الشاشة الرئيسية";
+
+/* تحقيق الدخل – المستويات، جدار الدفع، التنبيه */
+"tier.free" = "مجاني";
+"tier.pro" = "Pro";
+"tier.business" = "Business";
+"tier.peryear" = "/ سنة";
+"tier.free.price" = "مجاني";
+"tier.free.tag" = "الأساسيات، للأبد";
+"tier.free.f1" = "مركبات وعمليات تزود غير محدودة";
+"tier.free.f2" = "تذكيرات حسب التاريخ";
+"tier.free.f3" = "إحصائيات و CO₂";
+"tier.pro.tag" = "للسائقين الجادين";
+"tier.business.tag" = "لسيارات الشركات والضرائب";
+"tier.business.inc" = "كل ما في Pro";
+"tier.unlock" = "فتح";
+"tier.subscribe" = "اشتراك";
+"tier.owned" = "نشط";
+"tier.current.free" = "الخطة الحالية";
+"settings.plan.upgrade" = "اضغط لعرض الخطط";
+"settings.plan.active" = "اشتراك نشط · شكراً!";
+"feat.service" = "سجل الصيانة";
+"feat.kmrem" = "تذكيرات الكيلومترات";
+"feat.trip" = "حاسبة تكلفة الرحلة";
+"feat.tire" = "تذكير الإطارات الموسمي";
+"feat.mileage" = "سجل الكيلومترات التجاري";
+"feat.expenses" = "نفقات أخرى";
+"feat.pdf" = "تصدير PDF (الكل)";
+"nudge.pro" = "ميزة Pro. افتحها بدفعة واحدة — لك للأبد.";
+"nudge.business" = "ميزة Business. الخطة السنوية تفتح جميع أدوات الأعمال والضرائب.";
+"nudge.buy.pro" = "فتح Pro – %@";
+"nudge.buy.business" = "Business – %@ / سنة";
+"nudge.seeall" = "عرض جميع الخطط";
+
+/* الإفصاح عن الاشتراك (Apple 3.1.2) */
+"sub.terms.title" = "%@ – %@ / سنة، يتجدد تلقائياً";
+"sub.terms.renewal" = "يتجدد اشتراكك تلقائياً قبل 24 ساعة من نهاية الفترة ما لم يتم إلغاؤه قبل ذلك. تُحتسب رسوم التجديد خلال 24 ساعة قبل نهاية الفترة. يمكنك إدارة اشتراكك وإلغاءه من إعدادات حساب App Store بعد الشراء.";
+"sub.terms.link" = "شروط الاستخدام";
+"sub.privacy.link" = "سياسة الخصوصية";
+
+/* تكلفة التشغيل (TCO) */
+"st.tco.title" = "تكلفة التشغيل";
+"st.tco.perkm" = "التكلفة لكل مسافة";
+"st.tco.total" = "الإجمالي";
+"st.tco.permonth" = "متوسط شهري";
+"st.tco.fuel" = "الوقود";
+"st.tco.service" = "الصيانة";
+"st.tco.other" = "أخرى";
+
+/* CSV import/export */
+"done" = "تم";
+"feat.csv" = "تصدير CSV";
+"csv.menu.pdf" = "تصدير كـ PDF";
+"csv.menu.export" = "تصدير كـ CSV";
+"csv.menu.import" = "استيراد من CSV";
+"csv.export.title" = "تصدير CSV";
+"csv.export.desc" = "نزّل سجل التزود بالوقود كاملاً كملف CSV – افتحه في جدول بيانات أو استورده إلى تطبيق آخر.";
+"csv.export.rows" = "%d عملية تزود";
+"csv.import.title" = "استيراد CSV";
+"csv.import.desc" = "اختر ملف CSV (مثل تصدير من تطبيق آخر). أعمدة التاريخ والعداد والكمية مطلوبة.";
+"csv.import.into" = "إلى: %@";
+"csv.import.choose" = "اختر ملفاً";
+"csv.import.parsed" = "تمت قراءة %d صفاً";
+"csv.import.skipped" = "تم تخطي %d صفاً (غير مكتمل)";
+"csv.import.range" = "النطاق: %@ – %@";
+"csv.import.confirm" = "استيراد %d إدخالاً";
+"csv.import.done" = "تم استيراد %d إدخالاً";
+"csv.import.empty" = "لم يتم العثور على صفوف صالحة. الأعمدة المتوقعة: التاريخ، العداد، الكمية.";
+"csv.import.error.read" = "تعذّرت قراءة الملف.";
+"csv.import.error.columns" = "عمود مطلوب مفقود. يلزم على الأقل التاريخ والعداد والكمية.";
+
+/* Siri Shortcut + km-javaslat */
+"intent.logRefuel.title" = "تسجيل تزود بالوقود";
+"intent.logRefuel.desc" = "سجّل عملية تزود بالوقود جديدة في FullyFilled.";
+"intent.logRefuel.short" = "تزود بالوقود";
+"fuel.odometer.suggest" = "تقديري: %@";
+
+/* Törlés-megerősítés + visszavonás */
+"veh.delete.body.count" = "سيتم حذف ‏«%@»‏ وكل بياناته نهائياً — %d سجلاً إجمالاً (تزود بالوقود، صيانة، تذكيرات، رحلات، مصروفات). لا يمكن التراجع عن هذا.";
+"undo.deleted" = "تم الحذف";
+"undo.action" = "تراجع";
+
+/* Vignette emlékeztető-típus */
+"rem.type.vignette" = "ملصق الطريق السريع";
+
+/* محدد اللغة داخل التطبيق */
+"settings.language" = "اللغة";
+"settings.lang.system" = "النظام";
+
+"store.retry" = "إعادة المحاولة";
+
+/* محول العملات (نموذج التزود بالوقود) */
+"fuel.converter.title" = "محول العملات";
+"fuel.converter.amount" = "المبلغ";
+"fuel.converter.result" = "بعد التحويل";
+"fuel.converter.use" = "استخدام كسعر للوحدة";
+"fuel.converter.disclaimer" = "سعر تقريبي بدون اتصال — للاسترشاد فقط.";
+
+/* محول العملات v2 */
+"fuel.converter.total" = "إجمالي المدفوع";
+"fuel.converter.unit.price" = "سعر الوحدة المحسوب";
+"fuel.converter.need.volume" = "أدخل الكمية أولاً لحساب سعر الوحدة.";
+"fuel.converter.rate.date" = "تاريخ السعر: %@";
+"fuel.converter.offline" = "سعر تقريبي بدون اتصال.";
+"fuel.converter.source" = "المصدر: frankfurter.app (البنك المركزي الأوروبي)";
+
+/* وضع علامة على التذكير كمكتمل */
+"rs.done.confirm" = "تعيين \"%@\" كمكتمل؟";
+"rs.done.confirm.action" = "نعم، تم";
+
+/* Dual Energy hero */
+"hero.consumption" = "متوسط الاستهلاك";
+"hero.status.ok" = "جاهز";
+"hero.range" = "مدى ≈ %@";
+
+/* تسميات خاصة بالسيارات الكهربائية */
+"dash.monthly.charging" = "هذا الشهر · شحن";
+"fuel.new.ev" = "شحن جديد";
+"fuel.edit.ev" = "تعديل الشحن";
+
+/* مستند مرفق (الصيانة) */
+"attach.title" = "المستند";
+"attach.add" = "إضافة مستند";
+"attach.error.large" = "الملف كبير جدًا (الحد الأقصى 10 ميغابايت).";

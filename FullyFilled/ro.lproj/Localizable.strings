@@ -1,0 +1,514 @@
+/* Tabs */
+"tab.overview" = "Prezentare";
+"tab.reminders" = "Memento-uri";
+"tab.service" = "Service";
+"tab.stats" = "Statistici";
+
+/* Dashboard */
+"dash.consumption.current" = "Consum actual";
+"dash.consumption.unit" = "l / 100 km";
+"dash.monthly.cost" = "Această lună · combustibil";
+"dash.avg.consumption" = "Consum med. / 100 km";
+"dash.recent" = "Alimentări recente";
+"dash.all" = "Toate";
+"dash.empty" = "Nicio alimentare pentru acest vehicul.\nApăsați + pentru a adăuga prima.";
+"dash.urgent.overdue" = "Cu %d zile întârziere";
+"dash.urgent.upcoming" = "În %d zile · %@";
+
+/* Fuel form */
+"fuel.new" = "Alimentare nouă";
+"fuel.edit" = "Editare alimentare";
+"fuel.odometer" = "Kilometraj";
+"fuel.quantity" = "Cantitate";
+"fuel.unit.price" = "Preț unitar";
+"fuel.date" = "Dată";
+"fuel.station" = "Stație (opțional)";
+"fuel.total" = "Total";
+"fuel.full.tank" = "Rezervor plin";
+"fuel.full.tank.sub" = "pentru consum mai precis";
+"fuel.save" = "Salvați alimentarea";
+"fuel.success" = "%@ · actualizare consum";
+"fuel.unknown" = "Necunoscut";
+
+/* Reminder form */
+"rem.new" = "Memento nou";
+"rem.edit" = "Editare memento";
+"rem.type" = "Tip";
+"rem.name" = "Nume";
+"rem.due" = "Scadență";
+"rem.note" = "Notă (opțional)";
+"rem.days.info" = "În %d zile · notificare cu 14 și 3 zile înainte";
+"rem.save" = "Salvați memento-ul";
+"rem.success" = "\"%@\" adăugat";
+"rem.type.inspection" = "Inspecție tehnică";
+"rem.type.service" = "Service";
+"rem.type.insurance" = "Asigurare";
+
+/* Service form */
+"svc.new" = "Înregistrare service nouă";
+"svc.edit" = "Editare service";
+"svc.desc" = "Descriere lucrare";
+"svc.cost" = "Cost";
+"svc.parts" = "Piese / detalii";
+"svc.shop" = "Atelier";
+"svc.save" = "Salvați service-ul";
+"svc.success" = "%@ înregistrat";
+
+/* Vehicle form */
+"veh.new" = "Vehicul nou";
+"veh.edit" = "Editare vehicul";
+"veh.name" = "Nume";
+"veh.trim" = "Versiune (opțional)";
+"veh.fuel" = "Tip combustibil";
+"veh.plate" = "Număr înmatriculare";
+"veh.km" = "Kilometraj";
+"veh.tank" = "Capacitate rezervor (opțional)";
+"veh.tank.hint" = "Completarea îmbunătățește autonomia și nivelul combustibilului.";
+"veh.battery" = "Capacitate baterie (opțional)";
+"veh.battery.hint" = "Completarea îmbunătățește autonomia și nivelul de încărcare.";
+"veh.color" = "Culoare";
+"veh.add" = "Adăugare vehicul";
+"veh.save" = "Salvați modificările";
+"veh.delete" = "Ștergeți vehiculul";
+"veh.delete.confirm" = "Ștergeți acest vehicul?";
+"veh.delete.action" = "Ștergeți cu toate înregistrările";
+"veh.delete.body" = "Alimentările, memento-urile și înregistrările de service vor fi de asemenea șterse.";
+"veh.delete.msg" = "Toate alimentările, memento-urile și înregistrările de service pentru %@ vor fi de asemenea șterse.";
+"veh.success" = "%@ salvat";
+
+/* Fuel kinds */
+"fk.petrol" = "Benzină";
+"fk.diesel" = "Diesel";
+"fk.electric" = "Electric";
+"fk.hybrid" = "Hibrid";
+
+/* Log screen */
+"log.title" = "Alimentări";
+"log.empty" = "Apăsați + pentru a adăuga prima.";
+
+/* Reminders screen */
+"rs.title" = "Memento-uri";
+"rs.empty" = "Inspecție, service sau asigurare – apăsați +.";
+"rs.overdue" = "%d zile întârziere";
+"rs.days" = "%d zile";
+"rs.notif.title" = "Notificări dezactivate";
+"rs.notif.body" = "Activați în Setări pentru a primi notificări înainte de scadențe.";
+
+/* Service screen */
+"ss.title" = "Jurnal service";
+"ss.total" = "Cost total service";
+
+/* Stats */
+"st.title" = "Statistici";
+"st.consumption" = "Consum (l/100 km)";
+"st.cost" = "Cost lunar (€)";
+"st.empty" = "Date insuficiente pentru grafic.";
+
+/* No vehicle */
+"nv.title" = "Niciun vehicul";
+"nv.body" = "Adăugați un vehicul pentru a începe înregistrarea.";
+"nv.button" = "Adăugare vehicul";
+"nv.inline" = "Mai întâi adăugați un vehicul în tab-ul Prezentare.";
+
+/* Vehicle switcher */
+"sw.title" = "Vehicule";
+"sw.add" = "Adăugare vehicul nou";
+
+/* Context menu */
+"action.edit" = "Editare";
+"action.delete" = "Ștergere";
+
+/* Shared */
+"saved" = "Salvat";
+"cancel" = "Anulare";
+
+/* Notifications */
+"notif.14" = "În 14 zile – %@";
+"notif.3" = "Au mai rămas doar 3 zile! Scadență: %@";
+
+/* Settings */
+"settings.title" = "Setări";
+"settings.units" = "Unități";
+"settings.distance" = "Distanță";
+"settings.consumption" = "Consum";
+"settings.volume" = "Volum";
+"settings.currency" = "Simbol monedă";
+"settings.about" = "Despre";
+"settings.version" = "Versiune";
+"unit.km" = "Kilometru (km)";
+"unit.mi" = "Milă (mi)";
+"unit.l100km" = "l / 100 km  (standard UE)";
+"unit.mpgus" = "mpg US  (Statele Unite)";
+"unit.mpguk" = "mpg UK  (Imperial)";
+"unit.kml" = "km / l  (Japonia / unele UE)";
+"unit.liter" = "Litru (l)";
+"unit.galus" = "Galon US";
+"unit.galuk" = "Galon UK";
+"st.consumption.label" = "Consum";
+"st.cost.label" = "Cost lunar";
+
+/* Receipt photo */
+"receipt.title" = "Chitanță / fotografie";
+"receipt.add" = "Adăugare foto";
+"receipt.source.title" = "Sursă fotografie";
+"receipt.camera" = "Cameră";
+"receipt.library" = "Bibliotecă foto";
+"receipt.share" = "Partajare";
+"receipt.tap.hint" = "Apăsați pentru vizualizare · pinch pentru zoom";
+
+/* PDF Export */
+"export.title" = "Export PDF";
+"export.period" = "Perioadă";
+"export.weekly" = "Săptămânal";
+"export.monthly" = "Lunar";
+"export.yearly" = "Anual";
+"export.custom" = "Personalizat";
+"export.custom.from" = "Dată de la";
+"export.custom.to" = "Dată până la";
+"export.type" = "Conținut";
+"export.type.fuel" = "Alimentări";
+"export.type.service" = "Service";
+"export.type.combined" = "Ambele";
+"export.options" = "Opțiuni";
+"export.receipts" = "Includeți fotografii cu chitanțe";
+"export.receipts.sub" = "Imagini JPEG încorporate în PDF";
+"export.generate" = "Creați PDF";
+"export.generating" = "Se generează…";
+"export.share" = "Partajare / Salvare";
+"export.regenerate" = "Regenerare";
+"export.empty" = "Nu există date pentru perioada selectată.";
+"export.error" = "Generarea PDF-ului a eșuat. Vă rugăm să încercați din nou.";
+"export.total" = "Total";
+"export.sum.count" = "Alimentări";
+"export.sum.volume" = "Volum total";
+"export.sum.cost" = "Cost total";
+"export.sum.avg" = "Consum med.";
+"export.sum.svc.count" = "Înregistrări service";
+"export.sum.svc.cost" = "Cost total service";
+"export.pdf.generated" = "Generat: %@";
+"export.language" = "Limbă";
+"export.preview" = "Previzualizare";
+
+/* Service – workshop contact */
+"svc.phone" = "Număr de telefon";
+"svc.address" = "Adresă";
+"svc.call" = "Sună";
+"svc.map" = "Hartă";
+"svc.detail.title" = "Detalii service";
+
+/* Odometer-based reminders */
+"rem.type.oil" = "Schimb ulei";
+"rem.type.tire" = "Schimb anvelope";
+"rem.type.airfilter" = "Filtru aer";
+"rem.type.brakes" = "Plăcuțe frână";
+"rem.type.timing" = "Curea distribuție";
+"rem.trigger" = "Declanșator memento";
+"rem.trigger.date" = "Dată";
+"rem.trigger.km" = "Kilometraj";
+"rem.trigger.both" = "Ambele";
+"rem.km.last" = "Ultimul service la";
+"rem.km.interval" = "Repetă la fiecare";
+"rem.km.warning" = "Avertizează înainte";
+"rem.km.preview" = "Următoarea scadență %d · au mai rămas %d %@";
+"rs.km.remaining" = "În %d km";
+"rs.km.overdue" = "%d km întârziere";
+"dash.urgent.km.overdue" = "%d km întârziere";
+"dash.urgent.km.upcoming" = "În %d km";
+"notif.km.warning" = "Au mai rămas %d km – service în curând!";
+"notif.km.overdue" = "%d km peste intervalul de service";
+
+/* Widget */
+"widget.desc" = "Consum, cost lunar și memento-uri.";
+"widget.updated" = "Actualizat";
+"widget.allclear" = "Totul în regulă";
+
+/* Trip Cost Calculator */
+"trip.title" = "Calculator cost călătorie";
+"trip.section.route" = "Rută";
+"trip.section.fuel" = "Combustibil";
+"trip.section.extras" = "Costuri suplimentare";
+"trip.distance" = "Distanță";
+"trip.consumption" = "Consum";
+"trip.fuel.price" = "Preț combustibil";
+"trip.use.avg" = "Folosiți consumul mediu";
+"trip.toll" = "Autostradă / taxă";
+"trip.parking" = "Parcare";
+"trip.other" = "Altele";
+"trip.hint" = "Introduceți distanța pentru a vedea rezultatul.";
+"trip.result.title" = "Rută";
+"trip.result.total" = "Cost total";
+"trip.result.fuel.detail" = "%@ × %@";
+"trip.result.per.km" = "Cost pe km";
+"trip.reset" = "Resetare";
+
+/* Business Mileage Log */
+"mileage.title" = "Jurnal kilometraj";
+"mileage.new" = "Călătorie de afaceri nouă";
+"mileage.edit" = "Editare călătorie";
+"mileage.add" = "Adăugare călătorie";
+"mileage.save" = "Salvați călătoria";
+"mileage.update" = "Salvați modificările";
+"mileage.saved" = "Salvat · %@";
+"mileage.purpose" = "Scop";
+"mileage.from" = "De la";
+"mileage.to" = "La";
+"mileage.from.hint" = "ex. Birou, București";
+"mileage.to.hint" = "ex. Client, Cluj";
+"mileage.distance" = "Distanță (un sens)";
+"mileage.return" = "Dus-întors";
+"mileage.return.label" = "Dus-întors";
+"mileage.rate" = "Tarif km";
+"mileage.total.km" = "Total km";
+"mileage.total.amount" = "Deductibil";
+"mileage.this.month" = "Această lună";
+"mileage.preview.km" = "km facturabili";
+"mileage.preview.amount" = "Sumă";
+"mileage.billable" = "Facturabil";
+"mileage.amount" = "Sumă";
+"mileage.route" = "Rută";
+"mileage.rate.label" = "Tarif km";
+"mileage.empty.title" = "Nicio călătorie înregistrată";
+"mileage.empty.body" = "Înregistrați călătoriile de afaceri pentru calcularea deducerilor fiscale.";
+"mileage.export.title" = "Export jurnal kilometraj";
+"mileage.export.count" = "%d călătorii în perioada selectată";
+"mileage.export.count.label" = "Călătorii";
+"mileage.preset.client" = "Vizită la client";
+"mileage.preset.office" = "Birou";
+"mileage.preset.meeting" = "Întâlnire";
+"mileage.preset.training" = "Instruire";
+"mileage.preset.delivery" = "Livrare";
+"settings.mileage" = "Kilometraj";
+"settings.mileage.rate" = "Tarif km";
+"settings.mileage.presets" = "După țară";
+"settings.mileage.custom" = "Tarif personalizat";
+"settings.mileage.custom.header" = "Introduceți manual";
+
+/* Expense log */
+"exp.title" = "Cheltuieli";
+"exp.new" = "Cheltuială nouă";
+"exp.edit" = "Editare cheltuială";
+"exp.add" = "Adăugare cheltuială";
+"exp.save" = "Salvați cheltuiala";
+"exp.update" = "Salvați modificările";
+"exp.saved" = "Salvat · %@";
+"exp.category" = "Categorie";
+"exp.title.label" = "Titlu";
+"exp.amount" = "Sumă";
+"exp.empty.title" = "Nicio cheltuială înregistrată";
+"exp.empty.body" = "Parcare, asigurare, viniete – toate costurile vehiculului într-un singur loc.";
+"exp.filter.all" = "Toate";
+"exp.filter.empty" = "Nicio cheltuială în această categorie.";
+"exp.sum.year" = "Anul acesta";
+"exp.sum.month" = "Această lună";
+"exp.export.title" = "Export cheltuieli";
+"exp.export.count" = "%d cheltuieli în perioada selectată";
+"exp.cat.parking" = "Parcare";
+"exp.cat.insurance" = "Asigurare";
+"exp.cat.vignette" = "Vinietă";
+"exp.cat.carwash" = "Spălătorie";
+"exp.cat.tire" = "Anvelope";
+"exp.cat.tax" = "Taxă / impozit";
+"exp.cat.repair" = "Reparație";
+"exp.cat.other" = "Altele";
+
+/* CO₂ */
+"dash.monthly.co2" = "CO₂ lunar";
+"st.co2.avg" = "CO₂ med./km";
+"st.co2.above" = "%d g/km peste med. UE";
+"st.co2.below" = "%d g/km sub med. UE";
+"st.co2.total.year" = "CO₂ total anul acesta";
+"st.co2.monthly" = "Emisii CO₂ lunare (kg)";
+
+/* Stats breakdown */
+"st.gran" = "Defalcare";
+"st.gran.weekly" = "Săptămânal";
+"st.gran.monthly" = "Lunar";
+"st.gran.yearly" = "Anual";
+
+/* Seasonal tire reminder */
+"settings.tire" = "Schimb anvelope";
+"settings.tire.title" = "Memento sezonier";
+"settings.tire.dates" = "Date notificări";
+"settings.tire.winter" = "Schimb la anvelope de iarnă";
+"settings.tire.summer" = "Schimb la anvelope de vară";
+"settings.tire.footer" = "Trimite o notificare o dată pe an la ora 9:00.";
+"notif.tire.winter.title" = "🔵 E timpul să treceți la anvelope de iarnă";
+"notif.tire.winter.body" = "Sezonul anvelopelor de iarnă a început – nu ratați!";
+"notif.tire.summer.title" = "🌞 E timpul să reveniți la anvelope de vară";
+"notif.tire.summer.body" = "Se apropie sezonul estival – schimbați anvelopele!";
+
+/* Refuel prediction */
+"dash.range.title" = "Aut. est.";
+"dash.range.days" = "Alimentare în";
+"dash.range.days.val" = "%d zile";
+"dash.range.today" = "Astăzi";
+"dash.range.level" = "Nivel est. rezervor";
+"dash.range.low" = "Alimentați curând!";
+"notif.refuel.title" = "⛽ E timpul să alimentați curând";
+"notif.refuel.body" = "Aut. est.: ~%d km – %@ poate fi aproape gol.";
+
+/* Sale package */
+"sale.title" = "Pachet vânzare";
+"sale.context" = "Pachet vânzare";
+"sale.optional" = "(opțional)";
+"sale.seller.section" = "Detalii vânzător";
+"sale.seller.name" = "Nume";
+"sale.seller.phone" = "Telefon";
+"sale.seller.email" = "E-mail";
+"sale.generate" = "Generare PDF";
+"sale.share" = "Partajare / Trimitere";
+"sale.preview.section" = "Conținut document";
+"sale.preview.refuels" = "Alimentări";
+"sale.preview.service" = "Jurnal service";
+"sale.preview.records" = "înregistrări";
+"sale.preview.fuel.cost" = "Cost total combustibil";
+"sale.preview.svc.cost" = "Cost total service";
+"sale.preview.expenses" = "Alte cheltuieli";
+"sale.preview.grand.total" = "Total general";
+"sale.sum.refuels" = "Total alimentări";
+"sale.sum.fuel.cost" = "Cost combustibil";
+"sale.last.12" = "ultimele 12";
+"sale.more.entries" = "+ încă %d înregistrări";
+
+/* StoreKit / Paywall */
+"store.title" = "FullyFilled Pro";
+"store.subtitle" = "Achiziție unică · Al tău pentru totdeauna · Fără reclame";
+"store.buy" = "Obține FullyFilled Pro";
+"store.onetime" = "unică · acces pe viață";
+"store.restore" = "Restabilire achiziție";
+"store.locked" = "Achiziție necesară";
+"store.unavailable" = "Produsul nu este disponibil momentan.";
+"store.legal" = "Achiziția este legată de Apple ID-ul dvs. Apăsați Restabilire achiziție pentru a recupera o achiziție anterioară.";
+"store.error.unverified" = "Verificarea achiziției a eșuat. Vă rugăm să încercați din nou.";
+"store.feature.fuel" = "Urmărire nelimitată a alimentărilor";
+"store.feature.service" = "Jurnal service cu navigație la atelier";
+"store.feature.reminders" = "Memento-uri bazate pe kilometraj";
+"store.feature.export" = "Export PDF (combustibil, service, cheltuieli)";
+"store.feature.mileage" = "Jurnal kilometraj de afaceri";
+"store.feature.expenses" = "Alte cheltuieli (8 categorii)";
+"store.feature.icloud" = "Sincronizare iCloud pe toate dispozitivele";
+"store.feature.widget" = "Widget pe ecranul principal";
+
+/* Monetization */
+"tier.free" = "Gratuit";
+"tier.pro" = "Pro";
+"tier.business" = "Business";
+"tier.peryear" = "/ an";
+"tier.free.price" = "Gratuit";
+"tier.free.tag" = "Elementele de bază, pentru totdeauna";
+"tier.free.f1" = "Vehicule și alimentări nelimitate";
+"tier.free.f2" = "Memento-uri bazate pe dată";
+"tier.free.f3" = "Statistici și CO₂";
+"tier.pro.tag" = "Pentru șoferii serioși";
+"tier.business.tag" = "Pentru mașini de companie și taxe";
+"tier.business.inc" = "Tot ce este în Pro";
+"tier.unlock" = "Deblochează";
+"tier.subscribe" = "Abonează-te";
+"tier.owned" = "Activ";
+"tier.current.free" = "Planul curent";
+"settings.plan.upgrade" = "Apăsați pentru a vedea planurile";
+"settings.plan.active" = "Abonament activ · mulțumim!";
+"feat.service" = "Jurnal service";
+"feat.kmrem" = "Memento-uri bazate pe kilometraj";
+"feat.trip" = "Calculator cost călătorie";
+"feat.tire" = "Memento sezonier pentru anvelope";
+"feat.mileage" = "Jurnal kilometraj de afaceri";
+"feat.expenses" = "Alte cheltuieli";
+"feat.pdf" = "Export PDF (tot)";
+"nudge.pro" = "Aceasta este o funcție Pro. Deblocheaz-o cu o achiziție unică — al tău pentru totdeauna.";
+"nudge.business" = "Aceasta este o funcție Business. Planul anual deblochează toate instrumentele de afaceri și fiscale.";
+"nudge.buy.pro" = "Deblochează Pro – %@";
+"nudge.buy.business" = "Business – %@ / an";
+"nudge.seeall" = "Vezi toate planurile";
+
+/* Subscription disclosure */
+"sub.terms.title" = "%@ – %@ / an, se reînnoiește automat";
+"sub.terms.renewal" = "Abonamentul dvs. se reînnoiește automat cu 24 de ore înainte de sfârșitul perioadei, cu excepția cazului în care este anulat în prealabil. Contul dvs. este facturat pentru reînnoire în termen de 24 de ore înainte de sfârșitul perioadei. Vă puteți gestiona și anula abonamentul în setările contului App Store după achiziție.";
+"sub.terms.link" = "Termeni de utilizare";
+"sub.privacy.link" = "Politică de confidențialitate";
+
+/* Cost of ownership */
+"st.tco.title" = "Cost de proprietate";
+"st.tco.perkm" = "Cost pe distanță";
+"st.tco.total" = "Total";
+"st.tco.permonth" = "Med. lunară";
+"st.tco.fuel" = "Combustibil";
+"st.tco.service" = "Service";
+"st.tco.other" = "Altele";
+
+/* CSV */
+"done" = "Gata";
+"feat.csv" = "Export CSV";
+"csv.menu.pdf" = "Exportă ca PDF";
+"csv.menu.export" = "Exportă ca CSV";
+"csv.menu.import" = "Importă din CSV";
+"csv.export.title" = "Export CSV";
+"csv.export.desc" = "Descărcați jurnalul complet de alimentări ca fișier CSV – deschideți-l într-o foaie de calcul sau importați-l într-o altă aplicație.";
+"csv.export.rows" = "%d alimentări";
+"csv.import.title" = "Import CSV";
+"csv.import.desc" = "Alegeți un fișier CSV (de ex. un export dintr-o altă aplicație). Sunt necesare coloanele dată, kilometraj și volum.";
+"csv.import.into" = "În: %@";
+"csv.import.choose" = "Alegeți fișierul";
+"csv.import.parsed" = "%d rânduri citite";
+"csv.import.skipped" = "%d rânduri omise (incomplete)";
+"csv.import.range" = "Interval: %@ – %@";
+"csv.import.confirm" = "Importă %d înregistrări";
+"csv.import.done" = "%d înregistrări importate";
+"csv.import.empty" = "Nu s-au găsit rânduri valide. Coloane așteptate: dată, kilometraj, volum.";
+"csv.import.error.read" = "Fișierul nu a putut fi citit.";
+"csv.import.error.columns" = "Lipsește coloana necesară. Sunt necesare cel puțin dată, kilometraj și volum.";
+
+/* Siri Shortcut */
+"intent.logRefuel.title" = "Înregistrează alimentare";
+"intent.logRefuel.desc" = "Adaugă o nouă alimentare în FullyFilled.";
+"intent.logRefuel.short" = "Alimentare";
+"fuel.odometer.suggest" = "Estimat: %@";
+
+/* Delete */
+"veh.delete.body.count" = "\"%@\" și toate datele sale vor fi șterse permanent — %d înregistrări în total (alimentări, service-uri, memento-uri, călătorii, cheltuieli). Acest lucru nu poate fi anulat.";
+"undo.deleted" = "Șters";
+"undo.action" = "Anulare";
+
+/* Vignette */
+"rem.type.vignette" = "Rovinietă autostradă";
+
+/* Language */
+"settings.language" = "Limbă";
+"settings.lang.system" = "Sistem";
+
+"store.retry" = "Încearcă din nou";
+
+/* Currency converter */
+"fuel.converter.title" = "Convertor valutar";
+"fuel.converter.amount" = "Sumă";
+"fuel.converter.result" = "Convertit";
+"fuel.converter.use" = "Folosește ca preț unitar";
+"fuel.converter.disclaimer" = "Curs offline aproximativ — doar pentru referință.";
+"fuel.converter.total" = "Total plătit";
+"fuel.converter.unit.price" = "Preț unitar calculat";
+"fuel.converter.need.volume" = "Introduceți mai întâi cantitatea pentru a calcula prețul unitar.";
+"fuel.converter.rate.date" = "Data cursului: %@";
+"fuel.converter.offline" = "Curs offline aproximativ.";
+"fuel.converter.source" = "Sursă: frankfurter.app (BCE)";
+
+/* Mark reminder as done */
+"rs.done.confirm" = "Marcați \"%@\" ca finalizat?";
+"rs.done.confirm.action" = "Da, finalizat";
+
+/* Dual Energy hero */
+"hero.consumption" = "Consum mediu";
+"hero.status.ok" = "Pregătit";
+"hero.range" = "≈ %@ autonomie";
+
+/* EV-specific */
+"dash.monthly.charging" = "Această lună · încărcare";
+"fuel.new.ev" = "Încărcare nouă";
+"fuel.edit.ev" = "Editare încărcare";
+
+/* Document attachment */
+"attach.title" = "Document";
+"attach.add" = "Adăugare document";
+"attach.error.large" = "Fișier prea mare (max. 10 MB).";
+
+/* Delete reminder confirmation */
+"rem.delete.confirm" = "Ștergeți acest memento?";

@@ -1,0 +1,514 @@
+/* Tabs */
+"tab.overview" = "Pregled";
+"tab.reminders" = "Opomniki";
+"tab.service" = "Servis";
+"tab.stats" = "Statistika";
+
+/* Dashboard */
+"dash.consumption.current" = "Trenutna poraba";
+"dash.consumption.unit" = "l / 100 km";
+"dash.monthly.cost" = "Ta mesec · gorivo";
+"dash.avg.consumption" = "Pov. poraba / 100 km";
+"dash.recent" = "Zadnja polnjenja";
+"dash.all" = "Vse";
+"dash.empty" = "Za to vozilo še ni polnjenj.\nDotaknite se +, da dodate prvo.";
+"dash.urgent.overdue" = "Zamuda %d dni";
+"dash.urgent.upcoming" = "Čez %d dni · %@";
+
+/* Fuel form */
+"fuel.new" = "Novo polnjenje";
+"fuel.edit" = "Uredi polnjenje";
+"fuel.odometer" = "Kilometrski števec";
+"fuel.quantity" = "Količina";
+"fuel.unit.price" = "Cena na enoto";
+"fuel.date" = "Datum";
+"fuel.station" = "Postaja (neobvezno)";
+"fuel.total" = "Skupaj";
+"fuel.full.tank" = "Poln rezervoar";
+"fuel.full.tank.sub" = "za natančnejšo porabo";
+"fuel.save" = "Shrani polnjenje";
+"fuel.success" = "%@ · posodabljanje porabe";
+"fuel.unknown" = "Neznano";
+
+/* Reminder form */
+"rem.new" = "Nov opomnik";
+"rem.edit" = "Uredi opomnik";
+"rem.type" = "Vrsta";
+"rem.name" = "Ime";
+"rem.due" = "Rok";
+"rem.note" = "Opomba (neobvezno)";
+"rem.days.info" = "Čez %d dni · obvestilo 14 in 3 dni prej";
+"rem.save" = "Shrani opomnik";
+"rem.success" = "\"%@\" dodano";
+"rem.type.inspection" = "Tehnični pregled";
+"rem.type.service" = "Servis";
+"rem.type.insurance" = "Zavarovanje";
+
+/* Service form */
+"svc.new" = "Nov servisni zapis";
+"svc.edit" = "Uredi servis";
+"svc.desc" = "Opis dela";
+"svc.cost" = "Strošek";
+"svc.parts" = "Deli / podrobnosti";
+"svc.shop" = "Servis";
+"svc.save" = "Shrani servis";
+"svc.success" = "%@ zabeleženo";
+
+/* Vehicle form */
+"veh.new" = "Novo vozilo";
+"veh.edit" = "Uredi vozilo";
+"veh.name" = "Ime";
+"veh.trim" = "Izvedba (neobvezno)";
+"veh.fuel" = "Vrsta goriva";
+"veh.plate" = "Registrska tablica";
+"veh.km" = "Kilometrski števec";
+"veh.tank" = "Prostornina rezervoarja (izbirno)";
+"veh.tank.hint" = "Vnos izboljša doseg in natančnost ravni goriva.";
+"veh.battery" = "Zmogljivost baterije (izbirno)";
+"veh.battery.hint" = "Vnos izboljša doseg in natančnost stanja napolnjenosti.";
+"veh.color" = "Barva";
+"veh.add" = "Dodaj vozilo";
+"veh.save" = "Shrani spremembe";
+"veh.delete" = "Izbriši vozilo";
+"veh.delete.confirm" = "Izbrišem to vozilo?";
+"veh.delete.action" = "Izbriši z vsemi zapisi";
+"veh.delete.body" = "Polnjenja, opomniki in servisni zapisi bodo prav tako izbrisani.";
+"veh.delete.msg" = "Vsa polnjenja, opomniki in servisni zapisi za %@ bodo prav tako izbrisani.";
+"veh.success" = "%@ shranjeno";
+
+/* Fuel kinds */
+"fk.petrol" = "Bencin";
+"fk.diesel" = "Dizel";
+"fk.electric" = "Električno";
+"fk.hybrid" = "Hibrid";
+
+/* Log screen */
+"log.title" = "Polnjenja";
+"log.empty" = "Dotaknite se +, da dodate prvo.";
+
+/* Reminders screen */
+"rs.title" = "Opomniki";
+"rs.empty" = "Pregled, servis ali zavarovanje – dotaknite se +.";
+"rs.overdue" = "%d dni zamude";
+"rs.days" = "%d dni";
+"rs.notif.title" = "Obvestila onemogočena";
+"rs.notif.body" = "Omogočite v Nastavitvah za obvestila pred roki.";
+
+/* Service screen */
+"ss.title" = "Servisni dnevnik";
+"ss.total" = "Skupni stroški servisa";
+
+/* Stats */
+"st.title" = "Statistika";
+"st.consumption" = "Poraba (l/100 km)";
+"st.cost" = "Mesečni stroški (€)";
+"st.empty" = "Ni dovolj podatkov za graf.";
+
+/* No vehicle */
+"nv.title" = "Ni vozila";
+"nv.body" = "Dodajte vozilo, da začnete beležiti.";
+"nv.button" = "Dodaj vozilo";
+"nv.inline" = "Najprej dodajte vozilo na zavihku Pregled.";
+
+/* Vehicle switcher */
+"sw.title" = "Vozila";
+"sw.add" = "Dodaj novo vozilo";
+
+/* Context menu */
+"action.edit" = "Uredi";
+"action.delete" = "Izbriši";
+
+/* Shared */
+"saved" = "Shranjeno";
+"cancel" = "Prekliči";
+
+/* Notifications */
+"notif.14" = "Čez 14 dni – %@";
+"notif.3" = "Le še 3 dni! Rok: %@";
+
+/* Settings */
+"settings.title" = "Nastavitve";
+"settings.units" = "Enote";
+"settings.distance" = "Razdalja";
+"settings.consumption" = "Poraba";
+"settings.volume" = "Prostornina";
+"settings.currency" = "Simbol valute";
+"settings.about" = "O aplikaciji";
+"settings.version" = "Različica";
+"unit.km" = "Kilometer (km)";
+"unit.mi" = "Milja (mi)";
+"unit.l100km" = "l / 100 km  (standard EU)";
+"unit.mpgus" = "mpg US  (ZDA)";
+"unit.mpguk" = "mpg UK  (Imperial)";
+"unit.kml" = "km / l  (Japonska / del EU)";
+"unit.liter" = "Liter (l)";
+"unit.galus" = "US galona";
+"unit.galuk" = "UK galona";
+"st.consumption.label" = "Poraba";
+"st.cost.label" = "Mesečni stroški";
+
+/* Receipt photo */
+"receipt.title" = "Račun / fotografija";
+"receipt.add" = "Dodaj fotografijo";
+"receipt.source.title" = "Vir fotografije";
+"receipt.camera" = "Kamera";
+"receipt.library" = "Knjižnica fotografij";
+"receipt.share" = "Deli";
+"receipt.tap.hint" = "Dotaknite se za ogled · stisnite za povečavo";
+
+/* PDF Export */
+"export.title" = "Izvoz PDF";
+"export.period" = "Obdobje";
+"export.weekly" = "Tedensko";
+"export.monthly" = "Mesečno";
+"export.yearly" = "Letno";
+"export.custom" = "Po meri";
+"export.custom.from" = "Datum od";
+"export.custom.to" = "Datum do";
+"export.type" = "Vsebina";
+"export.type.fuel" = "Polnjenja";
+"export.type.service" = "Servis";
+"export.type.combined" = "Oboje";
+"export.options" = "Možnosti";
+"export.receipts" = "Vključi fotografije računov";
+"export.receipts.sub" = "JPEG slike vgrajene v PDF";
+"export.generate" = "Ustvari PDF";
+"export.generating" = "Ustvarjanje…";
+"export.share" = "Deli / Shrani";
+"export.regenerate" = "Generiraj znova";
+"export.empty" = "Ni podatkov za izbrano obdobje.";
+"export.error" = "Generiranje PDF ni uspelo. Poskusite znova.";
+"export.total" = "Skupaj";
+"export.sum.count" = "Polnjenja";
+"export.sum.volume" = "Skupna prostornina";
+"export.sum.cost" = "Skupni stroški";
+"export.sum.avg" = "Pov. poraba";
+"export.sum.svc.count" = "Servisni zapisi";
+"export.sum.svc.cost" = "Skupni stroški servisa";
+"export.pdf.generated" = "Generirano: %@";
+"export.language" = "Jezik";
+"export.preview" = "Predogled";
+
+/* Service – workshop contact */
+"svc.phone" = "Telefonska številka";
+"svc.address" = "Naslov";
+"svc.call" = "Pokliči";
+"svc.map" = "Zemljevid";
+"svc.detail.title" = "Podrobnosti servisa";
+
+/* Odometer-based reminders */
+"rem.type.oil" = "Menjava olja";
+"rem.type.tire" = "Menjava pnevmatik";
+"rem.type.airfilter" = "Zračni filter";
+"rem.type.brakes" = "Zavorne ploščice";
+"rem.type.timing" = "Zobati jermen";
+"rem.trigger" = "Sprožilec opomnika";
+"rem.trigger.date" = "Datum";
+"rem.trigger.km" = "Kilometrski števec";
+"rem.trigger.both" = "Oboje";
+"rem.km.last" = "Zadnji servis pri";
+"rem.km.interval" = "Ponavljaj vsakih";
+"rem.km.warning" = "Opozori pred";
+"rem.km.preview" = "Naslednji rok %d · ostalo %d %@";
+"rs.km.remaining" = "Čez %d km";
+"rs.km.overdue" = "Zamuda %d km";
+"dash.urgent.km.overdue" = "Zamuda %d km";
+"dash.urgent.km.upcoming" = "V %d km";
+"notif.km.warning" = "Ostalo %d km – kmalu servis!";
+"notif.km.overdue" = "%d km preko servisnega intervala";
+
+/* Widget */
+"widget.desc" = "Poraba, mesečni stroški in opomniki.";
+"widget.updated" = "Posodobljeno";
+"widget.allclear" = "Vse v redu";
+
+/* Trip Cost Calculator */
+"trip.title" = "Kalkulator stroškov potovanja";
+"trip.section.route" = "Pot";
+"trip.section.fuel" = "Gorivo";
+"trip.section.extras" = "Dodatni stroški";
+"trip.distance" = "Razdalja";
+"trip.consumption" = "Poraba";
+"trip.fuel.price" = "Cena goriva";
+"trip.use.avg" = "Uporabi povprečno porabo";
+"trip.toll" = "Avtocesta / cestnina";
+"trip.parking" = "Parkiranje";
+"trip.other" = "Drugo";
+"trip.hint" = "Vnesite razdaljo za prikaz rezultata.";
+"trip.result.title" = "Pot";
+"trip.result.total" = "Skupni stroški";
+"trip.result.fuel.detail" = "%@ × %@";
+"trip.result.per.km" = "Strošek na km";
+"trip.reset" = "Ponastavi";
+
+/* Business Mileage Log */
+"mileage.title" = "Dnevnik kilometrine";
+"mileage.new" = "Novo službeno potovanje";
+"mileage.edit" = "Uredi potovanje";
+"mileage.add" = "Dodaj potovanje";
+"mileage.save" = "Shrani potovanje";
+"mileage.update" = "Shrani spremembe";
+"mileage.saved" = "Shranjeno · %@";
+"mileage.purpose" = "Namen";
+"mileage.from" = "Od";
+"mileage.to" = "Do";
+"mileage.from.hint" = "npr. Pisarna, Ljubljana";
+"mileage.to.hint" = "npr. Stranka, Maribor";
+"mileage.distance" = "Razdalja (v eno smer)";
+"mileage.return" = "Povratek";
+"mileage.return.label" = "Povratek";
+"mileage.rate" = "Stopnja za km";
+"mileage.total.km" = "Skupaj km";
+"mileage.total.amount" = "Odbitno";
+"mileage.this.month" = "Ta mesec";
+"mileage.preview.km" = "Obračunani km";
+"mileage.preview.amount" = "Znesek";
+"mileage.billable" = "Obračunljivo";
+"mileage.amount" = "Znesek";
+"mileage.route" = "Pot";
+"mileage.rate.label" = "Stopnja za km";
+"mileage.empty.title" = "Ni zabeleženih potovanj";
+"mileage.empty.body" = "Beležite službena potovanja za izračun davčnih olajšav.";
+"mileage.export.title" = "Izvoz dnevnika kilometrine";
+"mileage.export.count" = "%d potovanj v izbranem obdobju";
+"mileage.export.count.label" = "Potovanja";
+"mileage.preset.client" = "Obisk stranke";
+"mileage.preset.office" = "Pisarna";
+"mileage.preset.meeting" = "Sestanek";
+"mileage.preset.training" = "Usposabljanje";
+"mileage.preset.delivery" = "Dostava";
+"settings.mileage" = "Kilometrina";
+"settings.mileage.rate" = "Stopnja za km";
+"settings.mileage.presets" = "Po državah";
+"settings.mileage.custom" = "Lastna stopnja";
+"settings.mileage.custom.header" = "Vnesite ročno";
+
+/* Expense log */
+"exp.title" = "Stroški";
+"exp.new" = "Nov strošek";
+"exp.edit" = "Uredi strošek";
+"exp.add" = "Dodaj strošek";
+"exp.save" = "Shrani strošek";
+"exp.update" = "Shrani spremembe";
+"exp.saved" = "Shranjeno · %@";
+"exp.category" = "Kategorija";
+"exp.title.label" = "Naslov";
+"exp.amount" = "Znesek";
+"exp.empty.title" = "Ni zabeleženih stroškov";
+"exp.empty.body" = "Parkiranje, zavarovanje, vinjete – vsi stroški vozila na enem mestu.";
+"exp.filter.all" = "Vse";
+"exp.filter.empty" = "V tej kategoriji ni stroškov.";
+"exp.sum.year" = "To leto";
+"exp.sum.month" = "Ta mesec";
+"exp.export.title" = "Izvoz stroškov";
+"exp.export.count" = "%d stroškov v izbranem obdobju";
+"exp.cat.parking" = "Parkiranje";
+"exp.cat.insurance" = "Zavarovanje";
+"exp.cat.vignette" = "Vinjeta";
+"exp.cat.carwash" = "Avtopralnica";
+"exp.cat.tire" = "Pnevmatike";
+"exp.cat.tax" = "Davek / dajatev";
+"exp.cat.repair" = "Popravilo";
+"exp.cat.other" = "Drugo";
+
+/* CO₂ */
+"dash.monthly.co2" = "Mesečni CO₂";
+"st.co2.avg" = "Pov. CO₂/km";
+"st.co2.above" = "%d g/km nad povp. EU";
+"st.co2.below" = "%d g/km pod povp. EU";
+"st.co2.total.year" = "Skupni CO₂ to leto";
+"st.co2.monthly" = "Mesečne emisije CO₂ (kg)";
+
+/* Stats breakdown */
+"st.gran" = "Razčlenitev";
+"st.gran.weekly" = "Tedensko";
+"st.gran.monthly" = "Mesečno";
+"st.gran.yearly" = "Letno";
+
+/* Seasonal tire reminder */
+"settings.tire" = "Menjava pnevmatik";
+"settings.tire.title" = "Sezonski opomnik";
+"settings.tire.dates" = "Datumi obvestil";
+"settings.tire.winter" = "Prehod na zimske pnevmatike";
+"settings.tire.summer" = "Prehod na letne pnevmatike";
+"settings.tire.footer" = "Pošlje obvestilo enkrat letno ob 9:00.";
+"notif.tire.winter.title" = "🔵 Čas za prehod na zimske pnevmatike";
+"notif.tire.winter.body" = "Sezona zimskih pnevmatik se je začela – ne zamudite!";
+"notif.tire.summer.title" = "🌞 Čas za prehod nazaj na letne pnevmatike";
+"notif.tire.summer.body" = "Bliža se poletje – zamenjajte pnevmatike!";
+
+/* Refuel prediction */
+"dash.range.title" = "Oc. doseg";
+"dash.range.days" = "Polnjenje čez";
+"dash.range.days.val" = "%d dni";
+"dash.range.today" = "Danes";
+"dash.range.level" = "Oc. raven rezervoarja";
+"dash.range.low" = "Kmalu polnjenje!";
+"notif.refuel.title" = "⛽ Čas za kmalu polnjenje";
+"notif.refuel.body" = "Oc. doseg: ~%d km – %@ je morda skoraj prazen.";
+
+/* Sale package */
+"sale.title" = "Prodajni paket";
+"sale.context" = "Prodajni paket";
+"sale.optional" = "(neobvezno)";
+"sale.seller.section" = "Podatki prodajalca";
+"sale.seller.name" = "Ime";
+"sale.seller.phone" = "Telefon";
+"sale.seller.email" = "E-pošta";
+"sale.generate" = "Generiraj PDF";
+"sale.share" = "Deli / Pošlji";
+"sale.preview.section" = "Vsebina dokumenta";
+"sale.preview.refuels" = "Polnjenja";
+"sale.preview.service" = "Servisni dnevnik";
+"sale.preview.records" = "zapisov";
+"sale.preview.fuel.cost" = "Skupni stroški goriva";
+"sale.preview.svc.cost" = "Skupni stroški servisa";
+"sale.preview.expenses" = "Drugi stroški";
+"sale.preview.grand.total" = "Skupna vsota";
+"sale.sum.refuels" = "Skupno polnjenj";
+"sale.sum.fuel.cost" = "Strošek goriva";
+"sale.last.12" = "zadnjih 12";
+"sale.more.entries" = "+ %d več zapisov";
+
+/* StoreKit / Paywall */
+"store.title" = "FullyFilled Pro";
+"store.subtitle" = "Enkraten nakup · Za vedno vaš · Brez oglasov";
+"store.buy" = "Dobi FullyFilled Pro";
+"store.onetime" = "enkratno · doživljenjski dostop";
+"store.restore" = "Obnovi nakup";
+"store.locked" = "Potreben nakup";
+"store.unavailable" = "Izdelek trenutno ni na voljo.";
+"store.legal" = "Nakup je povezan z vašim Apple ID. Dotaknite se Obnovi nakup za obnovitev prejšnjega nakupa.";
+"store.error.unverified" = "Preverjanje nakupa ni uspelo. Poskusite znova.";
+"store.feature.fuel" = "Neomejeno sledenje polnjenj";
+"store.feature.service" = "Servisni dnevnik z navigacijo do servisa";
+"store.feature.reminders" = "Opomniki na podlagi kilometrov";
+"store.feature.export" = "Izvoz PDF (gorivo, servis, stroški)";
+"store.feature.mileage" = "Dnevnik službene kilometrine";
+"store.feature.expenses" = "Drugi stroški (8 kategorij)";
+"store.feature.icloud" = "Sinhronizacija iCloud na vseh napravah";
+"store.feature.widget" = "Pripomoček za začetni zaslon";
+
+/* Monetization */
+"tier.free" = "Brezplačno";
+"tier.pro" = "Pro";
+"tier.business" = "Business";
+"tier.peryear" = "/ leto";
+"tier.free.price" = "Brezplačno";
+"tier.free.tag" = "Osnove, za vedno";
+"tier.free.f1" = "Neomejena vozila in polnjenja";
+"tier.free.f2" = "Opomniki na podlagi datuma";
+"tier.free.f3" = "Statistika in CO₂";
+"tier.pro.tag" = "Za resne voznike";
+"tier.business.tag" = "Za službena vozila in davke";
+"tier.business.inc" = "Vse iz Pro";
+"tier.unlock" = "Odkleni";
+"tier.subscribe" = "Naroči se";
+"tier.owned" = "Aktivno";
+"tier.current.free" = "Trenutni paket";
+"settings.plan.upgrade" = "Dotaknite se za prikaz paketov";
+"settings.plan.active" = "Aktivna naročnina · hvala!";
+"feat.service" = "Servisni dnevnik";
+"feat.kmrem" = "Opomniki na podlagi kilometrov";
+"feat.trip" = "Kalkulator stroškov potovanja";
+"feat.tire" = "Sezonski opomnik za pnevmatike";
+"feat.mileage" = "Dnevnik službene kilometrine";
+"feat.expenses" = "Drugi stroški";
+"feat.pdf" = "Izvoz PDF (vse)";
+"nudge.pro" = "To je funkcija Pro. Odklenite jo z enkratnim nakupom — za vedno vaša.";
+"nudge.business" = "To je funkcija Business. Letni paket odklene vsa poslovna in davčna orodja.";
+"nudge.buy.pro" = "Odkleni Pro – %@";
+"nudge.buy.business" = "Business – %@ / leto";
+"nudge.seeall" = "Prikaži vse pakete";
+
+/* Subscription disclosure */
+"sub.terms.title" = "%@ – %@ / leto, samodejna obnova";
+"sub.terms.renewal" = "Vaša naročnina se samodejno obnovi 24 ur pred koncem obdobja, razen če je predčasno preklicana. Vaš račun se zaračuna za obnovitev v 24 urah pred koncem obdobja. Naročnino lahko upravljate in prekličete v nastavitvah računa App Store po nakupu.";
+"sub.terms.link" = "Pogoji uporabe";
+"sub.privacy.link" = "Politika zasebnosti";
+
+/* Cost of ownership */
+"st.tco.title" = "Stroški lastništva";
+"st.tco.perkm" = "Strošek na razdaljo";
+"st.tco.total" = "Skupaj";
+"st.tco.permonth" = "Pov. mesečno";
+"st.tco.fuel" = "Gorivo";
+"st.tco.service" = "Servis";
+"st.tco.other" = "Drugo";
+
+/* CSV */
+"done" = "Končano";
+"feat.csv" = "Izvoz CSV";
+"csv.menu.pdf" = "Izvozi kot PDF";
+"csv.menu.export" = "Izvozi kot CSV";
+"csv.menu.import" = "Uvozi iz CSV";
+"csv.export.title" = "Izvozi CSV";
+"csv.export.desc" = "Prenesite celoten dnevnik polnjenj kot datoteko CSV – odprite v preglednici ali uvozite v drugo aplikacijo.";
+"csv.export.rows" = "%d polnjenj";
+"csv.import.title" = "Uvozi CSV";
+"csv.import.desc" = "Izberite datoteko CSV (npr. izvoz iz druge aplikacije). Potrebni so stolpci datum, kilometrski števec in količina.";
+"csv.import.into" = "V: %@";
+"csv.import.choose" = "Izberi datoteko";
+"csv.import.parsed" = "Prebrano %d vrstic";
+"csv.import.skipped" = "Preskočenih %d vrstic (nepopolne)";
+"csv.import.range" = "Obseg: %@ – %@";
+"csv.import.confirm" = "Uvozi %d zapisov";
+"csv.import.done" = "Uvoženih %d zapisov";
+"csv.import.empty" = "Ni veljavnih vrstic. Pričakovani stolpci: datum, kilometrski števec, količina.";
+"csv.import.error.read" = "Datoteke ni mogoče prebrati.";
+"csv.import.error.columns" = "Manjka obvezni stolpec. Potrebni so vsaj datum, kilometrski števec in količina.";
+
+/* Siri Shortcut */
+"intent.logRefuel.title" = "Zabeleži polnjenje";
+"intent.logRefuel.desc" = "Dodaj novo polnjenje v FullyFilled.";
+"intent.logRefuel.short" = "Polnjenje";
+"fuel.odometer.suggest" = "Ocenjeno: %@";
+
+/* Delete */
+"veh.delete.body.count" = "\"%@\" in vsi njegovi podatki bodo trajno izbrisani — skupaj %d zapisov (polnjenja, servisi, opomniki, potovanja, stroški). Tega ni mogoče razveljaviti.";
+"undo.deleted" = "Izbrisano";
+"undo.action" = "Razveljavi";
+
+/* Vignette */
+"rem.type.vignette" = "Avtocestna vinjeta";
+
+/* Language */
+"settings.language" = "Jezik";
+"settings.lang.system" = "Sistemski";
+
+"store.retry" = "Poskusi znova";
+
+/* Currency converter */
+"fuel.converter.title" = "Pretvornik valut";
+"fuel.converter.amount" = "Znesek";
+"fuel.converter.result" = "Pretvorjeno";
+"fuel.converter.use" = "Uporabi kot ceno na enoto";
+"fuel.converter.disclaimer" = "Približen tečaj brez povezave — samo informativno.";
+"fuel.converter.total" = "Skupaj plačano";
+"fuel.converter.unit.price" = "Izračunana cena na enoto";
+"fuel.converter.need.volume" = "Najprej vnesite količino za izračun cene na enoto.";
+"fuel.converter.rate.date" = "Datum tečaja: %@";
+"fuel.converter.offline" = "Približen tečaj brez povezave.";
+"fuel.converter.source" = "Vir: frankfurter.app (ECB)";
+
+/* Mark reminder as done */
+"rs.done.confirm" = "Označi \"%@\" kot opravljeno?";
+"rs.done.confirm.action" = "Da, opravljeno";
+
+/* Dual Energy hero */
+"hero.consumption" = "Povprečna poraba";
+"hero.status.ok" = "Pripravljeno";
+"hero.range" = "≈ %@ doseg";
+
+/* EV-specific */
+"dash.monthly.charging" = "Ta mesec · polnjenje";
+"fuel.new.ev" = "Novo polnjenje";
+"fuel.edit.ev" = "Uredi polnjenje";
+
+/* Document attachment */
+"attach.title" = "Dokument";
+"attach.add" = "Dodaj dokument";
+"attach.error.large" = "Datoteka je prevelika (najv. 10 MB).";
+
+/* Delete reminder confirmation */
+"rem.delete.confirm" = "Izbrišem ta opomnik?";
