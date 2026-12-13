@@ -20,3 +20,6 @@ Products/
 
 # Build
 build/
+
+# Local outputs
+Screenshots/
