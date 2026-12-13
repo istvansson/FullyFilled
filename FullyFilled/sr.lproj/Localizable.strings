@@ -512,3 +512,38 @@
 
 /* Delete reminder confirmation */
 "rem.delete.confirm" = "Obrisati ovaj podsetnik?";
+
+/* ── 2026-11: Fahrtenbuch, §57a-kalkulátor, jogi linkek ── */
+"settings.legal" = "Pravne informacije";
+"settings.legal.privacy" = "Politika privatnosti";
+"settings.legal.terms" = "Uslovi korišćenja (EULA)";
+"settings.legal.imprint" = "Impressum";
+"trip.partner" = "Poslovni partner";
+"trip.partner.hint" = "npr. Müller Logistik GmbH";
+"trip.odo.start" = "Kilometraža na polasku";
+"trip.odo.end" = "Kilometraža na dolasku";
+"trip.odo.hint" = "Sa kilometražom na polasku i dolasku, dnevnik ispunjava ono što poreska uprava očekuje.";
+"trip.odo.invalid" = "Kilometraža na dolasku mora biti veća od one na polasku.";
+"trip.flag.late" = "Naknadno uneto";
+"trip.flag.edited" = "Izmenjeno";
+"trip.changelog.title" = "Istorija izmena";
+"trip.changelog.when" = "Izmenjeno";
+"trip.changelog.field" = "Polje";
+"trip.changelog.old" = "Pre";
+"trip.changelog.new" = "Posle";
+"mileage.cap.warning" = "Ove godine prelazite neoporezivi godišnji limit od 30.000 km za %@. Naknada za dodatne kilometre nije neoporeziva.";
+"mileage.export.disclaimer" = "Napravljeno u FullyFilled. Samo informativno – nije poreski savet. Naknadno unete ili izmenjene vožnje navedene su sa istorijom izmena.";
+"pickerl.calc.button" = "Izračunajte datum §57a";
+"pickerl.title" = "Datum §57a";
+"pickerl.firstreg" = "Prva registracija";
+"pickerl.rule.current" = "Trenutno pravilo (3-2-1)";
+"pickerl.rule.reform" = "Od 19. maja 2027. (4-2-2-2-1)";
+"pickerl.due" = "Dospeva";
+"pickerl.earliest" = "Pregled moguć od";
+"pickerl.grace" = "Tolerancija do";
+"pickerl.validuntil" = "Najkasnije do";
+"pickerl.applies.current" = "Ovaj datum je pre 19. maja 2027. – važi trenutno pravilo.";
+"pickerl.applies.transition" = "Ovaj datum pada posle reforme. Prelazna pravila za postojeća vozila se još preciziraju, pa podsetnik iz predostrožnosti koristi raniji datum.";
+"pickerl.disclaimer" = "Samo informativno. Merodavan je datum na nalepnici na vetrobranu.";
+"pickerl.use" = "Koristi ovaj datum";
+"pickerl.reminder.title" = "Tehnički pregled §57a (Pickerl)";

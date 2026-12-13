@@ -512,3 +512,38 @@
 
 /* Delete reminder confirmation */
 "rem.delete.confirm" = "Usunąć to przypomnienie?";
+
+/* ── 2026-11: Fahrtenbuch, §57a-kalkulátor, jogi linkek ── */
+"settings.legal" = "Informacje prawne";
+"settings.legal.privacy" = "Polityka prywatności";
+"settings.legal.terms" = "Warunki korzystania (EULA)";
+"settings.legal.imprint" = "Impressum";
+"trip.partner" = "Partner biznesowy";
+"trip.partner.hint" = "np. Müller Logistik GmbH";
+"trip.odo.start" = "Licznik na początku";
+"trip.odo.end" = "Licznik na końcu";
+"trip.odo.hint" = "Ze stanem licznika na początku i końcu jazdy ewidencja spełnia oczekiwania urzędu skarbowego.";
+"trip.odo.invalid" = "Stan końcowy musi być wyższy niż początkowy.";
+"trip.flag.late" = "Wpisano później";
+"trip.flag.edited" = "Zmieniono";
+"trip.changelog.title" = "Historia zmian";
+"trip.changelog.when" = "Data zmiany";
+"trip.changelog.field" = "Pole";
+"trip.changelog.old" = "Przed";
+"trip.changelog.new" = "Po";
+"mileage.cap.warning" = "W tym roku przekraczasz roczny limit zwolniony z podatku 30 000 km o %@. Zwrot za dodatkowe kilometry nie jest zwolniony z podatku.";
+"mileage.export.disclaimer" = "Utworzono w FullyFilled. Wyłącznie informacyjnie – to nie jest doradztwo podatkowe. Przejazdy wpisane później lub zmienione są pokazane z historią zmian.";
+"pickerl.calc.button" = "Oblicz termin §57a";
+"pickerl.title" = "Termin §57a";
+"pickerl.firstreg" = "Pierwsza rejestracja";
+"pickerl.rule.current" = "Obecna zasada (3-2-1)";
+"pickerl.rule.reform" = "Od 19 maja 2027 (4-2-2-2-1)";
+"pickerl.due" = "Termin";
+"pickerl.earliest" = "Przegląd możliwy od";
+"pickerl.grace" = "Okres tolerancji do";
+"pickerl.validuntil" = "Najpóźniej do";
+"pickerl.applies.current" = "Ten termin przypada przed 19 maja 2027 – obowiązuje obecna zasada.";
+"pickerl.applies.transition" = "Ten termin przypada po reformie. Zasady przejściowe dla istniejących aut są jeszcze doprecyzowywane, więc przypomnienie dla bezpieczeństwa używa wcześniejszej daty.";
+"pickerl.disclaimer" = "Wyłącznie informacyjnie. Wiążąca jest data na naklejce na przedniej szybie.";
+"pickerl.use" = "Użyj tej daty";
+"pickerl.reminder.title" = "Przegląd §57a (Pickerl)";

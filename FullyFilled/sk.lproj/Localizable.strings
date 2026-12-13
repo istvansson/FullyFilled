@@ -512,3 +512,38 @@
 
 /* Delete reminder confirmation */
 "rem.delete.confirm" = "Vymazať túto pripomienku?";
+
+/* ── 2026-11: Fahrtenbuch, §57a-kalkulátor, jogi linkek ── */
+"settings.legal" = "Právne informácie";
+"settings.legal.privacy" = "Zásady ochrany súkromia";
+"settings.legal.terms" = "Podmienky používania (EULA)";
+"settings.legal.imprint" = "Impressum";
+"trip.partner" = "Obchodný partner";
+"trip.partner.hint" = "napr. Müller Logistik GmbH";
+"trip.odo.start" = "Stav tachometra na začiatku";
+"trip.odo.end" = "Stav tachometra na konci";
+"trip.odo.hint" = "So stavom tachometra na začiatku a na konci jazdy spĺňa kniha jázd požiadavky daňového úradu.";
+"trip.odo.invalid" = "Konečný stav musí byť vyšší ako počiatočný.";
+"trip.flag.late" = "Zapísané dodatočne";
+"trip.flag.edited" = "Upravené";
+"trip.changelog.title" = "História zmien";
+"trip.changelog.when" = "Zmenené dňa";
+"trip.changelog.field" = "Pole";
+"trip.changelog.old" = "Pred";
+"trip.changelog.new" = "Po";
+"mileage.cap.warning" = "Tento rok prekračujete ročný oslobodený limit 30 000 km o %@. Náhrada za kilometre navyše nie je oslobodená od dane.";
+"mileage.export.disclaimer" = "Vytvorené vo FullyFilled. Len na informáciu – nejde o daňové poradenstvo. Dodatočne zapísané alebo upravené jazdy sú uvedené s históriou zmien.";
+"pickerl.calc.button" = "Vypočítať termín §57a";
+"pickerl.title" = "Termín §57a";
+"pickerl.firstreg" = "Prvá registrácia";
+"pickerl.rule.current" = "Súčasné pravidlo (3-2-1)";
+"pickerl.rule.reform" = "Od 19. mája 2027 (4-2-2-2-1)";
+"pickerl.due" = "Splatné";
+"pickerl.earliest" = "Kontrola možná od";
+"pickerl.grace" = "Tolerancia do";
+"pickerl.validuntil" = "Najneskôr do";
+"pickerl.applies.current" = "Tento termín je pred 19. májom 2027 – platí súčasné pravidlo.";
+"pickerl.applies.transition" = "Tento termín pripadá na obdobie po reforme. Prechodné pravidlá pre existujúce autá sa ešte spresňujú, preto pripomienka pre istotu použije skorší dátum.";
+"pickerl.disclaimer" = "Len na informáciu. Záväzný je dátum na nálepke na čelnom skle.";
+"pickerl.use" = "Použiť tento dátum";
+"pickerl.reminder.title" = "Technická kontrola §57a (Pickerl)";
