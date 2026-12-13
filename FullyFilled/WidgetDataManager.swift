@@ -4,11 +4,9 @@ import WidgetKit
 // =====================================================================
 // MARK: - App Group azonosító
 // =====================================================================
-// ⚠️ Ezt az értéket a sajátodra kell cserélni:
-// Xcode → Project → Signing & Capabilities → + Capability → App Groups
-// → Add container: group.YOURBUNDLEID.fullyfilled
-// Ugyanezt add hozzá a FullyFilledWidget targethez is.
-let appGroupID = "group.com.yourapp.fullyfilled"
+// Ugyanez az App Group szerepel a FullyFilled.entitlements-ben és a
+// FullyFilledWidget target entitlements-ében is (lásd VALTOZASOK_HU.md).
+let appGroupID = "group.com.lakatos.fullyfilled"
 
 // =====================================================================
 // MARK: - Widget adat-snapshot (Codable, JSON-ben tárolva)
@@ -32,6 +30,12 @@ struct WidgetSnapshot: Codable {
 
     // Frissítés ideje
     var updatedAt: Date
+
+    // A felhasználó mértékegységére / pénznemére formázott szövegek
+    // (opcionálisak, így a régebbi snapshotok is dekódolhatók).
+    var consumptionDisplay: String? = nil   // pl. "8.2"
+    var consumptionUnitLabel: String? = nil // pl. "l/100km", "mpg", "kWh/100km"
+    var monthlyCostDisplay: String? = nil   // pl. "€138.00"
 
     // ── Üres állapot (nincs jármű) ─────────────────────────────
     static let empty = WidgetSnapshot(
@@ -58,6 +62,11 @@ struct WidgetDataManager {
             save(.empty); return
         }
         let nextReminder = v.remindersSorted.first
+        let units = UnitPreferences()
+        let consValue = v.isElectric ? Fmt.consumptionValueEV(v.lastConsumption, units)
+                                     : Fmt.consumptionValue(v.lastConsumption, units)
+        let consLabel = v.isElectric ? Fmt.consumptionLabelEV(units)
+                                     : units.consumptionUnit.shortLabel
 
         let snapshot = WidgetSnapshot(
             vehicleName:          v.name,
@@ -75,7 +84,10 @@ struct WidgetDataManager {
                 $0.status(currentKm: v.currentKm) == .overdue
             } ?? false,
             reminderTypeRaw:      nextReminder?.type.rawValue,
-            updatedAt:            Date()
+            updatedAt:            Date(),
+            consumptionDisplay:   consValue,
+            consumptionUnitLabel: consLabel,
+            monthlyCostDisplay:   Fmt.currency(v.monthlyFuelCost, units)
         )
         save(snapshot)
     }
