@@ -104,17 +104,49 @@ final class Vehicle {
     /// (CloudKit-kompatibilis: opcionális, alapérték nil.)
     var tankCapacityL: Double? = nil
 
+    /// Első forgalomba helyezés (Erstzulassung) — a §57a-esedékesség számításához.
+    /// Opcionális, alapérték nil (CloudKit-kompatibilis).
+    var firstRegistration: Date? = nil
+
     // Egy jármű törlése kaszkádként viszi a hozzá tartozó bejegyzéseket.
-    @Relationship(deleteRule: .cascade, inverse: \FuelEntry.vehicle)
-    var fuelEntries: [FuelEntry] = []
-    @Relationship(deleteRule: .cascade, inverse: \Reminder.vehicle)
-    var reminders: [Reminder] = []
-    @Relationship(deleteRule: .cascade, inverse: \ServiceRecord.vehicle)
-    var services: [ServiceRecord] = []
-    @Relationship(deleteRule: .cascade, inverse: \BusinessTrip.vehicle)
-    var businessTrips: [BusinessTrip] = []
-    @Relationship(deleteRule: .cascade, inverse: \Expense.vehicle)
-    var expenses: [Expense] = []
+    //
+    // CLOUDKIT: a CloudKit-szinkron csak OPCIONÁLIS relációkat fogad el. A korábbi
+    // nem-opcionális tömbök miatt a CloudKit-os ModelContainer létrehozása hibára
+    // futott, és az app csendben a helyi tárolóra esett vissza (a szinkron sosem
+    // működött volna). A tárolt relációk ezért opcionálisak (`…Rel`), az
+    // `originalName` megőrzi a meglévő helyi adatokat, a régi nevű számított
+    // tulajdonságok pedig változatlan API-t adnak a kód többi részének.
+    @Relationship(deleteRule: .cascade, originalName: "fuelEntries", inverse: \FuelEntry.vehicle)
+    var fuelEntriesRel: [FuelEntry]? = []
+    @Relationship(deleteRule: .cascade, originalName: "reminders", inverse: \Reminder.vehicle)
+    var remindersRel: [Reminder]? = []
+    @Relationship(deleteRule: .cascade, originalName: "services", inverse: \ServiceRecord.vehicle)
+    var servicesRel: [ServiceRecord]? = []
+    @Relationship(deleteRule: .cascade, originalName: "businessTrips", inverse: \BusinessTrip.vehicle)
+    var businessTripsRel: [BusinessTrip]? = []
+    @Relationship(deleteRule: .cascade, originalName: "expenses", inverse: \Expense.vehicle)
+    var expensesRel: [Expense]? = []
+
+    var fuelEntries: [FuelEntry] {
+        get { fuelEntriesRel ?? [] }
+        set { fuelEntriesRel = newValue }
+    }
+    var reminders: [Reminder] {
+        get { remindersRel ?? [] }
+        set { remindersRel = newValue }
+    }
+    var services: [ServiceRecord] {
+        get { servicesRel ?? [] }
+        set { servicesRel = newValue }
+    }
+    var businessTrips: [BusinessTrip] {
+        get { businessTripsRel ?? [] }
+        set { businessTripsRel = newValue }
+    }
+    var expenses: [Expense] {
+        get { expensesRel ?? [] }
+        set { expensesRel = newValue }
+    }
 
     init(id: UUID = UUID(), name: String, trim: String, fuelKind: String,
          plate: String, km: Int, colorHex: String, tankCapacityL: Double? = nil) {
@@ -661,22 +693,131 @@ final class BusinessTrip {
     var to: String = ""             // célállomás (opcionális)
     var distanceKm: Double = 0      // mindig km-ben tárolva
     var isReturn: Bool = false      // oda-vissza? 2× a távolság a számításban
-    var ratePerKm: Double = 0.42    // érvényes km-pénz ráta (€/km-ben tárolva)
+    var ratePerKm: Double = 0.50    // érvényes km-pénz ráta (€/km) — = MileageRules.defaultRateAT
     var vehicle: Vehicle?
+
+    // ── Fahrtenbuch-mezők (osztrák elvárás: km-óraállás az út elején és végén,
+    //    konkrét üzleti partner, időben vezetett és nyomon követhető napló) ──
+    var odometerStart: Int? = nil   // km-óraállás indulásnál
+    var odometerEnd: Int? = nil     // km-óraállás érkezéskor (oda-vissza: a visszaérkezéskor)
+    var partner: String = ""        // üzleti partner / ügyfél neve
+    var createdAt: Date = Date()    // a rögzítés időpontja (az utólagos rögzítés jelzéséhez)
+    /// Változásnapló: minden mentett módosítás egy sora ("ISO-dátum · mező: régi → új").
+    var changeLog: [String] = []
 
     init(id: UUID = UUID(), date: Date = Date(), purpose: String,
          from: String = "", to: String = "",
-         distanceKm: Double, isReturn: Bool = false, ratePerKm: Double) {
+         distanceKm: Double, isReturn: Bool = false, ratePerKm: Double,
+         odometerStart: Int? = nil, odometerEnd: Int? = nil, partner: String = "") {
         self.id = id; self.date = date; self.purpose = purpose
         self.from = from; self.to = to
         self.distanceKm = distanceKm; self.isReturn = isReturn
         self.ratePerKm = ratePerKm
+        self.odometerStart = odometerStart; self.odometerEnd = odometerEnd
+        self.partner = partner
+        self.createdAt = Date()
     }
 
     /// A ténylegesen elszámolható távolság (oda-vissza esetén duplázva)
     var billableDistanceKm: Double { isReturn ? distanceKm * 2 : distanceKm }
     /// Elszámolható összeg (€)
     var deductibleAmount: Double { billableDistanceKm * ratePerKm }
+
+    /// Utólag rögzített-e (az út után több mint `MileageRules.lateEntryDays` nappal).
+    var isLateEntry: Bool {
+        createdAt.timeIntervalSince(date) > Double(MileageRules.lateEntryDays) * 86_400
+    }
+    /// Módosították-e a rögzítés után.
+    var wasEdited: Bool { !changeLog.isEmpty }
+}
+
+// MARK: - Kilométerpénz-szabályok (Ausztria)
+/// Az amtliches Kilometergeld PKW-ra: 0,50 €/km 2025. január 1. óta (2024-ig 0,42 €/km),
+/// évente legfeljebb 30 000 km-ig adómentes. Forrás: oesterreich.gv.at (Pendlerpauschale
+/// und Kilometergeld). A felhasználó minden úton felülírhatja a tételt.
+enum MileageRules {
+    static let defaultRateAT: Double = 0.50
+    static let legacyRateAT: Double  = 0.42          // 2024. december 31-ig
+    static let rateChangeAT: Date = {
+        var c = DateComponents(); c.year = 2025; c.month = 1; c.day = 1
+        return Calendar(identifier: .gregorian).date(from: c) ?? Date(timeIntervalSince1970: 1_735_689_600)
+    }()
+    /// Évi adómentes plafon km-ben (AT).
+    static let annualCapKmAT: Double = 30_000
+    /// Ennyi nap után számít egy bejegyzés utólagos rögzítésnek.
+    static let lateEntryDays = 7
+
+    /// Az út dátumához tartozó osztrák alaptétel (régi utakhoz a 2024-es érték).
+    static func rateAT(for date: Date) -> Double {
+        date < rateChangeAT ? legacyRateAT : defaultRateAT
+    }
+
+    /// Adott naptári év elszámolható km-jei.
+    static func billableKm(in year: Int, trips: [BusinessTrip], calendar: Calendar = .current) -> Double {
+        trips.filter { calendar.component(.year, from: $0.date) == year }
+             .reduce(0) { $0 + $1.billableDistanceKm }
+    }
+
+    /// A plafon fölötti km-ek száma (0, ha nincs túllépés).
+    static func kmOverCap(in year: Int, trips: [BusinessTrip], calendar: Calendar = .current) -> Double {
+        max(0, billableKm(in: year, trips: trips, calendar: calendar) - annualCapKmAT)
+    }
+}
+
+// MARK: - Út-változásnapló
+/// Egy út mentett módosításainak rögzítése a `BusinessTrip.changeLog`-ba.
+/// Sorformátum: `ISO-időbélyeg|mezőkulcs|régi|új` (a mezőkulcs nyelvfüggetlen,
+/// megjelenítéskor lokalizáljuk), így a napló bármely app-nyelven olvasható marad.
+struct TripChangeLog {
+    let trip: BusinessTrip
+    private var lines: [String] = []
+
+    init(trip: BusinessTrip) { self.trip = trip }
+
+    mutating func track(_ field: String, _ old: String, _ new: String) {
+        guard old != new else { return }
+        let stamp = ISO8601DateFormatter().string(from: Date())
+        lines.append([stamp, field, Self.clean(old), Self.clean(new)].joined(separator: "|"))
+    }
+
+    func commit() {
+        guard !lines.isEmpty else { return }
+        trip.changeLog.append(contentsOf: lines)
+    }
+
+    private static func clean(_ s: String) -> String {
+        s.replacingOccurrences(of: "|", with: "/").replacingOccurrences(of: "\n", with: " ")
+    }
+
+    struct Entry {
+        let date: Date?
+        let field: String
+        let old: String
+        let new: String
+    }
+
+    static func parse(_ line: String) -> Entry? {
+        let p = line.components(separatedBy: "|")
+        guard p.count == 4 else { return nil }
+        return Entry(date: ISO8601DateFormatter().date(from: p[0]), field: p[1], old: p[2], new: p[3])
+    }
+
+    /// A mezőkulcs lokalizált címkéje (a meglévő űrlap-címkéket használja).
+    static func fieldLabel(_ key: String) -> String {
+        switch key {
+        case "date":     return NSLocalizedString("fuel.date", comment: "")
+        case "purpose":  return NSLocalizedString("mileage.purpose", comment: "")
+        case "partner":  return NSLocalizedString("trip.partner", comment: "")
+        case "from":     return NSLocalizedString("mileage.from", comment: "")
+        case "to":       return NSLocalizedString("mileage.to", comment: "")
+        case "distance": return NSLocalizedString("mileage.distance", comment: "")
+        case "return":   return NSLocalizedString("mileage.return.label", comment: "")
+        case "rate":     return NSLocalizedString("mileage.rate", comment: "")
+        case "odoStart": return NSLocalizedString("trip.odo.start", comment: "")
+        case "odoEnd":   return NSLocalizedString("trip.odo.end", comment: "")
+        default:         return key
+        }
+    }
 }
 
 // MARK: - Kiadás kategória
@@ -848,100 +989,117 @@ enum DateFmt {
 }
 
 // MARK: - Kezdeti adatok (csak az első indításkor fut le)
+/// Demóadat — KIZÁRÓLAG DEBUG buildben fut (lásd RootView). Screenshot-minőségű:
+/// reális osztrák értékek (2026-os árak, 0,50 €/km Kilometergeld, 2026-os
+/// éves matrica 106,80 €), nincs kiugró fogyasztás és nincs lejárt határidő.
+/// Nyelve az app nyelvét követi (de / en / hu, egyébként angol), így a német
+/// App Store-screenshotok német tartalommal készülnek.
 enum SeedData {
-    static func insert(into ctx: ModelContext) {
-        func day(_ o: Int) -> Date { Calendar.current.date(byAdding: .day, value: o, to: Date()) ?? Date() }
+    private static var lang: String {
+        let stored = UserDefaults.standard.string(forKey: LanguageManager.storageKey)
+        let code = (stored == nil || stored == LanguageManager.systemValue)
+            ? (Locale.preferredLanguages.first ?? "en") : (stored ?? "en")
+        let base = String(code.prefix(2))
+        return ["de", "hu"].contains(base) ? base : "en"
+    }
 
-        let a4 = Vehicle(name: "Audi A4", trim: "2.0 TDI", fuelKind: "Diesel", plate: "W-12345A", km: 184230, colorHex: "23445C")
+    /// (de, en, hu) hármasból az aktuális nyelvű szöveg.
+    private static func t(_ de: String, _ en: String, _ hu: String) -> String {
+        switch lang { case "de": return de; case "hu": return hu; default: return en }
+    }
+
+    static func insert(into ctx: ModelContext) {
+        let cal = Calendar.current
+        func day(_ o: Int) -> Date { cal.date(byAdding: .day, value: o, to: Date()) ?? Date() }
+
+        let a4 = Vehicle(name: "Audi A4", trim: "2.0 TDI", fuelKind: "Diesel", plate: "W-12345A", km: 179900, colorHex: "23445C")
         let polo = Vehicle(name: "VW Polo", trim: "1.0 TSI", fuelKind: "Petrol", plate: "W-88210B", km: 96540, colorHex: "C77F2E")
         let id3 = Vehicle(name: "VW ID.3", trim: "Pro", fuelKind: "Electric", plate: "W-44071C", km: 21330, colorHex: "5E8B74")
+        a4.firstRegistration = cal.date(from: DateComponents(year: 2019, month: cal.component(.month, from: day(14)), day: 1))
         [a4, polo, id3].forEach { ctx.insert($0) }
 
-        func fuel(_ v: Vehicle, _ d: Int, _ km: Int, _ l: Double, _ p: Double, _ s: String) {
-            let e = FuelEntry(date: day(d), km: km, liters: l, pricePerLiter: p, fullTank: true, station: s)
+        // ── Tankolások: teli tankok, ~6,3 l/100km, a tárgyhónapban is van bejegyzés ──
+        func fuel(_ v: Vehicle, _ d: Int, _ km: Int, _ l: Double, _ p: Double, _ st: String) {
+            let e = FuelEntry(date: day(d), km: km, liters: l, pricePerLiter: p, fullTank: true, station: st)
             ctx.insert(e); e.vehicle = v
         }
-        fuel(a4, -140, 178900, 42.0, 1.679, "OMV Wien")
-        fuel(a4, -126, 179540, 39.5, 1.699, "Shell Graz")
-        fuel(a4, -112, 180210, 41.8, 1.665, "BP Linz")
-        fuel(a4,  -98, 180880, 40.2, 1.712, "OMV Salzburg")
-        fuel(a4,  -84, 181520, 43.1, 1.689, "Eni Wien")
-        fuel(a4,  -70, 182180, 38.7, 1.705, "Shell A2")
-        fuel(a4,  -56, 182810, 42.5, 1.659, "OMV Wien")
-        fuel(a4,  -42, 183470, 40.9, 1.699, "BP Graz")
-        fuel(a4,  -28, 184050, 39.8, 1.719, "Jet Wien")
-        fuel(a4,  -12, 184230, 41.2, 1.689, "OMV Wien")
-        fuel(polo, -30, 96200, 32.0, 1.749, "OMV Wien")
-        fuel(polo, -10, 96540, 30.5, 1.759, "Shell")
+        fuel(a4, -76, 179900, 48.2, 1.629, "OMV Wien")
+        fuel(a4, -61, 180680, 49.0, 1.615, "Shell A2")
+        fuel(a4, -46, 181470, 50.1, 1.649, "BP Graz")
+        fuel(a4, -31, 182230, 47.4, 1.599, "OMV Wien")
+        fuel(a4, -17, 183020, 50.6, 1.639, "Eni Wien")
+        fuel(a4,  -3, 183790, 48.5, 1.609, "OMV Wien")
+        fuel(polo, -30, 96200, 32.0, 1.679, "OMV Wien")
+        fuel(polo, -10, 96540, 30.5, 1.689, "Shell")
         // ID.3 szándékosan üres → üres állapot demója
 
-        func rem(_ v: Vehicle, _ t: ReminderType, _ title: String, _ d: Int, _ note: String) {
-            let r = Reminder(type: t, title: title, dueDate: day(d), note: note)
+        // ── Emlékeztetők: egyik sem lejárt ──
+        func rem(_ v: Vehicle, _ type: ReminderType, _ title: String, _ d: Int, _ note: String) {
+            let r = Reminder(type: type, title: title, dueDate: day(d), note: note)
             ctx.insert(r); r.vehicle = v
         }
-        rem(a4, .inspection, "§57a roadworthy test",   14, "Due at 184,230 km")
-        rem(a4, .oilChange,  "Oil & filter change",    32, "~187,000 km or 12 months")
-        rem(a4, .insurance,  "Car insurance renewal",  91, "Annual premium")
-        rem(a4, .tireChange, "Winter tyre swap",       -3, "Seasonal")
-        rem(a4, .brakes,     "Brake pad inspection",   45, "Front pads ~30%")
-        rem(a4, .vignette,   "Motorway vignette",      60, "Annual · Austria")
-        rem(a4, .airFilter,  "Air filter replacement", 120, "Every 30,000 km")
-        rem(a4, .timing,     "Timing belt check",      200, "Approaching interval")
-        rem(a4, .service,    "Major service",          75, "Inspection + fluids")
-        rem(a4, .inspection, "Emissions test",         -10, "Overdue")
-        rem(polo, .service,  "Brake inspection",       20, "—")
-        rem(id3, .inspection, "Első §57a vizsga",            220, "3 év után")
+        let nextJan31: Date = {
+            let y = cal.component(.year, from: Date()) + (cal.component(.month, from: Date()) > 1 ? 1 : 0)
+            return cal.date(from: DateComponents(year: y, month: 1, day: 31)) ?? day(80)
+        }()
+        let vignetteDays = max(1, cal.dateComponents([.day], from: cal.startOfDay(for: Date()), to: nextJan31).day ?? 80)
 
+        rem(a4, .inspection, t("§57a-Begutachtung (Pickerl)", "§57a inspection (Pickerl)", "§57a műszaki vizsga (Pickerl)"), 14,
+            t("Prüfstelle: ÖAMTC Wien", "Test centre: ÖAMTC Vienna", "Vizsgahely: ÖAMTC Bécs"))
+        rem(a4, .oilChange, t("Ölwechsel + Filter", "Oil & filter change", "Olajcsere + szűrők"), 32, "~190 000 km")
+        rem(a4, .brakes, t("Bremsbeläge prüfen", "Brake pad check", "Fékbetétek ellenőrzése"), 45, "")
+        rem(a4, .vignette, t("Vignette 2027 (digital)", "Vignette 2027 (digital)", "Matrica 2027 (digitális)"), vignetteDays,
+            t("Gültig ab 1. Dezember", "Valid from 1 December", "December 1-től érvényes"))
+        rem(a4, .insurance, t("Kfz-Versicherung verlängern", "Car insurance renewal", "Kötelező biztosítás megújítása"), 91,
+            t("Jahresprämie", "Annual premium", "Éves díj"))
+        rem(polo, .inspection, t("§57a-Begutachtung (Pickerl)", "§57a inspection (Pickerl)", "§57a műszaki vizsga (Pickerl)"), 120, "")
+        rem(id3, .inspection, t("Erste §57a-Begutachtung", "First §57a inspection", "Első §57a vizsga"), 400,
+            t("Neu: 4-2-2-2-1 ab Mai 2027", "New: 4-2-2-2-1 from May 2027", "Új: 4-2-2-2-1, 2027 májusától"))
+
+        // ── Szervizek ──
         func srv(_ v: Vehicle, _ d: Int, _ title: String, _ km: Int, _ cost: Double, _ parts: String, _ shop: String) {
             let s = ServiceRecord(date: day(d), title: title, km: km, cost: cost, parts: parts, shop: shop)
             ctx.insert(s); s.vehicle = v
         }
-        srv(a4, -440, "Roadworthy + exhaust", 165900, 95.0,  "Pickerl sticker",            "Auto Müller, Wien")
-        srv(a4, -380, "Rear brake discs",     172500, 298.0, "Brembo discs + pads",        "Auto Müller, Wien")
-        srv(a4, -330, "Air-con service",      174300, 129.0, "Refrigerant refill",         "Klima Service Graz")
-        srv(a4, -280, "Battery replacement",  175800, 178.0, "Varta AGM 70Ah",             "ÖAMTC Wien")
-        srv(a4, -230, "Wiper blades",         177200, 38.0,  "Bosch Aerotwin",             "ATU Wien")
-        srv(a4, -190, "Major service",        178400, 642.0, "Oil, 3 filters, brake fluid","Auto Müller, Wien")
-        srv(a4, -160, "Tyre rotation",        180100, 45.0,  "—",                          "Reifen Profi")
-        srv(a4, -120, "Front brake pads",     181000, 245.0, "Bosch pads + discs",         "Auto Müller, Wien")
-        srv(a4,  -75, "Brake fluid flush",    182600, 95.0,  "DOT4 fluid",                 "ÖAMTC Wien")
-        srv(a4,  -30, "Oil & filter change",  183900, 189.0, "5W-30 oil, oil filter",      "Auto Müller, Wien")
-        srv(polo, -120, "Oil change",          92000, 180.0, "Oil + filter",               "OMV Service")
+        srv(a4, -62, t("Ölwechsel + Filter", "Oil & filter change", "Olajcsere + szűrők"), 180650, 189.0,
+            t("5W-30, Öl-/Luftfilter", "5W-30, oil/air filter", "5W-30, olaj-/levegőszűrő"), "Auto Müller, Wien")
+        srv(a4, -120, t("Bremsflüssigkeit", "Brake fluid flush", "Fékfolyadék-csere"), 177900, 95.0, "DOT 4", "ÖAMTC Wien")
+        srv(a4, -210, t("Bremsbeläge vorne", "Front brake pads", "Első fékbetétek"), 174800, 245.0,
+            t("Beläge + Scheiben", "Pads + discs", "Betét + tárcsa"), "Auto Müller, Wien")
+        srv(a4, -330, t("Großes Service", "Major service", "Nagyszerviz"), 170200, 642.0,
+            t("Öl, 3 Filter, Zündkerzen", "Oil, 3 filters, spark plugs", "Olaj, 3 szűrő, gyertyák"), "Auto Müller, Wien")
+        srv(polo, -120, t("Ölwechsel", "Oil change", "Olajcsere"), 92000, 180.0,
+            t("Öl + Filter", "Oil + filter", "Olaj + szűrő"), "OMV Service")
 
-        // ── Üzleti utak (kilométernapló) ──────────────────────────────
-        func trip(_ v: Vehicle, _ d: Int, _ purpose: String, _ from: String,
-                  _ to: String, _ km: Double, _ ret: Bool) {
-            let t = BusinessTrip(date: day(d), purpose: purpose, from: from, to: to,
-                                 distanceKm: km, isReturn: ret, ratePerKm: 0.42)
-            ctx.insert(t); t.vehicle = v
-        }
-        trip(a4,  -5, "Client meeting", "Vienna", "Linz",            185, true)
-        trip(a4, -12, "Site visit",     "Vienna", "Graz",            200, true)
-        trip(a4, -19, "Conference",     "Vienna", "Salzburg",        295, false)
-        trip(a4, -26, "Supplier audit", "Vienna", "Wiener Neustadt",  50, true)
-        trip(a4, -33, "Training",       "Vienna", "St. Pölten",       65, true)
-        trip(a4, -40, "Trade fair",     "Vienna", "Innsbruck",       475, false)
-        trip(a4, -47, "Customer demo",  "Vienna", "Eisenstadt",       60, true)
-        trip(a4, -54, "Branch visit",   "Vienna", "Klagenfurt",      310, false)
-        trip(a4, -61, "Workshop",       "Vienna", "Krems",            75, true)
-        trip(a4, -68, "Sales call",     "Vienna", "Baden",            30, true)
-
-        // ── Egyéb kiadások ────────────────────────────────────────────
-        func exp(_ v: Vehicle, _ d: Int, _ cat: ExpenseCategory,
-                 _ title: String, _ amount: Double, _ note: String) {
+        // ── Kiadások: a 2026-os éves matrica 106,80 € ──
+        func exp(_ v: Vehicle, _ d: Int, _ cat: ExpenseCategory, _ title: String, _ amount: Double, _ note: String = "") {
             let e = Expense(date: day(d), category: cat, title: title, amount: amount, note: note)
             ctx.insert(e); e.vehicle = v
         }
-        exp(a4,   -2, .parking,   "Airport parking",        48.0,  "3 days")
-        exp(a4,   -8, .carWash,   "Premium wash",           19.5,  "Hand wash")
-        exp(a4,  -15, .vignette,  "Motorway vignette",      96.4,  "Annual · Austria")
-        exp(a4,  -22, .parking,   "City garage",            12.0,  "Downtown")
-        exp(a4,  -30, .tire,      "Winter tyre storage",    60.0,  "Seasonal")
-        exp(a4,  -45, .insurance, "Insurance instalment",  142.0,  "Quarterly")
-        exp(a4,  -60, .tax,       "Vehicle tax",           220.0,  "Annual")
-        exp(a4,  -80, .repair,    "Windscreen chip repair", 89.0,  "Stone chip")
-        exp(a4, -100, .carWash,   "Interior detailing",     75.0,  "Full clean")
-        exp(a4, -130, .other,     "Roadside assistance",    55.0,  "Membership")
+        exp(a4, -5,   .parking,   t("Parkgarage Zentrum", "City garage", "Belvárosi parkolóház"), 12.0)
+        exp(a4, -9,   .carWash,   t("Handwäsche", "Hand wash", "Kézi mosás"), 19.5)
+        exp(a4, -28,  .parking,   t("Flughafen-Parken", "Airport parking", "Reptéri parkolás"), 48.0, t("3 Tage", "3 days", "3 nap"))
+        exp(a4, -160, .insurance, t("Kfz-Haftpflicht", "Car liability insurance", "Kötelező biztosítás"), 142.0)
+        exp(a4, -320, .vignette,  t("Jahresvignette 2026", "Annual vignette 2026", "Éves matrica 2026"), 106.80, t("Österreich", "Austria", "Ausztria"))
+
+        // ── Üzleti utak (Fahrtenbuch): km-óraállással, partnerrel, 0,50 €/km ──
+        func trip(_ d: Int, _ purpose: String, _ partner: String, _ from: String, _ to: String,
+                  oneWay: Double, ret: Bool, _ odoStart: Int, _ odoEnd: Int) {
+            let tr = BusinessTrip(date: day(d), purpose: purpose, from: from, to: to,
+                                  distanceKm: oneWay, isReturn: ret,
+                                  ratePerKm: MileageRules.rateAT(for: day(d)),
+                                  odometerStart: odoStart, odometerEnd: odoEnd, partner: partner)
+            tr.createdAt = day(d)
+            ctx.insert(tr); tr.vehicle = a4
+        }
+        let wien = t("Wien", "Vienna", "Bécs")
+        trip(-1,  t("Kundenpräsentation", "Customer demo", "Ügyfélbemutató"), "Pannonia Tech GmbH", wien, "Eisenstadt", oneWay: 60, ret: true, 183820, 183940)
+        trip(-8,  t("Schulung", "Training", "Képzés"), "WIFI NÖ", wien, "St. Pölten", oneWay: 65, ret: true, 183560, 183690)
+        trip(-12, t("Baustellenbesuch", "Site visit", "Helyszíni bejárás"), "Steiner Bau GmbH", wien, "Graz", oneWay: 200, ret: true, 183100, 183500)
+        trip(-20, t("Lieferantenaudit", "Supplier audit", "Beszállítói audit"), "Hofer Metall KG", wien, "Wiener Neustadt", oneWay: 50, ret: true, 182800, 182900)
+        trip(-26, t("Kundentermin", "Client meeting", "Ügyféltalálkozó"), "Müller Logistik GmbH", wien, "Linz", oneWay: 185, ret: true, 182300, 182670)
+        trip(-40, t("Konferenz", "Conference", "Konferencia"), "Digital Days Salzburg", wien, "Salzburg", oneWay: 295, ret: false, 181600, 181895)
+        trip(-55, t("Fachmesse", "Trade fair", "Szakvásár"), "Messe Innsbruck", wien, "Innsbruck", oneWay: 475, ret: false, 180750, 181225)
 
         try? ctx.save()
     }
