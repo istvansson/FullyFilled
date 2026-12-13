@@ -512,3 +512,38 @@
 
 /* Delete reminder confirmation */
 "rem.delete.confirm" = "इस अनुस्मारक को हटाएँ?";
+
+/* ── 2026-11: Fahrtenbuch, §57a-kalkulátor, jogi linkek ── */
+"settings.legal" = "कानूनी जानकारी";
+"settings.legal.privacy" = "गोपनीयता नीति";
+"settings.legal.terms" = "उपयोग की शर्तें (EULA)";
+"settings.legal.imprint" = "प्रकाशक विवरण (Impressum)";
+"trip.partner" = "व्यावसायिक साझेदार";
+"trip.partner.hint" = "उदा. Müller Logistik GmbH";
+"trip.odo.start" = "शुरुआत में ओडोमीटर";
+"trip.odo.end" = "अंत में ओडोमीटर";
+"trip.odo.hint" = "शुरुआत और अंत की ओडोमीटर रीडिंग के साथ, लॉग कर विभाग की अपेक्षाओं को पूरा करता है।";
+"trip.odo.invalid" = "अंतिम रीडिंग शुरुआती रीडिंग से अधिक होनी चाहिए।";
+"trip.flag.late" = "बाद में दर्ज";
+"trip.flag.edited" = "संपादित";
+"trip.changelog.title" = "बदलाव इतिहास";
+"trip.changelog.when" = "बदलाव की तारीख";
+"trip.changelog.field" = "फ़ील्ड";
+"trip.changelog.old" = "पहले";
+"trip.changelog.new" = "बाद में";
+"mileage.cap.warning" = "इस वर्ष आप 30,000 किमी की कर-मुक्त वार्षिक सीमा से %@ आगे हैं। अतिरिक्त किमी का भत्ता कर-मुक्त नहीं है।";
+"mileage.export.disclaimer" = "FullyFilled से बनाया गया। केवल जानकारी के लिए – यह कर सलाह नहीं है। बाद में दर्ज या संपादित यात्राएँ बदलाव इतिहास के साथ दिखाई गई हैं।";
+"pickerl.calc.button" = "§57a तारीख की गणना करें";
+"pickerl.title" = "§57a तारीख";
+"pickerl.firstreg" = "पहला पंजीकरण";
+"pickerl.rule.current" = "वर्तमान नियम (3-2-1)";
+"pickerl.rule.reform" = "19 मई 2027 से (4-2-2-2-1)";
+"pickerl.due" = "देय";
+"pickerl.earliest" = "जाँच संभव";
+"pickerl.grace" = "छूट अवधि तक";
+"pickerl.validuntil" = "अधिकतम तक";
+"pickerl.applies.current" = "यह तारीख 19 मई 2027 से पहले है – वर्तमान नियम लागू होता है।";
+"pickerl.applies.transition" = "यह तारीख सुधार के बाद पड़ती है। मौजूदा कारों के लिए संक्रमण नियम अभी तय हो रहे हैं, इसलिए रिमाइंडर सुरक्षा के लिए पहले वाली तारीख का उपयोग करता है।";
+"pickerl.disclaimer" = "केवल जानकारी के लिए। विंडस्क्रीन स्टिकर पर दी गई तारीख ही मान्य है।";
+"pickerl.use" = "यह तारीख इस्तेमाल करें";
+"pickerl.reminder.title" = "§57a जाँच (Pickerl)";

@@ -201,7 +201,7 @@ final class UnitPreferences {
     var consumptionUnit: ConsumptionUnit { didSet { save("unit.cons", consumptionUnit.rawValue) } }
     var volumeUnit: VolumeUnit       { didSet { save("unit.vol",  volumeUnit.rawValue) } }
     var currencySymbol: String       { didSet { save("unit.cur",  currencySymbol) } }
-    /// Km-pénz ráta a felhasználó pénznemében / km-ben (alapértelmezett: AT €0,42/km).
+    /// Km-pénz ráta a felhasználó pénznemében / km-ben (alapértelmezett: AT 0,50 €/km).
     /// Bármilyen közvetlen módosítás "egyedi" rátaként számít, és kikapcsolja a preset-követést.
     var mileageRatePerKm: Double     {
         didSet {
@@ -237,16 +237,22 @@ final class UnitPreferences {
     /// Ismert km-pénz ráták ország szerint (pénznem/km).
     /// Az `id` stabil ISO-szerű kulcs – ezzel követjük a felhasználó választását
     /// akkor is, ha a ráta értéke később frissül (pl. új app-verzióban).
-    static let mileagePresets: [(id: String, country: String, rate: Double, currency: String)] = [
-        ("AT", "🇦🇹 Ausztria",            0.42, "€"),
-        ("DE", "🇩🇪 Németország",         0.30, "€"),
-        ("CH", "🇨🇭 Svájc",               0.70, "CHF"),
-        ("HU", "🇭🇺 Magyarország",        0.30, "€"),
-        ("GB", "🇬🇧 Egyesült Királyság",   0.45, "£"),
-        ("FR", "🇫🇷 Franciaország",       0.40, "€"),
-        ("NL", "🇳🇱 Hollandia",           0.23, "€"),
-        ("SE", "🇸🇪 Svédország",          0.25, "kr"),
+    static let mileagePresets: [(id: String, flag: String, rate: Double, currency: String)] = [
+        // Ellenőrizve: 2026. november. Csak egyetlen €/km-tétellel leírható szabályok
+        // szerepelnek; a teljes indoklás a VALTOZASOK_HU.md-ben.
+        ("AT", "🇦🇹", 0.50, "€"),     // amtliches Kilometergeld, 2025-01-01 óta (2024-ig 0,42)
+        ("DE", "🇩🇪", 0.30, "€"),     // Dienstreise-Pauschale, privát PKW
+        ("CH", "🇨🇭", 0.75, "CHF"),   // ESTV, 2026-01-01 óta (korábban 0,70)
+        ("NL", "🇳🇱", 0.25, "€"),     // onbelaste reiskostenvergoeding, 2026-01-01 óta
+        ("GB", "🇬🇧", 0.28, "£"),     // HMRC 45p/mérföld (első 10 000 mérföld) km-re átváltva
+        ("SE", "🇸🇪", 2.50, "kr"),    // Skatteverket 25 kr/mil (1 mil = 10 km)
     ]
+
+    /// Ország neve a megadott nyelven (a felhasználó app-nyelve szerint),
+    /// a rendszer lokalizációjából — nincs hardkódolt fordítás.
+    static func presetCountryName(_ id: String, locale: Locale) -> String {
+        locale.localizedString(forRegionCode: id) ?? id
+    }
 
     /// Beállítja a preset rátát ÉS elmenti a preset id-ját az auto-frissítéshez.
     func selectMileagePreset(id: String) {
@@ -269,7 +275,12 @@ final class UnitPreferences {
         consumptionUnit = ConsumptionUnit(rawValue: ud.string(forKey: "unit.cons") ?? "") ?? .l100km
         volumeUnit     = VolumeUnit(rawValue:     ud.string(forKey: "unit.vol")  ?? "") ?? .liter
         currencySymbol = ud.string(forKey: "unit.cur") ?? "€"
-        mileageRatePerKm = Double(ud.string(forKey: "unit.mrate") ?? "") ?? 0.42
+        mileageRatePerKm = Double(ud.string(forKey: "unit.mrate") ?? "") ?? MileageRules.defaultRateAT
+        // Friss telepítés: az osztrák presetet követjük, így tételváltozáskor
+        // (új app-verzióval) a ráta magától frissül.
+        if ud.string(forKey: "unit.mpreset") == nil && ud.string(forKey: "unit.mrate") == nil {
+            ud.set("AT", forKey: "unit.mpreset")
+        }
         tireSeasonEnabled = ud.string(forKey: "tire.enabled") == "1"
         tireWinterMonth   = Int(ud.string(forKey: "tire.wm") ?? "") ?? 10  // október
         tireWinterDay     = Int(ud.string(forKey: "tire.wd") ?? "") ?? 1
@@ -304,6 +315,7 @@ struct SettingsView: View {
     @Environment(StoreManager.self) private var store
     @Environment(LanguageManager.self) private var langMgr
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.locale) private var locale
     @State private var showPaywall = false
     @State private var gatedFeature: Feature? = nil
 
@@ -474,6 +486,21 @@ struct SettingsView: View {
                     Text("settings.language").font(.caption).foregroundStyle(Palette.sub)
                 }
 
+                // ── Jogi (App Review 5.1.1: adatvédelmi link az appon belül is) ──
+                Section {
+                    Link(destination: LegalLinks.privacyPolicy) {
+                        settingsRow("hand.raised", title: "settings.legal.privacy", detail: "")
+                    }
+                    Link(destination: LegalLinks.termsOfUse) {
+                        settingsRow("doc.text", title: "settings.legal.terms", detail: "")
+                    }
+                    Link(destination: LegalLinks.imprint) {
+                        settingsRow("building.2", title: "settings.legal.imprint", detail: "")
+                    }
+                } header: {
+                    Text("settings.legal").font(.caption).foregroundStyle(Palette.sub)
+                }
+
                 Section {
                     HStack {
                         settingsRow("info.circle", title: "settings.version", detail: "")
@@ -585,7 +612,8 @@ struct SettingsView: View {
                     } label: {
                         HStack {
                             VStack(alignment: .leading, spacing: 2) {
-                                Text(verbatim: preset.country).foregroundStyle(Palette.ink)
+                                Text(verbatim: preset.flag + "  " + UnitPreferences.presetCountryName(preset.id, locale: locale))
+                                    .foregroundStyle(Palette.ink)
                                 Text(verbatim: String(format: "%.2f %@/km",
                                                       preset.rate, preset.currency))
                                     .font(.caption).foregroundStyle(Palette.sub)
@@ -609,7 +637,7 @@ struct SettingsView: View {
                 HStack {
                     Text("settings.mileage.custom").foregroundStyle(Palette.ink)
                     Spacer()
-                    TextField("0.42", value: $units.mileageRatePerKm,
+                    TextField("0.50", value: $units.mileageRatePerKm,
                               format: .number.precision(.fractionLength(2...4)))
                         .keyboardType(.decimalPad)
                         .multilineTextAlignment(.trailing)
@@ -699,7 +727,7 @@ struct SettingsView: View {
     // ── Nyelvválasztó ────────────────────────────────────────────────
     private var currentLanguageLabel: String {
         if langMgr.code == LanguageManager.systemValue {
-            return String(localized: "settings.lang.system")
+            return NSLocalizedString("settings.lang.system", comment: "")
         }
         return LanguageManager.supported.first { $0.code == langMgr.code }?.nativeName ?? langMgr.code
     }

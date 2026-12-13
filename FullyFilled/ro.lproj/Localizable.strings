@@ -512,3 +512,38 @@
 
 /* Delete reminder confirmation */
 "rem.delete.confirm" = "Ștergeți acest memento?";
+
+/* ── 2026-11: Fahrtenbuch, §57a-kalkulátor, jogi linkek ── */
+"settings.legal" = "Informații legale";
+"settings.legal.privacy" = "Politica de confidențialitate";
+"settings.legal.terms" = "Condiții de utilizare (EULA)";
+"settings.legal.imprint" = "Date de identificare (Impressum)";
+"trip.partner" = "Partener de afaceri";
+"trip.partner.hint" = "ex.: Müller Logistik GmbH";
+"trip.odo.start" = "Kilometraj la plecare";
+"trip.odo.end" = "Kilometraj la sosire";
+"trip.odo.hint" = "Cu kilometrajul la plecare și la sosire, jurnalul îndeplinește cerințele autorității fiscale.";
+"trip.odo.invalid" = "Kilometrajul la sosire trebuie să fie mai mare decât cel la plecare.";
+"trip.flag.late" = "Înregistrat ulterior";
+"trip.flag.edited" = "Modificat";
+"trip.changelog.title" = "Istoricul modificărilor";
+"trip.changelog.when" = "Modificat la";
+"trip.changelog.field" = "Câmp";
+"trip.changelog.old" = "Înainte";
+"trip.changelog.new" = "După";
+"mileage.cap.warning" = "Anul acesta depășiți cu %@ limita anuală neimpozabilă de 30.000 km. Indemnizația pentru km suplimentari nu este neimpozabilă.";
+"mileage.export.disclaimer" = "Creat cu FullyFilled. Doar informativ – nu reprezintă consultanță fiscală. Deplasările înregistrate ulterior sau modificate apar împreună cu istoricul modificărilor.";
+"pickerl.calc.button" = "Calculați data §57a";
+"pickerl.title" = "Data §57a";
+"pickerl.firstreg" = "Prima înmatriculare";
+"pickerl.rule.current" = "Regula actuală (3-2-1)";
+"pickerl.rule.reform" = "Din 19 mai 2027 (4-2-2-2-1)";
+"pickerl.due" = "Scadență";
+"pickerl.earliest" = "Inspecție posibilă din";
+"pickerl.grace" = "Termen de toleranță până la";
+"pickerl.validuntil" = "Cel târziu până la";
+"pickerl.applies.current" = "Această dată este înainte de 19 mai 2027 – se aplică regula actuală.";
+"pickerl.applies.transition" = "Această dată cade după reformă. Regulile de tranziție pentru mașinile existente sunt încă în curs de clarificare, așa că mementoul folosește, din prudență, data mai apropiată.";
+"pickerl.disclaimer" = "Doar informativ. Data de pe eticheta de pe parbriz este cea obligatorie.";
+"pickerl.use" = "Folosiți această dată";
+"pickerl.reminder.title" = "Inspecția §57a (Pickerl)";

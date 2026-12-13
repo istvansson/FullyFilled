@@ -512,3 +512,38 @@
 
 /* Delete reminder confirmation */
 "rem.delete.confirm" = "Bu hatırlatıcı silinsin mi?";
+
+/* ── 2026-11: Fahrtenbuch, §57a-kalkulátor, jogi linkek ── */
+"settings.legal" = "Yasal bilgiler";
+"settings.legal.privacy" = "Gizlilik Politikası";
+"settings.legal.terms" = "Kullanım Koşulları (EULA)";
+"settings.legal.imprint" = "Künye (Impressum)";
+"trip.partner" = "İş ortağı";
+"trip.partner.hint" = "ör. Müller Logistik GmbH";
+"trip.odo.start" = "Başlangıçta kilometre sayacı";
+"trip.odo.end" = "Varışta kilometre sayacı";
+"trip.odo.hint" = "Başlangıç ve varış kilometre değerleriyle kayıt, vergi dairesinin beklentilerini karşılar.";
+"trip.odo.invalid" = "Varış değeri başlangıç değerinden büyük olmalıdır.";
+"trip.flag.late" = "Sonradan kaydedildi";
+"trip.flag.edited" = "Düzenlendi";
+"trip.changelog.title" = "Değişiklik geçmişi";
+"trip.changelog.when" = "Değişiklik tarihi";
+"trip.changelog.field" = "Alan";
+"trip.changelog.old" = "Önce";
+"trip.changelog.new" = "Sonra";
+"mileage.cap.warning" = "Bu yıl 30.000 km'lik vergiden muaf yıllık sınırı %@ aştınız. Fazla kilometreler için ödenek vergiden muaf değildir.";
+"mileage.export.disclaimer" = "FullyFilled ile oluşturuldu. Yalnızca bilgi amaçlıdır – vergi danışmanlığı değildir. Sonradan kaydedilen veya düzenlenen yolculuklar değişiklik geçmişiyle birlikte gösterilir.";
+"pickerl.calc.button" = "§57a tarihini hesapla";
+"pickerl.title" = "§57a tarihi";
+"pickerl.firstreg" = "İlk tescil";
+"pickerl.rule.current" = "Mevcut kural (3-2-1)";
+"pickerl.rule.reform" = "19 Mayıs 2027'den itibaren (4-2-2-2-1)";
+"pickerl.due" = "Son tarih";
+"pickerl.earliest" = "Muayene şu tarihten itibaren mümkün";
+"pickerl.grace" = "Tolerans süresi sonu";
+"pickerl.validuntil" = "En geç";
+"pickerl.applies.current" = "Bu tarih 19 Mayıs 2027'den önce – mevcut kural geçerlidir.";
+"pickerl.applies.transition" = "Bu tarih reformdan sonraya denk geliyor. Mevcut araçlar için geçiş kuralları henüz netleşmediğinden hatırlatıcı güvenlik için daha erken tarihi kullanır.";
+"pickerl.disclaimer" = "Yalnızca bilgi amaçlıdır. Ön camdaki muayene etiketindeki tarih esastır.";
+"pickerl.use" = "Bu tarihi kullan";
+"pickerl.reminder.title" = "§57a muayenesi (Pickerl)";

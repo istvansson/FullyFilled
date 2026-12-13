@@ -189,7 +189,7 @@ struct FuelEntryForm: View {
                                     }
                                 }
                             } label: {
-                                Label(String(format: String(localized: "fuel.odometer.suggest"),
+                                Label(String(format: NSLocalizedString("fuel.odometer.suggest", comment: ""),
                                              sugg + " " + units.distanceUnit.shortLabel),
                                       systemImage: "wand.and.stars")
                                     .font(.caption).fontWeight(.medium)
@@ -292,7 +292,7 @@ struct FuelEntryForm: View {
             if let v = vehicle, let last = v.fuelEntriesSorted.first {
                 km = String(format: "%.0f", units.distanceUnit.fromKm(last.km))
                 let s = last.station
-                if !s.isEmpty && s != String(localized: "fuel.unknown") { station = s }
+                if !s.isEmpty && s != NSLocalizedString("fuel.unknown", comment: "") { station = s }
             }
             return
         }
@@ -329,7 +329,7 @@ struct FuelEntryForm: View {
             storedLiters = units.volumeUnit.toLiters(num(volume) ?? 0)
             storedPPL    = units.volumeUnit.pricePerLiter(fromPricePerUnit: num(price) ?? 0)
         }
-        let stationStr = station.isEmpty ? String(localized: "fuel.unknown") : station
+        let stationStr = station.isEmpty ? NSLocalizedString("fuel.unknown", comment: "") : station
 
         if let e = editing {
             e.km = storedKm; e.liters = storedLiters; e.pricePerLiter = storedPPL
@@ -389,6 +389,7 @@ struct ReminderForm: View {
     @State private var warningKm = ""
     @State private var didSave = false
     @State private var gatedFeature: Feature? = nil
+    @State private var showPickerlCalc = false
 
     private var valid: Bool {
         guard !title.trimmingCharacters(in: .whitespaces).isEmpty else { return false }
@@ -443,6 +444,19 @@ struct ReminderForm: View {
                                 .padding(14)
                                 .background(Palette.paper,
                                             in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                            // §57a: esedékesség kiszámítása az első forgalomba helyezésből
+                            if type == .inspection {
+                                Button { showPickerlCalc = true } label: {
+                                    Label("pickerl.calc.button", systemImage: "checkmark.seal")
+                                        .font(.subheadline).fontWeight(.medium)
+                                        .foregroundStyle(Palette.accent)
+                                        .frame(maxWidth: .infinity, alignment: .leading)
+                                        .padding(.horizontal, 14).padding(.vertical, 10)
+                                        .background(Palette.accentSoft,
+                                                    in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+                                }
+                                .buttonStyle(PressableStyle())
+                            }
                             if triggerType == .date {
                                 infoRow(icon: "bell.fill",
                                         text: String(format: NSLocalizedString("rem.days.info", comment: ""),
@@ -515,6 +529,14 @@ struct ReminderForm: View {
             }
         }
         .sheet(item: $gatedFeature) { UpgradeNudgeView(feature: $0) }
+        .sheet(isPresented: $showPickerlCalc) {
+            PickerlCalculatorSheet(vehicle: vehicle) { due in
+                dueDate = due
+                if title.trimmingCharacters(in: .whitespaces).isEmpty {
+                    title = NSLocalizedString("pickerl.reminder.title", comment: "")
+                }
+            }
+        }
     }
 
     // ── Típussor ────────────────────────────────────────────────────────
@@ -922,8 +944,8 @@ struct VehicleForm: View {
     }
     /// A jármű nevét és az elvesző rekordok számát megnevező figyelmeztetés.
     private var deleteMessage: String {
-        guard let v = editing else { return String(localized: "veh.delete.body") }
-        return String(format: String(localized: "veh.delete.body.count"),
+        guard let v = editing else { return NSLocalizedString("veh.delete.body", comment: "") }
+        return String(format: NSLocalizedString("veh.delete.body.count", comment: ""),
                       v.name, deleteRecordCount)
     }
 }
@@ -1125,7 +1147,7 @@ struct CurrencyConverterSheet: View {
                                 .font(.caption2).foregroundStyle(Palette.sub)
                         }
                         if let d = rateDate {
-                            Text(verbatim: String(format: String(localized: "fuel.converter.rate.date"), d))
+                            Text(verbatim: String(format: NSLocalizedString("fuel.converter.rate.date", comment: ""), d))
                                 .font(.caption2).foregroundStyle(Palette.sub)
                         } else if !isLoading {
                             Text("fuel.converter.offline")

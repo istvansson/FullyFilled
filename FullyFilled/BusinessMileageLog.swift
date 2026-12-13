@@ -33,6 +33,14 @@ struct MileageLogView: View {
         }.reduce(0) { $0 + $1.billableDistanceKm }
     }
 
+    /// Az évi 30 000 km-es adómentes plafon (AT) a felhasználóra vonatkozik, nem a
+    /// járműre — ezért az összes jármű útjait számoljuk az aktuális naptári évben.
+    private var kmOverCapThisYear: Double {
+        guard units.selectedMileagePresetID == "AT" else { return 0 }
+        let year = Calendar.current.component(.year, from: Date())
+        return MileageRules.kmOverCap(in: year, trips: allTrips)
+    }
+
     var body: some View {
         NavigationStack {
             ZStack {
@@ -47,6 +55,12 @@ struct MileageLogView: View {
                                 .listRowBackground(Color.clear)
                                 .listRowInsets(.init())
                                 .listRowSeparator(.hidden)
+                            if kmOverCapThisYear > 0 {
+                                capWarning
+                                    .listRowBackground(Color.clear)
+                                    .listRowInsets(.init(top: 0, leading: 16, bottom: 8, trailing: 16))
+                                    .listRowSeparator(.hidden)
+                            }
                         }
 
                         // Utak listája
@@ -120,6 +134,20 @@ struct MileageLogView: View {
         .padding(.horizontal, 16).padding(.vertical, 8)
     }
 
+    private var capWarning: some View {
+        HStack(alignment: .top, spacing: 10) {
+            Image(systemName: "exclamationmark.triangle.fill")
+                .foregroundStyle(Palette.danger)
+            Text(verbatim: String(format: NSLocalizedString("mileage.cap.warning", comment: ""),
+                                  Fmt.distance(Int(kmOverCapThisYear), units)))
+                .font(.caption).foregroundStyle(Palette.ink)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(12)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Palette.dangerSoft, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+    }
+
     private func mileageCard(title: String, value: String,
                              bg: Color, fg: Color) -> some View {
         VStack(alignment: .leading, spacing: 3) {
@@ -152,20 +180,31 @@ struct MileageLogView: View {
 
             // Tartalom
             VStack(alignment: .leading, spacing: 3) {
-                Text(verbatim: trip.purpose)
-                    .fontWeight(.semibold).foregroundStyle(Palette.ink)
+                Text(verbatim: trip.partner.isEmpty ? trip.purpose
+                                                    : trip.purpose + " · " + trip.partner)
+                    .fontWeight(.semibold).foregroundStyle(Palette.ink).lineLimit(1)
                 if !trip.from.isEmpty || !trip.to.isEmpty {
                     let route = [trip.from, trip.to]
                         .filter { !$0.isEmpty }.joined(separator: " → ")
                     Text(verbatim: route)
                         .font(.caption).foregroundStyle(Palette.sub).lineLimit(1)
                 }
-                if trip.isReturn {
-                    Text("mileage.return")
-                        .font(.caption2).fontWeight(.semibold)
-                        .foregroundStyle(Palette.surface)
-                        .padding(.horizontal, 5).padding(.vertical, 2)
-                        .background(Palette.sub, in: Capsule())
+                HStack(spacing: 4) {
+                    if trip.isReturn {
+                        Text("mileage.return")
+                            .font(.caption2).fontWeight(.semibold)
+                            .foregroundStyle(Palette.surface)
+                            .padding(.horizontal, 5).padding(.vertical, 2)
+                            .background(Palette.sub, in: Capsule())
+                    }
+                    if trip.isLateEntry {
+                        Label("trip.flag.late", systemImage: "clock.arrow.circlepath")
+                            .font(.caption2).foregroundStyle(Palette.sub)
+                    }
+                    if trip.wasEdited {
+                        Label("trip.flag.edited", systemImage: "pencil")
+                            .font(.caption2).foregroundStyle(Palette.sub)
+                    }
                 }
             }
 
@@ -225,6 +264,10 @@ struct BusinessTripForm: View {
     @State private var isReturn = false
     @State private var rateStr = ""
     @State private var didSave = false
+    // Fahrtenbuch
+    @State private var partner = ""
+    @State private var odoStartStr = ""
+    @State private var odoEndStr = ""
 
     // Előre definiált célok (lokalizálható lenne, de ezek általánosak)
     private let purposePresets = [
@@ -238,8 +281,30 @@ struct BusinessTripForm: View {
     private func n(_ s: String) -> Double {
         Double(s.replacingOccurrences(of: ",", with: ".")) ?? 0
     }
+    /// Km-óraállás a felhasználó egységében beírva → km-ben tárolva (nil, ha üres).
+    private func odoKm(_ s: String) -> Int? {
+        let v = n(s)
+        return v > 0 ? Int(units.distanceUnit.toKm(v).rounded()) : nil
+    }
+    /// Hibás, ha mindkét állás meg van adva, de az érkezési nem nagyobb.
+    private var odoInvalid: Bool {
+        if let s = odoKm(odoStartStr), let e = odoKm(odoEndStr) { return e <= s }
+        return false
+    }
+    private var odoMissing: Bool { odoKm(odoStartStr) == nil || odoKm(odoEndStr) == nil }
+
     private var valid: Bool {
-        !purpose.trimmingCharacters(in: .whitespaces).isEmpty && n(distanceStr) > 0
+        !purpose.trimmingCharacters(in: .whitespaces).isEmpty && n(distanceStr) > 0 && !odoInvalid
+    }
+
+    /// Ha mindkét km-óraállás megvan, a távolság abból számolódik
+    /// (oda-vissza útnál a megtett táv fele az egy irányú távolság).
+    private func recomputeDistanceFromOdometer() {
+        let s = n(odoStartStr), e = n(odoEndStr)
+        guard s > 0, e > s else { return }
+        let oneWay = isReturn ? (e - s) / 2 : (e - s)
+        distanceStr = oneWay.rounded() == oneWay
+            ? String(format: "%.0f", oneWay) : String(format: "%.1f", oneWay)
     }
     private var displayDistance: Double { n(distanceStr) * (isReturn ? 2 : 1) }
     private var billableKm: Double { units.distanceUnit.toKm(displayDistance) }
@@ -301,6 +366,29 @@ struct BusinessTripForm: View {
                                          placeholder: NSLocalizedString("mileage.to.hint", comment: ""))
                         }
 
+                        // Üzleti partner (a Finanzamt konkrét célt vár, nem csak „ügyféllátogatás")
+                        LabeledField(title: "trip.partner", text: $partner,
+                                     placeholder: NSLocalizedString("trip.partner.hint", comment: ""))
+
+                        // Km-óraállás az út elején és végén (Fahrtenbuch)
+                        VStack(alignment: .leading, spacing: 6) {
+                            HStack(spacing: 12) {
+                                LabeledField(title: "trip.odo.start", text: $odoStartStr,
+                                             placeholder: "184 230", keyboard: .numberPad,
+                                             suffix: units.distanceUnit.shortLabel)
+                                LabeledField(title: "trip.odo.end", text: $odoEndStr,
+                                             placeholder: "184 320", keyboard: .numberPad,
+                                             suffix: units.distanceUnit.shortLabel)
+                            }
+                            if odoInvalid {
+                                Text("trip.odo.invalid")
+                                    .font(.caption).foregroundStyle(Palette.danger)
+                            } else if odoMissing {
+                                Text("trip.odo.hint")
+                                    .font(.caption).foregroundStyle(Palette.sub)
+                            }
+                        }
+
                         // Távolság + oda-vissza
                         HStack(spacing: 12) {
                             LabeledField(
@@ -325,7 +413,7 @@ struct BusinessTripForm: View {
                         LabeledField(
                             title: "mileage.rate",
                             text: $rateStr,
-                            placeholder: "0.42",
+                            placeholder: String(format: "%.2f", MileageRules.defaultRateAT),
                             keyboard: .decimalPad,
                             suffix: units.currencySymbol + "/km"
                         )
@@ -363,6 +451,9 @@ struct BusinessTripForm: View {
         .presentationDetents([.large]).presentationDragIndicator(.visible)
         .sensoryFeedback(.success, trigger: didSave)
         .onAppear(perform: prefill)
+        .onChange(of: odoStartStr) { _, _ in recomputeDistanceFromOdometer() }
+        .onChange(of: odoEndStr)   { _, _ in recomputeDistanceFromOdometer() }
+        .onChange(of: isReturn)    { _, _ in recomputeDistanceFromOdometer() }
     }
 
     private func prefill() {
@@ -375,9 +466,21 @@ struct BusinessTripForm: View {
                                  units.distanceUnit.fromKm(t.distanceKm))
             isReturn    = t.isReturn
             rateStr     = String(format: "%.2f", t.ratePerKm)
+            partner     = t.partner
+            odoStartStr = t.odometerStart.map { odoDisplay($0) } ?? ""
+            odoEndStr   = t.odometerEnd.map { odoDisplay($0) } ?? ""
         } else {
             rateStr = String(format: "%.2f", units.mileageRatePerKm)
+            // Indulási km-óraállás: a legutóbbi ismert állás (utolsó tankolás vagy
+            // utolsó út vége) — a felhasználó javíthatja.
+            let lastTripEnd = vehicle.businessTrips.compactMap(\.odometerEnd).max() ?? 0
+            let start = max(vehicle.currentKm, lastTripEnd)
+            if start > 0 { odoStartStr = odoDisplay(start) }
         }
+    }
+
+    private func odoDisplay(_ km: Int) -> String {
+        String(format: "%.0f", units.distanceUnit.fromKm(Double(km)))
     }
 
     private func save() {
@@ -385,15 +488,36 @@ struct BusinessTripForm: View {
         let storedKm   = units.distanceUnit.toKm(n(distanceStr))
         let storedRate = n(rateStr)
 
+        let newStart = odoKm(odoStartStr), newEnd = odoKm(odoEndStr)
+        let cleanPartner = partner.trimmingCharacters(in: .whitespaces)
+
         if let t = editing {
+            // Változásnapló: a Finanzamt az utólag módosított, nyom nélküli
+            // bejegyzést elutasíthatja — minden mentett eltérést rögzítünk.
+            var log = TripChangeLog(trip: t)
+            log.track("date",    DateFmt.shortDate.string(from: t.date), DateFmt.shortDate.string(from: date))
+            log.track("purpose", t.purpose, purpose)
+            log.track("partner", t.partner, cleanPartner)
+            log.track("from",    t.from, from)
+            log.track("to",      t.to, to)
+            log.track("distance", String(format: "%.1f", t.distanceKm), String(format: "%.1f", storedKm))
+            log.track("return",  t.isReturn ? "1" : "0", isReturn ? "1" : "0")
+            log.track("rate",    String(format: "%.2f", t.ratePerKm), String(format: "%.2f", storedRate))
+            log.track("odoStart", t.odometerStart.map { String($0) } ?? "", newStart.map { String($0) } ?? "")
+            log.track("odoEnd",   t.odometerEnd.map { String($0) } ?? "", newEnd.map { String($0) } ?? "")
+            log.commit()
+
             t.date = date; t.purpose = purpose; t.from = from; t.to = to
             t.distanceKm = storedKm; t.isReturn = isReturn; t.ratePerKm = storedRate
+            t.partner = cleanPartner; t.odometerStart = newStart; t.odometerEnd = newEnd
         } else {
             let t = BusinessTrip(date: date, purpose: purpose,
                                  from: from, to: to,
                                  distanceKm: storedKm,
                                  isReturn: isReturn,
-                                 ratePerKm: storedRate)
+                                 ratePerKm: storedRate,
+                                 odometerStart: newStart, odometerEnd: newEnd,
+                                 partner: cleanPartner)
             ctx.insert(t); t.vehicle = vehicle
         }
         try? ctx.save()
@@ -587,9 +711,21 @@ struct MileageExportView: View {
                              periodLabel: String, units: UnitPreferences) -> String {
         let totalKm     = trips.reduce(0) { $0 + $1.billableDistanceKm }
         let totalAmount = trips.reduce(0) { $0 + $1.deductibleAmount }
-        let rate        = trips.first?.ratePerKm ?? units.mileageRatePerKm
+        // Vegyes tételek (pl. 2024: 0,42 és 2025-től 0,50 €/km) esetén tartományt mutatunk.
+        let rates = Set(trips.map { ($0.ratePerKm * 100).rounded() / 100 })
+        let rateText: String = {
+            guard let lo = rates.min(), let hi = rates.max() else {
+                return String(format: "%.2f %@/km", units.mileageRatePerKm, units.currencySymbol)
+            }
+            return lo == hi ? String(format: "%.2f %@/km", lo, units.currencySymbol)
+                            : String(format: "%.2f–%.2f %@/km", lo, hi, units.currencySymbol)
+        }()
         let gen = String(format: NSLocalizedString("export.pdf.generated", comment: ""),
                          DateFmt.longDate.string(from: Date()))
+        func odo(_ km: Int?) -> String {
+            guard let km else { return "—" }
+            return String(format: "%.0f", units.distanceUnit.fromKm(Double(km)))
+        }
 
         func esc(_ s: String) -> String {
             s.replacingOccurrences(of: "&", with: "&amp;")
@@ -598,19 +734,47 @@ struct MileageExportView: View {
         }
 
         var rows = ""
+        var logRows = ""
         for t in trips {
             let route = [t.from, t.to].filter { !$0.isEmpty }.joined(separator: " → ")
+            var flags: [String] = []
+            if t.isLateEntry { flags.append(NSLocalizedString("trip.flag.late", comment: "")) }
+            if t.wasEdited   { flags.append(NSLocalizedString("trip.flag.edited", comment: "")) }
+            let partnerLine = t.partner.isEmpty ? "" : "<div class=\"sub\">\(esc(t.partner))</div>"
+            let flagLine = flags.isEmpty ? "" : "<div class=\"flag\">\(esc(flags.joined(separator: " · ")))</div>"
             rows += """
             <tr>
               <td>\(esc(DateFmt.shortDate.string(from: t.date)))</td>
-              <td style="font-weight:600">\(esc(t.purpose))</td>
+              <td><div style="font-weight:600">\(esc(t.purpose))</div>\(partnerLine)\(flagLine)</td>
               <td class="sub">\(esc(route))</td>
+              <td class="r">\(esc(odo(t.odometerStart)))</td>
+              <td class="r">\(esc(odo(t.odometerEnd)))</td>
               <td class="r">\(esc(Fmt.distance(Int(t.distanceKm), units)))\(t.isReturn ? " ×2" : "")</td>
               <td class="r">\(esc(Fmt.distance(Int(t.billableDistanceKm), units)))</td>
               <td class="r">\(esc(Fmt.currency(t.deductibleAmount, units)))</td>
             </tr>
             """
+            for line in t.changeLog {
+                guard let e = TripChangeLog.parse(line) else { continue }
+                let when = e.date.map { DateFmt.shortDate.string(from: $0) } ?? "—"
+                logRows += """
+                <tr><td>\(esc(DateFmt.shortDate.string(from: t.date)))</td>
+                <td>\(esc(when))</td><td>\(esc(TripChangeLog.fieldLabel(e.field)))</td>
+                <td class="sub">\(esc(e.old.isEmpty ? "—" : e.old))</td>
+                <td>\(esc(e.new.isEmpty ? "—" : e.new))</td></tr>
+                """
+            }
         }
+        let logSection = logRows.isEmpty ? "" : """
+        <div class="log-title">\(esc(NSLocalizedString("trip.changelog.title", comment: "")))</div>
+        <table class="log"><thead><tr>
+          <th>\(esc(NSLocalizedString("fuel.date", comment: "")))</th>
+          <th>\(esc(NSLocalizedString("trip.changelog.when", comment: "")))</th>
+          <th>\(esc(NSLocalizedString("trip.changelog.field", comment: "")))</th>
+          <th>\(esc(NSLocalizedString("trip.changelog.old", comment: "")))</th>
+          <th>\(esc(NSLocalizedString("trip.changelog.new", comment: "")))</th>
+        </tr></thead><tbody>\(logRows)</tbody></table>
+        """
 
         return """
         <!DOCTYPE html><html><head><meta charset="UTF-8"><style>
@@ -640,6 +804,11 @@ struct MileageExportView: View {
         tbody td.r{text-align:right;font-weight:600;}
         tbody td.sub{font-size:8px;color:#5C6670;}
         tfoot tr td{background:#F4F5F2;font-weight:700;padding:5px 8px;font-size:9px;}
+        div.sub{font-size:8px;color:#5C6670;margin-top:1px;}
+        .flag{font-size:7.5px;color:#B5482F;margin-top:2px;}
+        .log-title{margin:18px 0 6px;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;}
+        table.log thead tr{background:#5C6670;}
+        .note{margin-top:14px;font-size:8px;color:#5C6670;line-height:1.5;}
         .footer{margin-top:20px;padding-top:8px;border-top:1px solid #E3E6E9;
                 display:flex;justify-content:space-between;font-size:8.5px;color:#5C6670;}
         </style></head><body>
@@ -662,7 +831,7 @@ struct MileageExportView: View {
             <div class="sc-value">\(esc(Fmt.distance(Int(totalKm), units)))</div>
           </div>
           <div class="sc">
-            <div class="sc-label">\(esc(NSLocalizedString("mileage.rate.label", comment: ""))) (\(esc(String(format: "%.2f %@/km", rate, units.currencySymbol))))</div>
+            <div class="sc-label">\(esc(NSLocalizedString("mileage.rate.label", comment: ""))) (\(esc(rateText)))</div>
             <div class="sc-value" style="color:#E8843C">\(esc(Fmt.currency(totalAmount, units)))</div>
           </div>
           <div class="sc">
@@ -676,17 +845,21 @@ struct MileageExportView: View {
             <th>\(esc(NSLocalizedString("fuel.date", comment: "")))</th>
             <th>\(esc(NSLocalizedString("mileage.purpose", comment: "")))</th>
             <th>\(esc(NSLocalizedString("mileage.route", comment: "")))</th>
+            <th class="r">\(esc(NSLocalizedString("trip.odo.start", comment: "")))</th>
+            <th class="r">\(esc(NSLocalizedString("trip.odo.end", comment: "")))</th>
             <th class="r">\(esc(NSLocalizedString("mileage.distance", comment: "")))</th>
             <th class="r">\(esc(NSLocalizedString("mileage.billable", comment: "")))</th>
             <th class="r">\(esc(NSLocalizedString("mileage.amount", comment: "")))</th>
           </tr></thead>
           <tbody>\(rows)</tbody>
           <tfoot><tr>
-            <td colspan="4">\(esc(NSLocalizedString("export.total", comment: "")))</td>
+            <td colspan="6">\(esc(NSLocalizedString("export.total", comment: "")))</td>
             <td class="r">\(esc(Fmt.distance(Int(totalKm), units)))</td>
             <td class="r">\(esc(Fmt.currency(totalAmount, units)))</td>
           </tr></tfoot>
         </table>
+        \(logSection)
+        <div class="note">\(esc(NSLocalizedString("mileage.export.disclaimer", comment: "")))</div>
 
         <div class="footer">
           <span>FullyFilled · iOS</span>
