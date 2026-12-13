@@ -1,0 +1,2 @@
+/* Info.plist lokalizáció */
+"NSCameraUsageDescription" = "FullyFilled はレシートを撮影するためにカメラを使用します。写真はデバイス上のアプリ内に保存され、同期がオンの場合はご自身の iCloud にも保存されます。";

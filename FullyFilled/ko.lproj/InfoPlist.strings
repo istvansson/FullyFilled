@@ -1,0 +1,2 @@
+/* Info.plist lokalizáció */
+"NSCameraUsageDescription" = "FullyFilled는 영수증을 촬영하기 위해 카메라를 사용합니다. 사진은 기기의 앱 안에 저장되며, 동기화를 켜면 본인의 iCloud에도 저장됩니다.";

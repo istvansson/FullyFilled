@@ -1,0 +1,2 @@
+/* Info.plist lokalizáció */
+"NSCameraUsageDescription" = "FullyFilled 使用相机拍摄收据。照片保存在你设备上的 App 中——若开启同步，也会保存在你自己的 iCloud 中。";

@@ -8,8 +8,8 @@ import StoreKit
 //  • Pro:      Non-Consumable
 //  • Business: Auto-Renewable Subscription (1 év), saját Subscription Group
 private enum ProductID {
-    static let pro      = "com.yourapp.fullyfilled.pro"
-    static let business = "com.yourapp.fullyfilled.business.yearly"
+    static let pro      = "com.lakatos.fullyfilled.pro"
+    static let business = "com.lakatos.fullyfilled.business.yearly"
 }
 
 // =====================================================================
@@ -135,7 +135,7 @@ final class StoreManager {
             }
             // Ha az App Store / .storekit nem ad vissza terméket, jelezzük a UI-nak
             if proProduct == nil && businessProduct == nil {
-                purchaseError = String(localized: "store.unavailable")
+                purchaseError = NSLocalizedString("store.unavailable", comment: "")
             }
         } catch {
             purchaseError = error.localizedDescription
@@ -205,7 +205,7 @@ final class StoreManager {
             await refreshEntitlements()
         case .unverified:
             await MainActor.run {
-                purchaseError = String(localized: "store.error.unverified")
+                purchaseError = NSLocalizedString("store.error.unverified", comment: "")
             }
         }
     }
@@ -265,8 +265,8 @@ struct UpgradeNudgeView: View {
                         .foregroundStyle(Palette.ink)
                     // "Ez egy Pro / Business funkció"
                     Text(tier == .business
-                         ? String(localized: "nudge.business")
-                         : String(localized: "nudge.pro"))
+                         ? NSLocalizedString("nudge.business", comment: "")
+                         : NSLocalizedString("nudge.pro", comment: ""))
                         .font(.subheadline).foregroundStyle(Palette.sub)
                         .multilineTextAlignment(.center)
                         .padding(.horizontal, 32)
@@ -286,8 +286,8 @@ struct UpgradeNudgeView: View {
                             HStack(spacing: 6) {
                                 if store.isLoading { ProgressView().tint(.white) }
                                 Text(tier == .business
-                                     ? String(format: String(localized: "nudge.buy.business"), product.displayPrice)
-                                     : String(format: String(localized: "nudge.buy.pro"), product.displayPrice))
+                                     ? String(format: NSLocalizedString("nudge.buy.business", comment: ""), product.displayPrice)
+                                     : String(format: NSLocalizedString("nudge.buy.pro", comment: ""), product.displayPrice))
                             }
                             .font(.headline).foregroundStyle(Palette.onAction)
                             .frame(maxWidth: .infinity).padding(.vertical, 17)
@@ -383,11 +383,11 @@ struct PaywallView: View {
                         // ── Free kártya (jelenlegi szint jelölése) ──
                         tierCard(
                             tier: .free,
-                            price: String(localized: "tier.free.price"),
+                            price: NSLocalizedString("tier.free.price", comment: ""),
                             tagline: "tier.free.tag",
-                            features: [String(localized: "tier.free.f1"),
-                                       String(localized: "tier.free.f2"),
-                                       String(localized: "tier.free.f3")],
+                            features: [NSLocalizedString("tier.free.f1", comment: ""),
+                                       NSLocalizedString("tier.free.f2", comment: ""),
+                                       NSLocalizedString("tier.free.f3", comment: "")],
                             accent: Palette.sub,
                             product: nil
                         )
@@ -406,9 +406,9 @@ struct PaywallView: View {
                         tierCard(
                             tier: .business,
                             price: (store.businessProduct?.displayPrice ?? "€24.99")
-                                   + " " + String(localized: "tier.peryear"),
+                                   + " " + NSLocalizedString("tier.peryear", comment: ""),
                             tagline: "tier.business.tag",
-                            features: [String(localized: "tier.business.inc")]
+                            features: [NSLocalizedString("tier.business.inc", comment: "")]
                                       + bizFeatures.map { String(localized: $0.titleResource) },
                             accent: Palette.peak,
                             product: store.businessProduct
@@ -494,8 +494,8 @@ struct PaywallView: View {
                     HStack(spacing: 6) {
                         if store.isLoading { ProgressView().tint(.white) }
                         Text(tier == .business
-                             ? String(localized: "tier.subscribe")
-                             : String(localized: "tier.unlock"))
+                             ? NSLocalizedString("tier.subscribe", comment: "")
+                             : NSLocalizedString("tier.unlock", comment: ""))
                     }
                     .font(.headline).foregroundStyle(Palette.onAction)
                     .frame(maxWidth: .infinity).padding(.vertical, 14)
@@ -599,8 +599,8 @@ struct FeatureLockedView: View {
                     .font(.system(.title3).weight(.bold))
                     .foregroundStyle(Palette.ink)
                 Text(tier == .business
-                     ? String(localized: "nudge.business")
-                     : String(localized: "nudge.pro"))
+                     ? NSLocalizedString("nudge.business", comment: "")
+                     : NSLocalizedString("nudge.pro", comment: ""))
                     .font(.subheadline).foregroundStyle(Palette.sub)
                     .multilineTextAlignment(.center).padding(.horizontal, 40)
             }
@@ -625,17 +625,26 @@ struct FeatureLockedView: View {
 }
 
 // =====================================================================
-// MARK: - Jogi linkek (cseréld a sajátodra a beküldés előtt!)
+// MARK: - Jogi linkek
 // =====================================================================
 // Apple kötelező: működő, nyilvánosan elérhető Privacy Policy + Terms (EULA).
-// Auto-megújuló előfizetésnél a Terms linknek funkcionálisnak KELL lennie,
+// Auto-megújuló előfizetésnél mindkét linknek funkcionálisnak KELL lennie,
 // különben az app 3.1.2 / 5.1.1 alapján elutasításra kerül.
 //
-// Tipp: ha nincs saját EULA-d, használhatod az Apple standard EULA-ját:
-// https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+// • Terms: az Apple standard EULA-ja (ez a weboldal ÁSZF-je szerint is irányadó),
+//   így a link a domain élesítése nélkül is működik.
+// • Privacy / Impresszum: a saját weboldal statikus oldalai. A BEKÜLDÉS ELŐTT a
+//   fullyfilled.app domainnek élőnek kell lennie, és ugyanezt a privacy-URL-t kell
+//   megadni az App Store Connectben is.
+enum AppConfig {
+    static let website = URL(string: "https://fullyfilled.app")!
+    static let supportEmail = "fullyfilled@gmail.com"
+}
+
 enum LegalLinks {
-    static let privacyPolicy = URL(string: "https://yourapp.com/privacy")!
-    static let termsOfUse    = URL(string: "https://yourapp.com/terms")!
+    static let privacyPolicy = URL(string: "https://fullyfilled.app/privacy/")!
+    static let imprint       = URL(string: "https://fullyfilled.app/impressum/")!
+    static let termsOfUse    = URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!
 }
 
 // =====================================================================
@@ -656,9 +665,9 @@ struct SubscriptionDisclosure: View {
             VStack(spacing: 6) {
                 // Cím + ár + periódus
                 if let p = businessProduct {
-                    Text(verbatim: String(format: String(localized: "sub.terms.title"),
+                    Text(verbatim: String(format: NSLocalizedString("sub.terms.title", comment: ""),
                                           p.displayName.isEmpty
-                                            ? String(localized: "tier.business") : p.displayName,
+                                            ? NSLocalizedString("tier.business", comment: "") : p.displayName,
                                           p.displayPrice))
                         .font(.caption2).fontWeight(.semibold)
                         .foregroundStyle(Palette.sub)
