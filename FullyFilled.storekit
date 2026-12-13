@@ -18,7 +18,7 @@
           "locale" : "hu_HU"
         }
       ],
-      "productID" : "com.yourapp.fullyfilled.pro",
+      "productID" : "com.lakatos.fullyfilled.pro",
       "referenceName" : "FullyFilled Pro",
       "type" : "NonConsumable"
     }
@@ -70,7 +70,7 @@
               "locale" : "hu_HU"
             }
           ],
-          "productID" : "com.yourapp.fullyfilled.business.yearly",
+          "productID" : "com.lakatos.fullyfilled.business.yearly",
           "recurringSubscriptionPeriod" : "P1Y",
           "referenceName" : "FullyFilled Business",
           "subscriptionGroupID" : "21000000",

@@ -66,7 +66,10 @@ struct RootView: View {
         }
         .animation(.spring(response: 0.42, dampingFraction: 0.85),
                    value: appState.selectedTab)
-        .contentMargins(.bottom, 108, for: .scrollContent)
+        // Alsó tartalommargó: a dokk (~70 pt) + a lebegő gomb (60 pt) + rés.
+        // A korábbi 108 pt csak a dokkot hagyta szabadon, így a listák utolsó sorai
+        // a lebegő gomb alatt ragadtak (a screenshotokon: „Battery replac…").
+        .contentMargins(.bottom, 176, for: .scrollContent)
         .tint(Palette.accent)
         .overlay(alignment: .bottom) {
             GlassDock(selection: $appState.selectedTab)
@@ -110,17 +113,22 @@ struct RootView: View {
             }
         }
 
-        // ── Seed adatok (csak egyszer, csak ha igazán üres) ─────────────
-        // Rövid várakozás (1.5 mp) a CloudKit első szinkronjának esélyt ad,
-        // így egy második eszközön nem futtatjuk le feleslegesen a seed-et.
+        // ── Demóadat — KIZÁRÓLAG DEBUG buildben ─────────────────────────
+        // Éles (TestFlight / App Store) buildben soha nem fut: valódi felhasználó
+        // nem kaphat kitalált járműveket, és nem ütemeződhet értesítés kitalált
+        // határidőkre (ami ráadásul az iCloudjába is szinkronizálódna).
+        // Screenshotokhoz: lásd Scripts/screenshots.sh (DEBUG build, szimulátor).
+        #if DEBUG
         .task {
-            guard !UserDefaults.standard.bool(forKey: "didSeed_v1") else { return }
+            guard !UserDefaults.standard.bool(forKey: "didSeed_v2") else { return }
+            // Rövid várakozás: a CloudKit első szinkronja előbb hozhat adatot.
             try? await Task.sleep(for: .milliseconds(1500))
             if vehicles.isEmpty {
                 SeedData.insert(into: ctx)
-                UserDefaults.standard.set(true, forKey: "didSeed_v1")
+                UserDefaults.standard.set(true, forKey: "didSeed_v2")
             }
         }
+        #endif
 
         // ── Értesítések újraütemezése ────────────────────────────────────
         .task(id: allReminders.count) {
